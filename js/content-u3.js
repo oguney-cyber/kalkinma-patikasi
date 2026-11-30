@@ -47,6 +47,7 @@ TR: Eleştirel ekonomi politik kalıcı eşitsizlikleri neyin sonucu sayar?
 - the result of a lack of skills among the poor
 - temporary features that growth will eliminate automatically
 - consequences of excessive state intervention
+- the natural result of differences in cultural values
 HINT: İlişkisel bakış, Marx.
 EX: **Doğru cevap: tarihsel güç ilişkileri.**
 Yoksulluk ile ayrıcalık mülkiyet, iş, siyasal güç ve uluslararası bütünleşme yoluyla bağlantılıdır.
@@ -54,6 +55,7 @@ Yoksulluk ile ayrıcalık mülkiyet, iş, siyasal güç ve uluslararası bütün
 • lack of skills: öğrenme hedefi tam da yoksulluğu yalnızca gelir ya da beceri eksikliği olarak görmemek.
 • growth will eliminate: yaklaşım büyümenin eşitsizliği yeniden üretebileceğini vurgular.
 • state intervention: neoliberal açıklama.
+• cultural values: eleştirel ekonomi politik eşitsizliği kültürle değil tarihsel güç ilişkileriyle açıklar.
 
 ## Q
 SRC: Slayt 4.8 · Sömürü
@@ -63,6 +65,7 @@ TR: Marksist kuramda sömürü nedir?
 - simply paying wages below the legal minimum
 - the total sales revenue of a firm
 - trade between countries at unequal exchange rates
+- the replacement of workers by machinery
 HINT: Artı değer; 4 saat + 4 saat.
 EX: **Doğru cevap: artı değere el koyma.**
 Sekiz saatlik günde dört saat ücretin değerini, dört saat artı değeri üretirse tam gün ücret ödenmesi bu ayrımı ortadan kaldırmaz.
@@ -70,6 +73,7 @@ Sekiz saatlik günde dört saat ücretin değerini, dört saat artı değeri ür
 • below minimum: slayt sömürünün düşük ücretle eş anlamlı olmadığını vurgular.
 • sales revenue: artı değer satış geliriyle karıştırılmamalı.
 • unequal exchange: üretim içi değil ticaret ilişkisi.
+• machinery: teknolojik ikame; sömürü üretim içinde artık değere el konması.
 
 ## Q
 SRC: Slayt 4.7 · Çitleme
@@ -79,6 +83,7 @@ TR: Çitleme örneğinin kurumsal dersi nedir?
 - Common land is always used inefficiently
 - Private property arose naturally without state involvement
 - Enclosure raised the incomes of those who lost access to common land
+- Markets function best when no rules govern ownership
 HINT: Devletin yasalarla koruduğu yeni mülkiyet biçimi.
 EX: **Doğru cevap: mülkiyet hakları siyasal olarak kurulur.**
 Geçim araçlarını kaybeden aileler ücretli işe bağımlı hâle geldi.
@@ -86,6 +91,7 @@ Geçim araçlarını kaybeden aileler ücretli işe bağımlı hâle geldi.
 • always inefficient: bölümün argümanı değil (müştereklerin trajedisi Böl. 18'in konusu).
 • naturally: tersine devlet yasalarla kurdu.
 • raised incomes: geçimini kaybedenler ücrete bağımlı oldu.
+• no rules: tam tersi; mülkiyet hakları siyasi olarak kurulur ve uygulanır.
 
 ## Q
 SRC: Slayt 4.10 · Sınıf
@@ -95,6 +101,7 @@ TR: Emeklilik fonu ya da birkaç hisse işçinin sınıfını neden değiştirme
 - Because shares never pay dividends
 - Because class is defined only by income brackets
 - Because pensions are always provided by the state
+- Because pension funds are not allowed to own shares
 HINT: Sınıf ilişkiseldir.
 EX: **Doğru cevap: emeğini satmaya bağımlılık sürer.**
 Sınıf üretim üzerindeki kontrol ve emek gelirine bağımlılıkla anlaşılır; gelir dilimleri bu ilişkileri göstermez.
@@ -102,6 +109,7 @@ Sınıf üretim üzerindeki kontrol ve emek gelirine bağımlılıkla anlaşıl�
 • no dividends: konuyla ilgisiz.
 • income brackets: slayt tam tersini söyler.
 • state pensions: konuyla ilgisiz.
+• not allowed: doğru değil; mesele küçük varlık sahipliğinin başkalarının emeğini denetlemekten farklı olması.
 
 ## Q
 SRC: Slayt 4.9 · Piyasalar
@@ -111,6 +119,7 @@ TR: Eleştirel ekonomi politik piyasaları nasıl görür?
 - As neutral mechanisms in which all parties have equal outside options
 - As inherently efficient institutions that should be left unregulated
 - As irrelevant to development compared with culture
+- As purely technical devices that set prices without involving power
 HINT: Tek işleyiciyle pazarlık eden küçük çiftçi.
 EX: **Doğru cevap: yapılandırılmış pazarlık ve çatışma alanları.**
 Biçimsel eşitlik farklı dış seçeneklerle birlikte var olur; ücrete ya da baskın bir alıcıya bağımlılık anlaşmayı biçimlendirir.
@@ -118,6 +127,7 @@ Biçimsel eşitlik farklı dış seçeneklerle birlikte var olur; ücrete ya da 
 • neutral, equal outside options: yaklaşımın reddettiği görüş.
 • inherently efficient: neoliberal görüş.
 • irrelevant: piyasalar analizin merkezinde.
+• technical devices: eleştirel yaklaşım piyasada güç ve çatışmayı vurgular.
 
 ## Q
 SRC: Slayt 4.6 · Savaş sonrası proje
@@ -127,12 +137,14 @@ TR: Savaş sonrası kalkınma projesini hangi üç güç biçimlendirdi?
 - Globalization, financialization and climate change
 - The Washington Consensus, structural adjustment and privatization
 - The MDGs, the SDGs and the Paris Agreement
+- The industrial revolution, the abolition of slavery and the gold standard
 HINT: Marshall Planı, bloklar, bağımsızlık.
 EX: **Doğru cevap: yeniden inşa, Soğuk Savaş, ulusal kurtuluş.**
 **Diğer şıklar neden yanlış?**
 • globalization etc.: sonraki dönemin konuları.
 • Washington Consensus: 1980'ler–90'lar.
 • MDGs etc.: 2000 sonrası.
+• 19. yüzyıl: savaş sonrası kalkınma projesini biçimlendiren güçler değil.
 
 ## Q
 SRC: Sınav tarzı · İlk birikim ve çitleme
@@ -201,6 +213,7 @@ TR: Rodney'ye göre Afrika'daki sömürge altyapısı ne yapıyordu?
 - created balanced industrial development across the continent
 - was financed mainly by African governments for local mobility
 - reduced Europe's dependence on African raw materials
+- was designed mainly to integrate African regional markets
 HINT: How Europe Underdeveloped Africa.
 EX: **Doğru cevap: çıkarım noktalarını ihraç yollarına bağladı.**
 Bir demiryolu çıktıyı artırırken çıkarıcı yapıyı yeniden üretebilir; kalkınma anlamı amacına ve kimin faydalandığına bağlı.
@@ -208,6 +221,7 @@ Bir demiryolu çıktıyı artırırken çıkarıcı yapıyı yeniden üretebilir
 • balanced development: Rodney'nin bilançosunda kötü iyiyi aşar.
 • African governments: sömürge yönetimiydi.
 • reduced dependence: tersine Avrupa'nın gelişmesini kolaylaştırdı.
+• regional markets: Rodney'nin tersi; altyapı çıkarma bölgelerini ihracat yollarına bağladı.
 
 ## Q
 SRC: Slayt 4.18 · Bağımlılık
@@ -217,6 +231,7 @@ TR: Bağımlılık yaklaşımı hangi iddiaya itiraz eder?
 - That international relationships can transfer benefits toward the core
 - That colonial history shapes present inequalities
 - That domestic class relations matter for development
+- That multinational corporations can shape the productive structure of peripheral economies
 HINT: Rostow'a karşı.
 EX: **Doğru cevap: aynı yolun önceki aşaması iddiası.**
 Bu modernleşme kuramının (Rostow) varsayımıdır; bağımlılık az gelişmişliğin uluslararası ilişkilerle yeniden üretildiğini savunur.
@@ -224,6 +239,7 @@ Bu modernleşme kuramının (Rostow) varsayımıdır; bağımlılık az gelişmi
 • transfer toward the core: bağımlılığın kendi iddiası.
 • colonial history: eleştirel yaklaşımın iddiası.
 • domestic class: bağımlı kalkınma (Cardoso–Faletto) bunu vurgular.
+• multinationals: bağımlılık yaklaşımı bunu savunur, sorgulamaz.
 
 ## Q
 SRC: Slayt 4.18 · Wallerstein
@@ -233,6 +249,7 @@ TR: Wallerstein hangi ara kategoriyi ekler?
 - The Fourth World
 - The developmental state
 - The Global North
+- The Third World
 HINT: Üç konum.
 EX: **Doğru cevap: yarı-çevre.**
 Dünyayı iki tekdüze grup yerine üç konumla anlatır.
@@ -240,6 +257,7 @@ Dünyayı iki tekdüze grup yerine üç konumla anlatır.
 • Fourth World: Böl. 1'deki etiket.
 • developmental state: Doğu Asya kalkınma modeli.
 • Global North: zengin ülkeler için genel etiket; Wallerstein'ın kategorisi değil.
+• Third World: Soğuk Savaş'ta bloksuz ülkeler etiketi; Wallerstein'ın eklediği kategori yarı çevre.
 
 ## Q
 SRC: Slayt 4.19 · Bağımlı kalkınma
@@ -249,6 +267,7 @@ TR: Evans'ın üçlü ittifakı kimler arasında?
 - workers, peasants and students
 - the IMF, the World Bank and the WTO
 - landlords, the church and the military
+- the state, trade unions and small farmers
 HINT: Otomobil ve petrokimya.
 EX: **Doğru cevap: devlet, çok uluslu şirketler, büyük yerli firmalar.**
 Bağımlı kalkınma: yabancı katılım sanayileşmeyi otomatik olarak engellemez; sorular hangi büyüme, kimin kontrolünde, kazanç kime.
@@ -256,6 +275,7 @@ Bağımlı kalkınma: yabancı katılım sanayileşmeyi otomatik olarak engellem
 • workers, peasants, students: toplumsal hareket koalisyonu.
 • IMF etc.: uluslararası finans kurumları.
 • landlords etc.: ittifakın tarafları değil.
+• unions: Evans'ın ittifakı devlet, çok uluslu ve büyük yerli firmalar; seçkinci bir ittifak.
 
 ## Q
 SRC: Slayt 4.20 · Açmaz
@@ -265,6 +285,7 @@ TR: Merkez dışında kapitalist kalkınmanın imkânsız olduğu iddiasına ne 
 - The success of delinking in Cuba after 1991
 - The failure of the Asian tigers
 - The adoption of the Millennium Development Goals
+- The collapse of world commodity prices in the 1980s
 HINT: Bağımlılık açmazı.
 EX: **Doğru cevap: Brezilya, Hindistan ve Türkiye'de sanayileşme.**
 Sonuç: aşırı deterministik argümanları gözden geçirmek; her bağımlılık mekanizmasını reddetmek değil.
@@ -272,6 +293,7 @@ Sonuç: aşırı deterministik argümanları gözden geçirmek; her bağımlıl�
 • Cuba: 1991 sonrası Özel Dönem kopuşun zorluğunu gösterdi.
 • Asian tigers failure: tersine başarılı oldular.
 • MDGs: ilgisiz.
+• commodity collapse: hammadde ihracatçılarının sorunlarını gösterir; çevrede sanayileşmenin mümkün olduğunu göstermez.
 
 ## Q
 SRC: Slayt 4.16 · Troçki
@@ -281,6 +303,7 @@ TR: Eşitsiz ve bileşik gelişme neyi vurgular?
 - that every country passes through the same five stages
 - that imperialism is a distinct stage of capitalism linked to monopoly
 - that institutions create path dependence
+- that development spreads evenly once markets are opened
 HINT: İleri fabrikalar + kayıt dışı iş.
 EX: **Doğru cevap: eşitsiz hızlar ve farklı biçimlerin bir aradalığı.**
 Bu bir arada oluş bütünleşme ve tarihsel etkileşimden doğar; ülkenin tümüyle önceki aşamada olduğunu göstermez.
@@ -288,6 +311,7 @@ Bu bir arada oluş bütünleşme ve tarihsel etkileşimden doğar; ülkenin tüm
 • five stages: Rostow.
 • distinct stage: Lenin.
 • path dependence: North.
+• evenly: tam tersi; kavram eşitsiz dönüşüm hızlarını vurgular.
 
 ## Q
 SRC: Kitap Box 4.4 · Küba
@@ -297,6 +321,7 @@ TR: Box 4.4 Küba'yı neyin örneği olarak tartışır?
 - export-oriented industrialization led by a developmental state
 - the Washington Consensus reforms
 - dependent development through a triple alliance
+- privatization of public services as accumulation by dispossession
 HINT: Ambargo ve "Özel Dönem".
 EX: **Doğru cevap: dünya ekonomisinden kopuş.**
 Sovyetler çökünce 1991–2000 "Özel Dönem" yaşandı.
@@ -304,6 +329,7 @@ Sovyetler çökünce 1991–2000 "Özel Dönem" yaşandı.
 • developmental state: Doğu Asya.
 • Washington Consensus: neoliberal reform paketi.
 • triple alliance: Brezilya (Evans).
+• dispossession: Harvey'nin kavramı; Küba bağlantıyı kesme örneği.
 
 ## Q
 SRC: Sınav tarzı · Bağımlı kalkınma, üçlü ittifak
@@ -359,6 +385,7 @@ TR: Harvey'nin mülksüzleştirerek birikim kavramı nedir?
 - accumulating capital through new investment in productive capacity
 - the appropriation of surplus value within the workplace only
 - the loss of wealth suffered by capitalists during crises
+- the accumulation of foreign-exchange reserves by central banks
 HINT: Kamu su sistemini ucuza satmak.
 EX: **Doğru cevap: mevcut varlık ve haklar üzerindeki kontrolün aktarılması.**
 Analiz devir koşulları, erişim ve kontrolle ilgilidir, yalnızca sahiplik etiketiyle değil.
@@ -366,6 +393,7 @@ Analiz devir koşulları, erişim ve kontrolle ilgilidir, yalnızca sahiplik eti
 • new investment: genişletilmiş yeniden üretim; mülksüzleştirme değil.
 • surplus value: klasik sömürü kavramı.
 • capitalists' losses: ilgisiz.
+• reserves: makroekonomik bir kavram; Harvey'nin kavramıyla ilgisi yok.
 
 ## Q
 SRC: Slayt 4.24 · Toplumsal yeniden üretim
@@ -375,6 +403,7 @@ TR: Toplumsal yeniden üretim nedir?
 - the reproduction of capital through reinvested profits
 - population growth measured by fertility rates
 - the copying of Western institutions in developing countries
+- the movement of surplus labour from rural areas into industry
 HINT: Çoğu ücretsiz, çoğu kadınlarca.
 EX: **Doğru cevap: insanları sürdüren günlük ve kuşaklar arası iş.**
 Geleneksel istihdam ölçülerinde görünmese de ücretli üretimi destekler.
@@ -382,6 +411,7 @@ Geleneksel istihdam ölçülerinde görünmese de ücretli üretimi destekler.
 • reinvested profits: sermaye birikimi.
 • fertility: demografi.
 • copying institutions: modernleşme eleştirisiyle ilgili, kavramla değil.
+• surplus labour: Lewis'in kuramı; toplumsal yeniden üretim bakım ve ev işi.
 
 ## Q
 SRC: Slayt 4.26 · Metalaşmadan çıkarma
@@ -391,6 +421,7 @@ TR: Metalaşmadan çıkarma ne demektir?
 - selling public services to private firms
 - removing all fees from every good in the economy
 - paying women wages for all unpaid care work at market rates
+- charging market prices for public services to improve efficiency
 HINT: Kolektif sunum.
 EX: **Doğru cevap: erişimi satın alma gücüne daha az bağımlı kılmak.**
 Örnek: erişilebilir kamu çocuk bakımı.
@@ -398,6 +429,7 @@ EX: **Doğru cevap: erişimi satın alma gücüne daha az bağımlı kılmak.**
 • selling to private firms: tam tersi, metalaştırma (ve Harvey'nin mülksüzleştirmesi).
 • all goods: kavram temel hizmetlerle ilgili.
 • wages for care: farklı bir öneri; slayttaki tanım değil.
+• market prices: bu metalaştırma, istenenin tam tersi.
 
 ## Q
 SRC: Slayt 4.23 · Santiago
@@ -407,6 +439,7 @@ TR: Ekim 2019'da Santiago'da daha geniş protestoların odağı ne oldu?
 - The privatization of copper mines
 - A ban on trade unions
 - The signing of the Paris Agreement
+- A rise in electricity tariffs
 HINT: Tetikleyici ile birikmiş şikâyetleri ayır.
 EX: **Doğru cevap: metro bileti zammı.**
 Protestolar eşitsizlik, emeklilik ve temel hizmetler üzerine genişledi.
@@ -414,6 +447,7 @@ Protestolar eşitsizlik, emeklilik ve temel hizmetler üzerine genişledi.
 • copper mines: Codelco devlet şirketi olarak kaldı (Böl. 8).
 • union ban: Pinochet döneminin kısıtlamaları (1970'ler).
 • Paris: ilgisiz.
+• electricity: kutudaki kıvılcım toplu taşıma bilet zammıydı.
 
 ## Q
 SRC: Slayt 4.25 · Kadınlar arası farklar
@@ -423,6 +457,7 @@ TR: Varlıklı profesyonelin düşük ücretli bir kadın çalıştırması örn
 - gender inequality has been eliminated in high-income countries
 - domestic work is always well protected by labour law
 - formal legal equality guarantees equal practical access to rights
+- paid domestic work removes care burdens for all women equally
 HINT: Kısıtın başkasına kayması.
 EX: **Doğru cevap: birinin fırsatı ötekinin güvencesizliğiyle bir arada.**
 Haklara pratik erişim gelire, hizmetlere, göç statüsüne ve pazarlık gücüne bağlı.
@@ -430,6 +465,7 @@ Haklara pratik erişim gelire, hizmetlere, göç statüsüne ve pazarlık gücü
 • eliminated: örnek tam tersini gösterir.
 • well protected: ev işi çoğu zaman güvencesiz.
 • formal equality guarantees: slayt biçimsel eşitliğin pratik erişimi garanti etmediğini söyler.
+• equally: örnek tam tersini gösteriyor; bir kadının fırsatı ötekinin güvencesizliğiyle birlikte.
 
 ## Q
 SRC: Slayt 4.26 · Kesişimsellik
@@ -439,6 +475,7 @@ TR: Kesişimsellik neyi inceler?
 - the point where supply and demand curves intersect
 - the overlap between poverty measures
 - cooperation between states and multinational firms
+- how quickly different sectors grow within one economy
 HINT: Sınıf, cinsiyet, ırk birlikte.
 EX: **Doğru cevap: baskı biçimlerinin birlikte işleyişi.**
 Marksist feminist konum sınıf ilişkilerinin bu bağlantıları nasıl örgütlediğini vurgular.
@@ -446,6 +483,7 @@ Marksist feminist konum sınıf ilişkilerinin bu bağlantıları nasıl örgüt
 • supply and demand: piyasa dengesi.
 • poverty measures overlap: Böl. 26'nın konusu.
 • states and firms: Evans'ın üçlü ittifakı.
+• sectors: yapısal dönüşümle ilgili; kesişimsellik ezilme biçimlerinin birlikte işleyişi.
 ## Q
 SRC: Sınav tarzı · Toplumsal yeniden üretim
 EN: A government programme extends a mother's paid working hours at a garment factory but provides no affordable childcare, so her older daughter leaves school to look after younger siblings. Which concept from critical feminist analysis best explains this outcome?

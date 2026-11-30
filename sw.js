@@ -1,7 +1,7 @@
 /* Çevrimdışı çalışma: uygulama dosyaları önbelleğe alınır. Sürüm değişince eski önbellek silinir.
    Aynı alan adında başka uygulamalar da var; yalnızca bu uygulamanın (kkp-) önbellekleri silinir. */
 const PREFIX = 'kkp-';
-const VERSION = PREFIX + '2026-11-30a';
+const VERSION = PREFIX + '2026-11-30b';
 const CORE = [
   './', 'index.html', 'styles.css', 'manifest.webmanifest',
   'js/stats.js', 'js/gen.js', 'js/parse.js', 'js/app.js', 'js/ink.js', 'js/calc.js', 'js/formulas.js', 'js/figs.js',

@@ -51,6 +51,7 @@ TR: Ayda ₺11.000 gelirli yetişkin için hangisi doğru?
 - The adult is poor under both relative thresholds
 - The adult is poor under the World Bank's absolute line but not the relative lines
 - The adult is not poor under any threshold
+- The adult is poor under the 50% line but not under the 60% line
 HINT: 10.048 < 11.000 < 12.058.
 EX: **Doğru cevap: %50 sınırının üstünde, %60 sınırının altında.**
 Sınırın nereye çizildiği kimin sayıldığını değiştirir: %50'de oran %13.0, %60'ta %20.6.
@@ -58,6 +59,7 @@ Sınırın nereye çizildiği kimin sayıldığını değiştirir: %50'de oran %
 • both: %50 sınırının üstünde.
 • World Bank line: 8.30 dolarlık mutlak sınırın altında kalan oran yalnızca %2.5; bu gelir onun çok üstünde.
 • none: %60 sınırının altında.
+• reversed: 11,000 > 10,048 (%50 sınırının üstünde) ve < 12,058 (%60 sınırının altında); tersi.
 
 ## Q
 SRC: Yoksulluk slayt 4 · FGT
@@ -67,6 +69,7 @@ TR: İki grupta 6 kişiden 3'ü yoksul ama açıklar farklı. Hangi ölçü fark
 - The headcount, but not the poverty gap
 - Neither measure
 - Only the Gini coefficient
+- The headcount and the poverty gap differ by the same amount
 HINT: Yaygınlık aynı, derinlik farklı.
 EX: **Doğru cevap: açık ve şiddet farklı, sayım aynı.**
 Sayım oranı ikisinde de %50; açık derinliği, şiddet en derin açıklara ağırlık verir.
@@ -74,6 +77,7 @@ Sayım oranı ikisinde de %50; açık derinliği, şiddet en derin açıklara a�
 • headcount differs: ikisinde de 3/6.
 • neither: açıklar farklı olduğu için açık ölçüsü farklı.
 • only Gini: Gini tüm dağılımı özetler; soru yoksulluk ölçüsü.
+• headcount: sayım iki grupta da aynı (3/6); fark yalnızca açıkta ve şiddette.
 
 ## Q
 SRC: Kitap Box 26.4 · FGT
@@ -83,12 +87,14 @@ TR: FGT'de α = 2 neyi verir?
 - the headcount index
 - the poverty gap ratio
 - the Gini coefficient
+- the share of people above the poverty line
 HINT: Kare alınır.
 EX: **Doğru cevap: şiddet (karesi alınmış açık).**
 **Diğer şıklar neden yanlış?**
 • headcount: α = 0.
 • poverty gap: α = 1.
 • Gini: FGT ailesinden değil.
+• above the line: FGT yoksulları ölçer; α = 0 sayım, 1 açık, 2 şiddet.
 
 ## Q
 SRC: Kitap Böl. 26 · Göreli yoksulluk
@@ -98,6 +104,7 @@ TR: Townsend yoksulluğu nasıl tanımladı?
 - the inability to afford food, fuel and clothing for a healthy life
 - living on less than 1.90 dollars a day
 - the deprivation of basic capabilities rather than lowness of income
+- having an income below the average income of the richest fifth
 HINT: Toplumda olağan olan.
 EX: **Doğru cevap: toplumda olağan olandan yoksunluk.**
 Yoksulluk asgari yaşam standardını değil, başkaları gibi yaşayabilmeyi anlatır hâle geldi.
@@ -105,6 +112,7 @@ Yoksulluk asgari yaşam standardını değil, başkaları gibi yaşayabilmeyi an
 • food, fuel, clothing: Rowntree'nin asgari haftalık tutarı (mutlak yaklaşım).
 • 1.90 dollars: Dünya Bankası mutlak sınırı.
 • capabilities: Sen.
+• richest fifth: uydurma ölçüt; Townsend toplumda olağan olan yaşamdan yoksunluğu tanımlar.
 
 ## Q
 SRC: Kitap Box 26.3 · Big Mac
@@ -114,6 +122,7 @@ TR: Big Mac PPP kuru gerçek kurdan düşükse ilk para birimi nasıldır?
 - overvalued according to PPP theory
 - correctly valued
 - impossible to judge without GDP data
+- pegged to the US dollar
 HINT: Box 26.3.
 EX: **Doğru cevap: düşük değerli.**
 Big Mac PPP kuru: bir ülkedeki fiyat ÷ öteki ülkedeki fiyat (kendi para birimlerinde). Gerçek kurdan düşükse ilk para birimi düşük, yüksekse aşırı değerli.
@@ -121,6 +130,7 @@ Big Mac PPP kuru: bir ülkedeki fiyat ÷ öteki ülkedeki fiyat (kendi para biri
 • overvalued: PPP kuru gerçek kurdan yüksek olsaydı.
 • correctly valued: eşit olsaydı.
 • GDP data: endeks yalnızca fiyatlar ve kurla çalışır.
+• pegged: kur rejimi ayrı konu; Big Mac mantığı PPP kurunu gerçek kurla karşılaştırır.
 
 ## Q
 SRC: Kitap Box 27.2 · Tüketim
@@ -130,6 +140,7 @@ TR: Yoksul tarım hanelerinde yoksulluk neden tüketimle ölçülür?
 - Because consumption is always higher than income
 - Because income data are illegal to collect
 - Because consumption measures inequality within households
+- Because consumption data come from tax records
 HINT: Paraya dönüşmeyen üretim.
 EX: **Doğru cevap: üretimin ancak bir kısmı paraya dönüşür.**
 Günlük 1.90 dolar aslında gelir değil, asgari yaşam düzeyini temsil eden bir mal sepeti.
@@ -137,6 +148,7 @@ Günlük 1.90 dolar aslında gelir değil, asgari yaşam düzeyini temsil eden b
 • always higher: neden bu değil.
 • illegal: ilgisiz.
 • within households: hane ölçüsü tam da hane içi eşitsizliği göstermez.
+• tax records: tüketim hane anketiyle toplanır; yoksul çiftçilerin vergi kaydı genelde yok.
 
 ## Q
 SRC: Sınav tarzı · Mutlak ve göreli yoksulluk sınırı
@@ -215,6 +227,7 @@ TR: Türkiye'de çok boyutlu yoksulluk 2014–2022'de nasıl değişti?
 - The share classified as poor rose from 29.1% to 43.2%
 - The share fell from 50.4% to 45.4%, and intensity fell from 43.2% to 29.1%
 - It remained unchanged at about 29%
+- The share classified as poor fell from 43.2% to 29.1%, but the average deprivation score rose
 HINT: H ve A.
 EX: **Doğru cevap: H %43.2 → %29.1, A %50.4 → %45.4.**
 Bölgesel fark büyük: Ankara %11.4, Şanlıurfa–Diyarbakır %68.3.
@@ -222,6 +235,7 @@ Bölgesel fark büyük: Ankara %11.4, Şanlıurfa–Diyarbakır %68.3.
 • rose: yön ters.
 • swapped: oran ve yoğunluk sayıları yer değiştirmiş.
 • unchanged: 2022 değeri %29.1, ama 2014'ten düştü.
+• intensity rose: yoğunluk da düştü (50.4'ten 45.4'e).
 
 ## Q
 SRC: Yoksulluk slayt 5 · MPI tanımı
@@ -231,6 +245,7 @@ TR: MPI neyi birleştirir?
 - life expectancy, schooling and income per person
 - the poverty headcount with the Gini coefficient
 - female and male HDI scores
+- the share of income received by the poorest fifth
 HINT: H × A.
 EX: **Doğru cevap: yoksul payı × yoksunluk yoğunluğu.**
 Türkiye çalışmasında hane ağırlıklı yoksunlukların en az üçte birini yaşıyorsa yoksul.
@@ -238,6 +253,7 @@ Türkiye çalışmasında hane ağırlıklı yoksunlukların en az üçte birini
 • life expectancy etc.: HDI.
 • headcount + Gini: böyle bir endeks yok.
 • female and male HDI: GDI.
+• income share: gelir dağılımı ölçüsü; MPI yaygınlık ile yoğunluğu birleştirir.
 
 ## Q
 SRC: Yoksulluk slayt 6 · HDI ve IHDI
@@ -247,12 +263,14 @@ TR: En büyük eşitsizlik düzeltmesi hangi boyutta?
 - Life expectancy
 - Schooling
 - All three dimensions were adjusted equally
+- None, because Türkiye's IHDI equals its HDI
 HINT: Slaytta "Income shows the largest adjustment."
 EX: **Doğru cevap: gelir.**
 Toplam kayıp %17; Türkiye ortak 169 ülkede 46.'dan 60.'ya düşüyor.
 **Diğer şıklar neden yanlış?**
 • life expectancy, schooling: düzeltilir ama en büyüğü gelir.
 • equally: boyutların kayıpları farklı.
+• none: IHDI 0.708 < HDI 0.853; eşitsizlik kaybı var.
 
 ## Q
 SRC: Yoksulluk slayt 7 · Çocuk yoksunluğu
@@ -262,6 +280,7 @@ TR: Bu tablo neyi gösterir?
 - Income poverty and deprivation identify exactly the same children
 - Most severely deprived children live above the income threshold
 - 32 children are severely deprived
+- Income poverty is unrelated to child deprivation
 HINT: 4 / (13 + 4).
 EX: **Doğru cevap: gelir taraması ağır yoksunların yaklaşık dörtte birini kaçırır.**
 **Adım adım:** ağır yoksun 13 + 4 = 17; bunların 4'ü gelir sınırının üstünde: 4/17 ≈ %24.
@@ -269,6 +288,7 @@ EX: **Doğru cevap: gelir taraması ağır yoksunların yaklaşık dörtte birin
 • same children: 19 + 4 çocuk yalnızca bir ölçütte.
 • most above: 17'nin 13'ü sınırın altında.
 • 32: 13 + 19, gelir sınırının altındakiler.
+• unrelated: 13 çocuk iki ölçüte de giriyor; ilişki var ama örtüşme tam değil.
 
 ## Q
 SRC: Kitap Box 26.7 · Katılımcı yaklaşımlar
@@ -278,6 +298,7 @@ TR: Katılımcı yoksulluk değerlendirmeleri neyi amaçlar?
 - replace household surveys with satellite data
 - measure GDP per person more accurately
 - assign a single universal list of capabilities
+- rank countries by GDP growth
 HINT: Ruanda örneği.
 EX: **Doğru cevap: yoksulların sesini ve deneyimini merkeze koymak.**
 Ruanda'da büyüme ve ölçülen yoksulluk azalmasına rağmen insanlar yaşamlarının iyileşmediğini anlatıyor: nesnel ölçü ile yaşanan deneyim arasında uyumsuzluk.
@@ -285,6 +306,7 @@ Ruanda'da büyüme ve ölçülen yoksulluk azalmasına rağmen insanlar yaşamla
 • satellite data: ilgisiz.
 • GDP: parasal ölçü.
 • universal list: Nussbaum'un yaklaşımı; Sen buna karşı.
+• GDP growth: katılımcı yaklaşımlar yoksulların sesini merkeze koyar; büyüme sıralaması yapmaz.
 
 ## Q
 SRC: Kitap Box 26.8 · Mutluluk
@@ -294,12 +316,14 @@ TR: "Gayri Safi Milli Mutluluk" endeksini hangi ülke kullanır?
 - Finland
 - Denmark
 - Rwanda
+- Norway
 HINT: 1970'lerde kral önerdi.
 EX: **Doğru cevap: Bhutan.**
 2015 endeksi psikolojik iyi oluş, kültürel çeşitlilik ve topluluk canlılığı dahil dokuz alan içerir.
 **Diğer şıklar neden yanlış?**
 • Finland, Denmark: Dünya Mutluluk Raporu 2019'da en üst sıralarda, ama GNH endeksini geliştiren ülke değil.
 • Rwanda: katılımcı değerlendirme örneği (Box 26.7).
+• Norway: HDI'de birinci; Gayri Safi Milli Mutluluk Butan'ın.
 
 ## Q
 SRC: Sınav tarzı · Çok boyutlu yoksulluk
@@ -371,12 +395,14 @@ TR: TÜİK verisine göre Türkiye'nin Ginisi nasıl değişti?
 - 0.391 in 2006, 0.428 in 2014, 0.410 in 2023 and 0.420 in 2025
 - It rose steadily from 0.391 to 0.445
 - It fell steadily from 0.445 to 0.391
+- 0.410 in 2006, 0.420 in 2014, 0.391 in 2023 and 0.428 in 2025
 HINT: En düşük 2014.
 EX: **Doğru cevap: 0.428 → 0.391 → 0.420 → 0.410.**
 Dağılım 2025'te 2006'ya göre biraz daha eşit.
 **Diğer şıklar neden yanlış?**
 • swapped: yıllar karıştırılmış.
 • steady rise / fall: seri dalgalı; 0.445 Dünya Bankası'nın 2022 tahmini, TÜİK serisi değil.
+• reversed: sıralama tamamen ters çevrilmiş.
 
 ## Q
 SRC: Yoksulluk slayt 11 · En alt %60
@@ -386,6 +412,7 @@ TR: En düşük gelirli %60'ın payı neydi?
 - 31.4% in 2006 and 29.8% in 2025
 - 41% in both years
 - 48.0% in 2025
+- 6.4% in 2006 and 7.5% in 2025
 HINT: Biraz arttı.
 EX: **Doğru cevap: %29.8 → %31.4.**
 OECD karşılaştırmasında aynı grup: Danimarka ≈ %41, Türkiye %30, Brezilya %28.
@@ -393,6 +420,7 @@ OECD karşılaştırmasında aynı grup: Danimarka ≈ %41, Türkiye %30, Brezil
 • reversed: yön ters.
 • 41%: Danimarka.
 • 48.0%: en üst beşte birin 2025 payı.
+• 6.4 and 7.5: en alt beşte birin payı ve üst/alt oranıyla karıştırılmış.
 
 ## Q
 SRC: Yoksulluk slayt 13 · Gelir payları
@@ -402,12 +430,14 @@ TR: En üst pay en alttakinin kaç katı?
 - 8.0 times
 - 41.6 times
 - 9.5 times
+- 6.4 times
 HINT: 48.0 / 6.4.
 EX: **Doğru cevap: 7.5 kat.**
 **Diğer şıklar neden yanlış?**
 • 8.0: 2023 (ve OECD 2022) oranı.
 • 41.6: fark (48.0 − 6.4) kat sanılmış.
 • 9.5: 2006 oranı.
+• 6.4: alt beşte birin payı oran sanılmış; 48.0 / 6.4 = 7.5.
 
 ## Q
 SRC: Yoksulluk slayt 12 · OECD ve G20
@@ -417,6 +447,7 @@ TR: OECD verisinde Türkiye'nin sırası neydi?
 - lowest in the OECD sample
 - highest in both samples
 - close to the OECD median of 0.312
+- lowest in the G20 sample
 HINT: G20'de yalnızca Brezilya daha yüksek.
 EX: **Doğru cevap: OECD'de üçüncü, G20'de ikinci en yüksek.**
 G20 (OECD verisi): Brezilya 0.451, Türkiye 0.427, Meksika 0.400, ABD 0.396.
@@ -424,6 +455,7 @@ G20 (OECD verisi): Brezilya 0.451, Türkiye 0.427, Meksika 0.400, ABD 0.396.
 • lowest: tersine en yükseklerden.
 • highest in both: OECD'de Kosta Rika ve Şili, G20'de Brezilya daha yüksek.
 • near median: medyandan çok yüksek.
+• lowest: tersine, G20'de ikinci en yüksek.
 
 ## Q
 SRC: Yoksulluk slayt 14 · Transferler
@@ -433,6 +465,7 @@ TR: Bu fark neyi gösterir?
 - Türkiye's market income is more equal than the EU's
 - Türkiye has no pension system
 - Eurostat and TÜİK use identical income definitions
+- Social transfers increase inequality in Türkiye
 HINT: Transferlerin yeniden dağıtım etkisi.
 EX: **Doğru cevap: emekli maaşı dışı transferler Türkiye'de çok daha az yeniden dağıtıyor.**
 Transfersiz Gini: Türkiye 52.3, AB 47.8; emekli maaşı dahil 45.0 ve 34.1; bütün transferlerle 43.9 ve 29.2.
@@ -440,6 +473,7 @@ Transfersiz Gini: Türkiye 52.3, AB 47.8; emekli maaşı dahil 45.0 ve 34.1; bü
 • market income more equal: transfersiz Gini Türkiye'de daha yüksek (52.3).
 • no pensions: emekli maaşı Giniyi 52.3'ten 45.0'a düşürüyor.
 • identical: TÜİK sahibinin oturduğu konutun tahmini kirasını katar, Eurostat katmaz.
+• increase: Gini 1.1 puan düşüyor; transferler eşitsizliği azaltıyor ama az.
 
 ## Q
 SRC: Yoksulluk slayt 14 · Tanım farkı
@@ -449,6 +483,7 @@ TR: TÜİK ile Eurostat arasındaki tanım farkı nedir?
 - Eurostat includes the estimated rent of owner-occupied housing, which TÜİK excludes
 - TÜİK measures consumption, Eurostat measures wealth
 - Eurostat does not adjust for household size
+- TÜİK excludes all social transfers from income
 HINT: Hocanın kırmızıyla vurguladığı not.
 EX: **Doğru cevap: TÜİK konut sahibinin tahmini kirasını katar.**
 Bu yüzden TÜİK'in 0.410'u (41.0) Eurostat'ın 43.9'undan farklı.
@@ -456,6 +491,7 @@ Bu yüzden TÜİK'in 0.410'u (41.0) Eurostat'ın 43.9'undan farklı.
 • reversed: yön ters.
 • consumption vs wealth: ikisi de harcanabilir gelir.
 • household size: ikisi de düzeltir.
+• transfers: slaytın vurguladığı fark ev sahibinin konut kirası tahmini.
 
 ## Q
 SRC: Kitap Böl. 27 · Neden önemli?
@@ -465,6 +501,7 @@ TR: Eşitsizliğin olumsuz ekonomik ya da siyasal etkileri yüzünden önemli ol
 - intrinsic reasons
 - inequality of opportunity
 - absolute poverty arguments
+- relative poverty arguments
 HINT: İçsel ve araçsal.
 EX: **Doğru cevap: araçsal nedenler.**
 İçsel nedenler eşitsizliğin kendi başına adaletsiz olduğunu söyler.
@@ -472,6 +509,7 @@ EX: **Doğru cevap: araçsal nedenler.**
 • intrinsic: kendi başına adaletsizlik.
 • opportunity: eşitsizliğin bir biçimi, gerekçe türü değil.
 • absolute poverty: yoksulluk kavramı.
+• relative poverty: bir ölçüm yaklaşımı; eşitsizliğin neden önemli olduğu gerekçesi değil.
 
 ## Q
 SRC: Sınav tarzı · Kesişen Lorenz eğrileri
@@ -556,6 +594,7 @@ TR: Ortalama gelir artarken hangisi mümkündür?
 - Poverty and inequality must always move in the same direction
 - Inequality always falls when the economy grows
 - Poverty can never fall unless inequality falls first
+- Inequality must rise whenever poverty falls
 HINT: Dağılım kimin ne kadar kazandığını belirler.
 EX: **Doğru cevap: yoksulluk düşerken eşitsizlik artabilir.**
 Kalkınma sicili ortalama gelir, yoksulluk ve eşitsizliği birlikte değerlendirmeli.
@@ -563,6 +602,7 @@ Kalkınma sicili ortalama gelir, yoksulluk ve eşitsizliği birlikte değerlendi
 • same direction: zorunlu değil.
 • always falls: Brezilya 1981–2001'de büyürken dağılım neredeyse hiç değişmedi.
 • never fall: yoksullar da kazanırsa yoksulluk eşitsizlik artarken bile düşebilir.
+• must rise: zorunlu bir ilişki yok; yalnızca olası bir sonuç.
 
 ## Q
 SRC: Yoksulluk slayt 18 · Hedefleme
@@ -572,12 +612,14 @@ TR: Hedefli yardımın tipik erişim sorunu nedir?
 - Distance, fees and service quality
 - Informal workers lacking coverage
 - Excessive universal entitlement
+- Free riding by high-income households in universal programmes
 HINT: Tablo: evrensel, hedefli, sosyal sigorta.
 EX: **Doğru cevap: tespit, damgalanma, dışlanma.**
 **Diğer şıklar neden yanlış?**
 • distance, fees: evrensel sunumun (kamu sağlığı) sorunu.
 • informal workers: sosyal sigortanın sorunu.
 • universal entitlement: hedeflemenin tanımına ters.
+• universal: evrensel programlar üzerine bir tartışma; hedeflemenin tipik sorunu tanımlama, damgalanma ve dışlanma.
 
 ## Q
 SRC: Kitap Box 27.4 · Rejimler
@@ -587,12 +629,14 @@ TR: İskandinav ülkelerindeki, bütün riskleri tek çatıda toplayan rejim han
 - The liberal regime
 - The corporatist regime
 - The developmental regime
+- The residual safety-net regime
 HINT: Ulusal dayanışma.
 EX: **Doğru cevap: sosyal demokrat (evrensel).**
 **Diğer şıklar neden yanlış?**
 • liberal: hedeflemeye eğilimli, dar risk tanımı (İngiliz kökenli).
 • corporatist: meslek ya da sektöre dayalı zorunlu üyelikle risk paylaşımı (kıta Avrupası).
 • developmental: Esping-Andersen'in üç tipinden biri değil.
+• residual: asgari ve ihtiyaç tespitli yardım liberal rejimin özelliği.
 
 ## Q
 SRC: Kitap Böl. 27 · Kendiliğinden hedefleme
@@ -602,6 +646,7 @@ TR: MGNREGA hangi hedefleme yöntemini kullanır?
 - Administrative targeting based on a household income threshold
 - Universal provision regardless of need
 - Contribution-based social insurance
+- Conditional cash transfers tied to school attendance
 HINT: Maharashtra programından uyarlandı.
 EX: **Doğru cevap: iş şartıyla kendiliğinden hedefleme.**
 İdari hedeflemenin örneği Brezilya'nın Bolsa Família programı (gelir eşiği).
@@ -609,6 +654,7 @@ EX: **Doğru cevap: iş şartıyla kendiliğinden hedefleme.**
 • income threshold: idari hedefleme (Bolsa Família).
 • universal: herkes için olurdu.
 • social insurance: prim temelli.
+• conditional transfers: okula devam şartlı nakit transfer başka bir araç; MGNREGA iş şartıyla kendiliğinden hedefler.
 
 ## Q
 SRC: Kitap Box 27.5 · Sosyal fonlar
@@ -618,6 +664,7 @@ TR: İlk sosyal fon (Bolivya) neyi amaçladı?
 - finance universal pensions for all citizens
 - provide microfinance loans to women entrepreneurs
 - fund participatory budgeting in Brazilian cities
+- privatize state-run mines to attract foreign investment
 HINT: 1980'lerin uyum dönemi.
 EX: **Doğru cevap: uyumun sosyal maliyetlerini (işten çıkarılan madenciler) karşılamak.**
 Sosyal fonlar zamanla acil yardımdan topluluk odaklı kalkınmaya kaydı; 2000'de 50'den fazla ülkede.
@@ -625,6 +672,7 @@ Sosyal fonlar zamanla acil yardımdan topluluk odaklı kalkınmaya kaydı; 2000'
 • universal pensions: sosyal fonlar küçük ölçekli, hedefli projelerdi.
 • microfinance: Grameen.
 • participatory budgeting: Porto Alegre ve öteki Brezilya belediyeleri.
+• privatize: fon özelleştirme aracı değildi; işten çıkarılan madencilerin uyum maliyetini hafifletti.
 
 ## Q
 SRC: Yoksulluk slayt 19 · Değerlendirme
@@ -634,6 +682,7 @@ TR: Son slayta göre hangisi doğru?
 - Improved national averages guarantee that no group is excluded
 - A single indicator is sufficient if it is measured accurately
 - Lived experience is irrelevant once income is measured
+- Policy effects can be read directly from before-and-after averages
 HINT: Nedensellik uyarısı.
 EX: **Doğru cevap: sonra gelmek neden olmak değildir.**
 Güvenilir değerlendirme maddi koşulları, dağılımı, temel hizmetleri, sosyal korumayı ve yaşanan deneyimi birlikte inceler.
@@ -641,4 +690,5 @@ Güvenilir değerlendirme maddi koşulları, dağılımı, temel hizmetleri, sos
 • no exclusion: iyileşen ortalamalar dışlanmayla birlikte olabilir.
 • single indicator: tamamlayıcı ölçüler gerekir.
 • irrelevant: güvenlik, onur ve katılım kanıtı gerekir.
+• before and after: slayt tam tersini söylüyor; ardışıklık nedensellik değil.
 `);

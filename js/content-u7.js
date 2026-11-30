@@ -51,6 +51,7 @@ TR: Büyüme ve çevre hakkında hangisi doğru?
 - Economic growth always reduces pollution once income passes a threshold
 - Growth never provides resources for cleaner technology
 - A country that improves its local environment cannot be importing pollution-intensive goods
+- Pollution always rises in proportion to income, so growth must stop
 HINT: Box 18.2 Çin.
 EX: **Doğru cevap: yüksek gelir tek başına garanti değil.**
 Çin büyümesi gelirleri artırırken ağır kirlilik yarattı. Bir ülke yerel çevresini iyileştirirken kirliliği başka yerde yaratan malları ithal edebilir.
@@ -58,6 +59,7 @@ EX: **Doğru cevap: yüksek gelir tek başına garanti değil.**
 • always reduces: slayt bunu garanti etmez.
 • never provides: büyüme sanitasyon ve temiz teknoloji için kaynak sağlayabilir.
 • cannot be importing: slayt tam tersini söyler.
+• always rises: kitap gelirin tek başına belirleyici olmadığını söyler; iki yönde de garanti yok.
 
 ## Q
 SRC: Kitap Böl. 18 · Merkezî paradoks
@@ -67,6 +69,7 @@ TR: Merkezî paradoks nedir?
 - environmental protection always reduces economic growth
 - poor countries pollute more than rich countries
 - natural capital can always be replaced by produced capital
+- sustainable development requires zero economic growth
 HINT: Böl. 18'in açılışı.
 EX: **Doğru cevap: refah için büyüme gerekir ama büyüme çevreyi bozup refahı düşürür.**
 Paradoksla ilişkili iki özellik: müştereklerin trajedisi ve kolektif eylem sorunu.
@@ -74,6 +77,7 @@ Paradoksla ilişkili iki özellik: müştereklerin trajedisi ve kolektif eylem s
 • always reduces growth: paradoksun ifadesi değil.
 • poor countries pollute more: kitap tarihsel emisyonların zengin ülkelerde yoğunlaştığını vurgular (25 ülke tarihsel emisyonun %75'i).
 • always replaced: zayıf sürdürülebilirlik varsayımı.
+• zero growth: paradoks kalkınmanın gerekli ama çevreye zararlı olması; büyümeyi sıfırlama önerisi değil.
 
 ## Q
 SRC: Kitap Böl. 18 · Zayıf sürdürülebilirlik
@@ -83,6 +87,7 @@ TR: Zayıf sürdürülebilirlik ne varsayar?
 - critical natural capital must be preserved because it cannot be substituted
 - economic growth must stop to protect the environment
 - only renewable resources may be used
+- environmental damage can be ignored as long as GDP grows
 HINT: Toplam sermaye stoku.
 EX: **Doğru cevap: doğal ve üretilmiş sermaye ikame edilebilir.**
 Bu bakışta yenilenemeyen kaynakların tüketilmesi, istihdam ve teknoloji gibi başka sermaye biçimleri artıyorsa sorun sayılmaz.
@@ -90,6 +95,7 @@ Bu bakışta yenilenemeyen kaynakların tüketilmesi, istihdam ve teknoloji gibi
 • critical capital: güçlü sürdürülebilirlik.
 • stop growth: kavramın tanımı değil.
 • only renewable: tanım değil.
+• ignored: zayıf sürdürülebilirlik de toplam sermaye stokunun korunmasını ister; doğal sermaye kaybını yok saymaz.
 
 ## Q
 SRC: Çevre slayt 4 · I = PAT
@@ -99,6 +105,7 @@ TR: I = PAT'de A nedir?
 - Adaptation to climate impacts
 - Agriculture's share of output
 - Atmospheric carbon concentration
+- Area of land under cultivation
 HINT: Nüfus × refah × teknoloji.
 EX: **Doğru cevap: refah (kişi başı tüketim).**
 Etki (I) nüfus (P), refah (A) ve teknolojinin (T) birleşik fonksiyonu. Tartışma vurgunun nereye konacağı.
@@ -106,6 +113,7 @@ Etki (I) nüfus (P), refah (A) ve teknolojinin (T) birleşik fonksiyonu. Tartı�
 • adaptation: iklim yanıtı, I = PAT'nin bileşeni değil.
 • agriculture: ilgisiz.
 • atmospheric carbon: etkinin bir sonucu olabilir, bileşen değil.
+• area: A refah, yani kişi başı tüketim.
 
 ## Q
 SRC: Kitap Box 18.1 · Müştereklerin trajedisi
@@ -115,6 +123,7 @@ TR: Müştereklerin trajedisi neyi anlatır?
 - a government seizing common land for private owners
 - the failure of markets to provide private goods
 - countries agreeing to share climate costs fairly
+- the overuse of private property because owners ignore future values
 HINT: Otlak, atmosfer.
 EX: **Doğru cevap: ortak kaynağın aşırı kullanımı.**
 Kolektif eylem sorunu ise herkesin faydalanacağı ama maliyeti yüzünden kimsenin tek başına üstlenmeyeceği eylem.
@@ -122,6 +131,7 @@ Kolektif eylem sorunu ise herkesin faydalanacağı ama maliyeti yüzünden kimse
 • seizing common land: çitleme (Böl. 4, Box 4.1).
 • private goods: kamusal mallar sorunu ayrı.
 • share costs fairly: CBDR tartışması, trajedinin tanımı değil.
+• private property: Hardin'in örneği ortak kullanılan kaynak.
 
 ## Q
 SRC: Çevre slayt 2 · Sürdürülebilir kalkınma
@@ -131,6 +141,7 @@ TR: Sürdürülebilir kalkınma nedir?
 - maximizing GDP growth while ignoring environmental damage
 - stopping all use of natural resources
 - protecting the environment regardless of present livelihoods
+- transferring environmental costs to future generations to finance present growth
 HINT: Brundtland 1987.
 EX: **Doğru cevap: bugünün ihtiyacını gelecek nesillerin yeteneğini koruyarak karşılamak.**
 Ekonomik refahı, toplumsal adaleti ve çevreyi birleştirir; bugünkü adalet de önemli (ormana bağımlı toplulukların geçimi).
@@ -138,6 +149,7 @@ Ekonomik refahı, toplumsal adaleti ve çevreyi birleştirir; bugünkü adalet d
 • ignore damage: tanımın tersi.
 • stop all use: sürdürülebilir kullanım hedeflenir.
 • regardless of livelihoods: slayt geçim kaynaklarının gözetilmesini ister.
+• transferring costs: tanımın tam tersi.
 
 ## Q
 SRC: Sınav tarzı · Birden çok amaca hizmet eden önlem
@@ -215,6 +227,7 @@ TR: Sel koruması ve kuraklığa dayanıklı ürün neyin örneğidir?
 - mitigation
 - a just transition
 - a nationally determined contribution
+- resilience through emergency savings
 HINT: İklim etkisinin zararını azaltmak.
 EX: **Doğru cevap: uyum.**
 Azaltım nedene (emisyon), uyum sonuca (zarar), dayanıklılık toparlanmaya yöneliktir. Sulak alan onarımı birden çok amaca hizmet edebilir.
@@ -222,6 +235,7 @@ Azaltım nedene (emisyon), uyum sonuca (zarar), dayanıklılık toparlanmaya yö
 • mitigation: yenilenebilir elektrik, temiz ulaşım.
 • just transition: etkilenen işçilere destek.
 • NDC: Paris kapsamında ulusal plan.
+• resilience: dayanıklılık örnekleri güvenilir hizmet, birikim ve acil destek; sel koruma ve kuraklığa dayanıklı ürün uyum.
 
 ## Q
 SRC: Çevre slayt 10 · Paris
@@ -231,6 +245,7 @@ TR: Paris Anlaşması hakkında hangisi doğru?
 - Paris sets legally binding emission targets for every country, like Kyoto
 - Countries update their NDCs only once, in 2030
 - The global stocktake takes place every year
+- Paris requires only developed countries to submit NDCs
 HINT: NDC'ler 5 yılda bir; stocktake 5 yılda bir.
 EX: **Doğru cevap: antlaşma bağlayıcı, hedefe ulaşmak uluslararası bağlayıcı değil.**
 Ülkeler NDC'leri beş yılda bir güncelleyip güçlendirir; küresel değerlendirme beş yılda bir; COP'lar normalde oybirliğiyle karar alır.
@@ -238,6 +253,7 @@ EX: **Doğru cevap: antlaşma bağlayıcı, hedefe ulaşmak uluslararası bağla
 • like Kyoto: Kyoto bağlayıcı hedef ve uyum mekanizması içeriyordu; Paris farklı.
 • once in 2030: her beş yılda bir.
 • every year: COP'lar yıllık, küresel değerlendirme beş yılda bir.
+• developed only: Paris'te bütün taraflar NDC sunar; Kyoto'dan farkı bu.
 
 ## Q
 SRC: Çevre slayt 11 · COP31
@@ -247,6 +263,7 @@ TR: COP31'de Antalya Paktı'nın önündeki ana engel neydi?
 - Disagreement over the location of the next COP
 - The withdrawal of Türkiye as host
 - A dispute over ozone-depleting substances
+- A refusal by developing countries to discuss adaptation
 HINT: AB ve kırılgan ülkeler metni zayıf buldu.
 EX: **Doğru cevap: fosil yakıt dili (ve finansman anlaşmazlıkları).**
 Yine de adil geçiş işbirliği, uyumun ölçülmesi ve sonraki küresel değerlendirmede ilerleme oldu; elektrik payı %35 hedefi gönüllüydü.
@@ -254,6 +271,7 @@ Yine de adil geçiş işbirliği, uyumun ölçülmesi ve sonraki küresel değer
 • location: slaytta geçmiyor.
 • Türkiye withdrew: Türkiye ev sahibiydi, müzakereleri Avustralya yürüttü.
 • ozone: Montreal Protokolü (1987).
+• adaptation: tersine, uyum ölçümünde ilerleme sağlandı.
 
 ## Q
 SRC: Kitap Böl. 18 · Kyoto
@@ -263,6 +281,7 @@ TR: Kyoto Protokolünü özel kılan neydi?
 - It set the 1.5°C goal and five-yearly NDCs
 - It created UNEP in 1972
 - It established the Sustainable Development Goals
+- It replaced national targets with a global carbon tax
 HINT: Bağlayıcı hedefler.
 EX: **Doğru cevap: bağlayıcı hedefler ve uyum mekanizması.**
 Paris (2015) onun yerini almak üzere kabul edildi.
@@ -270,6 +289,7 @@ Paris (2015) onun yerini almak üzere kabul edildi.
 • 1.5°C and NDCs: Paris.
 • UNEP 1972: Stockholm sonrası.
 • SDGs: 2015, BM Genel Kurulu.
+• carbon tax: Kyoto'da küresel karbon vergisi yok; zorunlu ulusal hedefler var.
 
 ## Q
 SRC: Çevre slayt 8 · İklim adaleti
@@ -279,6 +299,7 @@ TR: İklim adaleti hangisidir?
 - All countries should bear exactly equal emission cuts regardless of history or capacity
 - Climate change affects all people in the same way
 - Justice requires stopping all economic activity in polluting industries immediately
+- Responsibility should depend only on current emissions, not historical ones
 HINT: Sorumluluk ve kapasite farklı.
 EX: **Doğru cevap: en az katkı yapanlar ağır etkilenebilir; katılım gerekir.**
 Adil geçiş kirletici sanayilere bağımlı işçi ve bölgeleri destekler.
@@ -286,6 +307,7 @@ Adil geçiş kirletici sanayilere bağımlı işçi ve bölgeleri destekler.
 • equal cuts: CBDR+C ilkesi tam da farklılaştırmayı savunur.
 • same way: slayt eşitsiz kırılganlığı vurgular.
 • stop immediately: adil geçiş tersine geçişin maliyetlerini paylaşmayı ister.
+• current only: kitap tarihsel emisyonları vurgular (25 ülke tarihsel emisyonların %75'i).
 
 ## Q
 SRC: Kitap Böl. 18 · CBDR
@@ -295,6 +317,7 @@ TR: CBDR+C ilkesini taraflar nasıl yorumlar?
 - Both emphasize only the "common" side
 - Developed countries emphasize the "differentiated" side to avoid commitments
 - The principle has fully resolved justice conflicts in climate negotiations
+- Both emphasize only the "differentiated" side
 HINT: Ahlaki çıkmaz.
 EX: **Doğru cevap: gelişmekte olanlar "farklılaştırılmış", gelişmişler "ortak" tarafı vurgular.**
 İlke yaygın kullanılsa da adalet çıkmazını çözmedi (Okereke).
@@ -302,6 +325,7 @@ EX: **Doğru cevap: gelişmekte olanlar "farklılaştırılmış", gelişmişler
 • both common: yorumlar ayrışır.
 • reversed: yönler ters.
 • fully resolved: kitap tam tersini söyler.
+• both differentiated: gelişmiş ülkeler "ortak" tarafı vurgular.
 
 ## CARD Box 18.6: COP25'te "hırs" kavgası
 COP25 (Madrid, 2019): yaklaşık 27,000 kişi Paris Anlaşması'nın kural kitabını tamamlamaya çalıştı. Konferans **hırs düzeyi, Madde 6 (karbon piyasaları), şeffaflık ve iklim taahhütlerinin takvimi** konularında uzlaşamadı.
@@ -398,6 +422,7 @@ TR: Tamamlanan drenaj ___, azalan aksama ___.
 - an outcome; an output
 - an activity; an input
 - an input; an output
+- an outcome; an input
 HINT: Mantıksal çerçeve.
 EX: **Doğru cevap: çıktı; sonuç.**
 Drenaj inşa etmek faaliyettir; tamamlanmış drenaj çıktı; aksamanın azalması sonuç.
@@ -405,6 +430,7 @@ Drenaj inşa etmek faaliyettir; tamamlanmış drenaj çıktı; aksamanın azalma
 • reversed: sıralama ters.
 • activity, input: inşa etme süreci faaliyettir; azalan aksama girdi değil.
 • input: tamamlanmış drenaj bir girdi değil, faaliyetin ürünü.
+• outcome–input: drenaj çıktı, azalan kesinti sonuç.
 
 ## Q
 SRC: Kitap Böl. 28 · Proje döngüsü
@@ -414,6 +440,7 @@ TR: Baum'un proje döngüsü modeline yöneltilen eleştiri nedir?
 - It ignores the appraisal stage
 - It was designed for private firms rather than development agencies
 - It has no evaluation stage
+- It requires beneficiaries to finance the whole project
 HINT: Dünya Bankası için geliştirildi.
 EX: **Doğru cevap: basit ve katı; bırakma ya da sonlandırma olasılığını tanımaz.**
 Aşamalar: belirleme, hazırlık, değerlendirme, uygulama, sonrası değerlendirme; değerlendirme yeni proje fikrine dönüşür.
@@ -421,6 +448,7 @@ Aşamalar: belirleme, hazırlık, değerlendirme, uygulama, sonrası değerlendi
 • ignores appraisal: değerlendirme (appraisal) aşaması var.
 • private firms: Dünya Bankası süreçleri için.
 • no evaluation: son aşama evaluation.
+• financing: modelin eleştirisi değil; eleştiri basit ve katı olması, terk ya da sonlandırma ihtimalini görmemesi.
 
 ## Q
 SRC: Kitap Box 28.3 · IRR
@@ -430,6 +458,7 @@ TR: İç verim oranı nedir?
 - the discount factor for Year 1
 - the ratio of total benefits to total costs without discounting
 - the interest rate on the project's loan
+- the share of the budget spent in the first year
 HINT: Geçiş değeri.
 EX: **Doğru cevap: NPV'yi sıfır yapan iskonto oranı.**
 Tablo 28.1 örneğinde %13.5: proje bu orana kadar kabul edilebilir. Projeleri sıralarken NPV daha güvenilir.
@@ -437,6 +466,7 @@ Tablo 28.1 örneğinde %13.5: proje bu orana kadar kabul edilebilir. Projeleri s
 • discount factor: 1/(1 + r).
 • undiscounted ratio: iskonto yok; IRR iskontoya dayanır.
 • loan rate: finansal analizde kredi faizi (örnekte %8); IRR değil.
+• first year: IRR net bugünkü değeri sıfırlayan iskonto oranı.
 
 ## Q
 SRC: Kitap Box 28.1 · İskonto faktörü
@@ -446,6 +476,7 @@ TR: %8 ile 1. yılın 100'ünün bugünkü değeri?
 - 108
 - 92
 - 85.7
+- 100
 HINT: 100/1.08.
 EX: **Doğru cevap: yaklaşık 92.6.**
 **Adım adım:** DF = 1/1.08 = 0.926; 100 × 0.926 = 92.6. 2. yılda 100/1.08² = 85.7.
@@ -453,6 +484,7 @@ EX: **Doğru cevap: yaklaşık 92.6.**
 • 108: bileşik (gelecek) değer, iskonto değil.
 • 92: 100 − 8, doğrusal yaklaşım.
 • 85.7: 2. yılın bugünkü değeri.
+• 100: iskonto hiç uygulanmamış; 100 / 1.08 ≈ 92.6.
 
 ## Q
 SRC: Kitap Böl. 28 · CEA
@@ -462,6 +494,7 @@ TR: CEA ne zaman CBA'nın yerine kullanılır?
 - When the project generates sales revenue
 - When the discount rate is unknown
 - When there are no stakeholders
+- When the project has only one stakeholder
 HINT: İnsan hayatına değer biçmek.
 EX: **Doğru cevap: fayda parayla ölçülmesi zor olduğunda.**
 CEA aynı sonuca en ucuz yolu arar (verimlilik yaklaşımı: belli bütçeyle en çok çıktı).
@@ -469,6 +502,7 @@ CEA aynı sonuca en ucuz yolu arar (verimlilik yaklaşımı: belli bütçeyle en
 • sales revenue: CBA ve finansal analiz uygulanabilir.
 • unknown discount rate: o zaman IRR kullanılabilir.
 • no stakeholders: her projenin paydaşı var.
+• one stakeholder: ölçüt paydaş sayısı değil; faydanın parayla ölçülmesinin zorluğu.
 
 ## Q
 SRC: Kitap Böl. 28 · Finansal ve ekonomik analiz
@@ -478,6 +512,7 @@ TR: Ekonomik analiz finansal analizden nasıl ayrılır?
 - Economic analysis ignores environmental effects
 - Financial analysis includes all external benefits to society
 - They are identical except for the currency used
+- Economic analysis counts only the project's cash flows to the implementing agency
 HINT: Domates fabrikası örneği.
 EX: **Doğru cevap: ulusal ekonomiye toplam etki, dışsallıklar ve gölge fiyatlar.**
 Finansal analiz ticari kârlılığı ve finansman planını ölçer. Kitaptaki örnekte çiftçiler katılınca IRR %22.5'e çıkıyor.
@@ -485,6 +520,7 @@ Finansal analiz ticari kârlılığı ve finansman planını ölçer. Kitaptaki 
 • ignores environment: tersine dışsallıklar ekonomik analizin önemli parçası.
 • financial includes all: finansal analiz projenin iç fayda ve maliyetleriyle sınırlı.
 • identical: amaçları farklı.
+• cash flows: bu finansal analizin tanımı.
 
 ## Q
 SRC: Çevre slayt 14 · Paydaşlar
@@ -494,6 +530,7 @@ TR: Proje planlamasında anlamlı katılım ne ister?
 - only consultation with municipal authorities
 - that all stakeholders have identical priorities
 - that technical assessments replace local knowledge
+- that decisions are taken before stakeholders are informed
 HINT: Yerel bilgi ve eşitsiz etki.
 EX: **Doğru cevap: sesi zayıf gruplar dahil kararları etkileyebilme.**
 Yerel bilgi tıkalı drenleri, güvensiz yolları, kırılgan sakinlerin engellerini gösterebilir.
@@ -501,6 +538,7 @@ Yerel bilgi tıkalı drenleri, güvensiz yolları, kırılgan sakinlerin engelle
 • only authorities: paydaşlar sakinler, işletmeler, çiftçiler ve aşağı havzayı da kapsar.
 • identical priorities: öncelikler farklıdır.
 • replace local knowledge: yerel bilgi teknik değerlendirmenin kaçırdığını gösterir.
+• before informing: katılım karar üzerinde gerçek etki demek.
 ## CARD Proje değerlendirmesinde belirsizlik: senaryoyla sınamak
 Hocanın örnek sorusu 19 bu kartın konusundan.
 • **Maliyet etkinliği**: açıkça tanımlı **tek bir sonuca** ulaşmanın maliyetini karşılaştırır (ör. önlenen okul kapanma günü başına maliyet). Sonuç parayla ölçülemiyorsa kullanışlı.

@@ -43,12 +43,14 @@ TR: Adam Smith ne savundu?
 - countries should protect infant industries until they can compete
 - employers and owners of capital capture most benefits while workers benefit least
 - supply and demand do not automatically balance, so the state must guide the economy
+- colonies should supply raw materials to the home country under exclusive trade rules
 HINT: Görünmez el.
 EX: **Doğru cevap: görünmez el ve devlet müdahalesizliği.**
 **Diğer şıklar neden yanlış?**
 • infant industries: List (ve Hamilton), ekonomik milliyetçilik.
 • owners capture benefits: Marx.
 • supply and demand do not balance: Keynes.
+• exclusive trade: merkantilizm; Smith tam da buna karşı serbest piyasayı savundu.
 
 ## Q
 SRC: Slayt 3.7 · List
@@ -58,6 +60,7 @@ TR: Friedrich List neyin erken örneğidir?
 - comparative advantage and free trade
 - the big push theory of coordinated investment
 - neoliberal deregulation
+- the surplus labour theory of industrialization
 HINT: Klasik liberallere erken tepki.
 EX: **Doğru cevap: ekonomik milliyetçilik.**
 List daha ileri Avrupa uluslarını yakalamak için yerli sanayi ve bilimsel bilgiyi geliştirecek korumacılık istedi.
@@ -65,6 +68,7 @@ List daha ileri Avrupa uluslarını yakalamak için yerli sanayi ve bilimsel bil
 • comparative advantage: Ricardo.
 • big push: Rosenstein-Rodan (1940'lar).
 • neoliberal: Hayek, Friedman (20. yüzyıl).
+• surplus labour: Arthur Lewis (1950'ler).
 
 ## Q
 SRC: Slayt 3.8 · Gerschenkron
@@ -74,6 +78,7 @@ TR: Gerschenkron ne savundu?
 - Developing countries should delink from the world economy
 - Development occurs in five universal stages
 - Institutions reduce transaction costs and create path dependence
+- Commodity exporters face declining terms of trade
 HINT: Geç sanayileşenler, devlet + iş dünyası.
 EX: **Doğru cevap: devlet–özel sektör işbirliği ve ithal teknoloji.**
 Bol kaynak ve emekte; sermaye malları ve altyapı öncülüğünde; milliyetçilik ve otoriterlik ideolojileriyle.
@@ -81,6 +86,7 @@ Bol kaynak ve emekte; sermaye malları ve altyapı öncülüğünde; milliyetçi
 • delink: radikal bağımlılık (Frank, Amin; Böl. 4).
 • five stages: Rostow.
 • institutions: North.
+• terms of trade: Prebisch ve Singer.
 
 ## Q
 SRC: Slayt 3.9 · Keynes
@@ -90,6 +96,7 @@ TR: Keynes'in fikirlerini hangisi yansıtır?
 - Market prices always clear, so the state should only protect property rights
 - Developing countries face declining terms of trade
 - Government bureaucrats make poor choices and waste resources
+- Developing countries should pass through five universal stages of growth
 HINT: Büyük Buhran.
 EX: **Doğru cevap: devlet yönlendirmesiyle tam istihdam.**
 Keynes'e göre arz ve talep kendiliğinden dengelenmez.
@@ -97,6 +104,7 @@ Keynes'e göre arz ve talep kendiliğinden dengelenmez.
 • markets always clear: neoliberal/klasik görüş.
 • terms of trade: Prebisch–Singer.
 • bureaucrats: neoliberal eleştiri.
+• five stages: Rostow.
 
 ## Q
 SRC: Slayt 3.13 · Rostow
@@ -106,6 +114,7 @@ TR: Büyük ölçekli tarım ve sanayiye geçiş, hızlı kentleşme hangi aşam
 - the traditional stage
 - the drive to maturity
 - the age of mass consumption
+- the transition stage
 HINT: Üçüncü aşama.
 EX: **Doğru cevap: kalkış (take-off).**
 Sıra: geleneksel → geçiş → kalkış → olgunluğa yürüyüş → kitlesel tüketim.
@@ -113,6 +122,7 @@ Sıra: geleneksel → geçiş → kalkış → olgunluğa yürüyüş → kitles
 • traditional: çoğunlukla tarımsal, geçimlik.
 • drive to maturity: çeşitlenme, ithalata daha az bağımlılık.
 • mass consumption: Batı'nın ulaştığı son aşama.
+• transition: iç ve dış pazarların gelişmesiyle geleneksel aşamayı aşındıran aşama; hızlı kentleşme ve büyük ölçekli sanayi kalkışta.
 
 ## Q
 SRC: Slayt 3.12 · Modernleşme kuramı
@@ -122,6 +132,7 @@ TR: Modernleşme kuramları neyi öngördü?
 - the core extracts surplus from the periphery, so delinking is necessary
 - development is the expansion of substantive freedoms
 - there is no single institutional recipe for development
+- markets work best when the state only protects property rights
 HINT: Rostow bu yaklaşımın temsilcisi.
 EX: **Doğru cevap: Batı'nın modern kopyalarına dönüşüm.**
 Soğuk Savaş'ta Batı kendi kalkınma modelini ve bloğuyla bağları güçlendirmek istedi.
@@ -129,6 +140,7 @@ Soğuk Savaş'ta Batı kendi kalkınma modelini ve bloğuyla bağları güçlend
 • core extracts surplus: bağımlılık kuramı (modernleşmeye itiraz).
 • substantive freedoms: Sen.
 • no single recipe: Rodrik.
+• minimal state: neoliberalizm (1980'ler), modernleşme kuramı değil.
 
 --- LESSON u2b | B | Kalkınma iktisadının doğuşu ve ithal ikamesi
 FX: Rosenstein-Rodan :: büyük itiş: dalga etkisi güçlü projelere yoğunlaş, büyük altyapı (dış yardımla)
@@ -172,12 +184,14 @@ TR: Büyük itiş kuramı neyi savundu?
 - moving surplus labour from agriculture to industry without raising wages
 - increasing taxation of commodity exporters to curb luxury imports
 - dismantling regulations that distort markets
+- delinking from the world economy to end dependence
 HINT: Dalga etkisi ve altyapı.
 EX: **Doğru cevap: dalga etkili projeler + dış yardımla altyapı.**
 **Diğer şıklar neden yanlış?**
 • surplus labour: Lewis.
 • tax exporters: Nurkse.
 • dismantle regulations: neoliberalizm.
+• delinking: radikal bağımlılık okulunun önerisi.
 
 ## Q
 SRC: Slayt 3.17 · Hirschman
@@ -187,6 +201,7 @@ TR: Hirschman'a göre bağlantılar ne zaman gelişir?
 - the economy opened fully to foreign competition
 - foreign aid financed all infrastructure
 - the industry was owned by a multinational corporation
+- the strategic industry exported its output without local processing
 HINT: Devlet zorunlu kılarsa.
 EX: **Doğru cevap: yerel girdi ve yerel işleme zorunluluğu.**
 Geri bağlantı: girdi sağlayan sanayiler; ileri bağlantı: çıktıyı işleyenler.
@@ -194,6 +209,7 @@ Geri bağlantı: girdi sağlayan sanayiler; ileri bağlantı: çıktıyı işley
 • full opening: Hirschman bağlantıların kendiliğinden oluşacağını düşünmez.
 • foreign aid: Rosenstein-Rodan'ın altyapı vurgusu.
 • multinational ownership: konuyla ilgisiz.
+• export unprocessed: tersine; Hirschman çıktının ihracattan önce yerelde işlenmesini şart koşar.
 
 ## Q
 SRC: Slayt 3.18 · Lewis
@@ -203,12 +219,14 @@ TR: Lewis'in artık emek kuramı neyi ima ediyordu?
 - wages would rise sharply as soon as industrialization began
 - agriculture should be protected from industrial competition
 - developing countries should specialize in commodities
+- developing countries should rely on foreign aid to fill a savings gap
 HINT: Ücret artmadan göç.
 EX: **Doğru cevap: ücret artmadan göç, erken aşamada yüksek kâr.**
 **Diğer şıklar neden yanlış?**
 • wages rise sharply: tam tersi; artık emek ücretleri sabit tutar.
 • protect agriculture: kuramın önerisi değil.
 • specialize in commodities: kalkınma iktisatçıları emtiaya dayanmayı sorunlu gördü (Prebisch–Singer).
+• savings gap: dış yardım ve finansman açığı mantığı; Lewis'in artık emek argümanı değil.
 
 ## Q
 SRC: Slayt 3.20 · Prebisch–Singer
@@ -233,6 +251,7 @@ TR: Latin Amerika'da ISI neden tıkandı?
 - Excessive exports of manufactured goods caused trade surpluses
 - Governments refused to protect infant industries
 - The Washington Consensus required higher tariffs
+- Commodity prices rose so much that industry became unnecessary
 HINT: Küçük pazar, kalite, borç.
 EX: **Doğru cevap: küçük pazar, ihraç edilemeyen düşük kalite, ödenemeyen borç.**
 1980'lerin başında borç krizi ve IMF/Dünya Bankası koşulluluğu ISI'yi bitirdi.
@@ -240,6 +259,7 @@ EX: **Doğru cevap: küçük pazar, ihraç edilemeyen düşük kalite, ödenemey
 • trade surpluses: tersine ISI malları ihraç edilemedi.
 • refused protection: ISI tam da korumaya dayanıyordu.
 • higher tariffs: Washington Uzlaşısı ticaret serbestleşmesi istedi.
+• commodity boom: ISI'nin sorunları küçük pazar, düşük kalite ve dış borçtu.
 
 ## Q
 SRC: Slayt 3.18 · Nurkse
@@ -249,12 +269,14 @@ TR: Nurkse ne önerdi?
 - Free trade to lower the price of imported luxuries
 - Moving surplus labour to cities without raising wages
 - Relying on foreign direct investment instead of taxation
+- Concentrating investment in a few strategic industries with strong linkages
 HINT: Vergi ve devlet öncülüğü.
 EX: **Doğru cevap: ihracatçıları ve zenginleri vergile.**
 **Diğer şıklar neden yanlış?**
 • free trade: dönemin iktisatçıları ticarete önemli rol vermedi.
 • surplus labour: Lewis.
 • FDI: önerisi değil.
+• strategic industries: Hirschman'ın bağlantı yaklaşımı.
 
 ## Q
 SRC: Sınav tarzı · Hirschman, geri bağlantı
@@ -360,6 +382,7 @@ TR: Krueger'e göre devlet müdahalesi neye yol açar?
 - backward and forward linkages
 - path dependence in institutions
 - declining terms of trade
+- the flying geese pattern of industrial relocation
 HINT: Korunan bebek sanayiler örneği.
 EX: **Doğru cevap: rant kollama.**
 Gümrük korumasından fayda sağlayanlar korumanın sürmesi için lobi yapar; koruma işlevsizleşebilir.
@@ -367,6 +390,7 @@ Gümrük korumasından fayda sağlayanlar korumanın sürmesi için lobi yapar; 
 • linkages: Hirschman.
 • path dependence: North.
 • terms of trade: Prebisch–Singer.
+• flying geese: Box 3.3, Japon öncülüğünde sanayilerin yer değiştirmesi.
 
 ## Q
 SRC: Kitap Böl. 3 · Washington Uzlaşısı
@@ -376,6 +400,7 @@ TR: Hangisi Washington Uzlaşısı politikasıdır?
 - Protecting infant industries with high tariffs
 - Requiring local content and local processing before export
 - Expanding state ownership in strategic sectors
+- Keeping the exchange rate overvalued to make imported inputs cheap
 HINT: Denk bütçe, düşük enflasyon, özelleştirme, deregülasyon, serbest ticaret.
 EX: **Doğru cevap: özelleştirme.**
 Devlete kalan roller: yabancı yatırımı teşvik, mülkiyet hakkı, temel eğitim ve sağlık.
@@ -383,6 +408,7 @@ Devlete kalan roller: yabancı yatırımı teşvik, mülkiyet hakkı, temel eği
 • high tariffs: ISI.
 • local content: Hirschman'ın bağlantı politikası.
 • state ownership: uzlaşının tam tersi.
+• overvalued rate: ISI dönemine özgü; Washington Uzlaşısı rekabetçi kur savundu.
 
 ## Q
 SRC: Slayt 3.30 · Kalkınmacı devlet
@@ -392,6 +418,7 @@ TR: Hangisi kalkınmacı devletin özelliği DEĞİLDİR?
 - Maintaining enough policy autonomy from business to discipline it
 - Forcing firms to export to achieve larger trade surpluses
 - Helping domestic firms move into new technologies and markets
+- Tying subsidies and credit to firms' export performance
 HINT: İç piyasada rekabet ve ihracat baskısı.
 EX: **Doğru cevap: rekabetten süresiz koruma (özellik değil).**
 Kalkınmacı devletler iç piyasada sert rekabet yarattı ve ihracata zorladı; koruma disiplinle birlikteydi.
@@ -399,6 +426,7 @@ Kalkınmacı devletler iç piyasada sert rekabet yarattı ve ihracata zorladı; 
 • autonomy: iş çıkarlarından özerklik.
 • export: ihracat zorunluluğu.
 • new technologies: yabancı şirketlerden öğrenme ve yükseltme.
+• export performance: desteği performansa bağlamak (destek + disiplin) kalkınmacı devletin özelliği.
 
 ## Q
 SRC: Slayt 3.31 · North
@@ -408,6 +436,7 @@ TR: North'a göre kurumlar ne yapar?
 - should be copied from successful Western countries as a single recipe
 - matter less than capital accumulation for development
 - are the same thing as organizations such as courts and firms
+- determine growth only through the amount of foreign aid a country receives
 HINT: Yeni kurumsal iktisat.
 EX: **Doğru cevap: işlem maliyetini azaltır, yol bağımlılığı yaratır.**
 Gelişmekte olan ülkelerin sorunu üretken faaliyeti caydıran kurumların sürmesi.
@@ -415,6 +444,7 @@ Gelişmekte olan ülkelerin sorunu üretken faaliyeti caydıran kurumların sür
 • single recipe: Rodrik tam tersini söyler.
 • less than capital: NIE kurumları merkeze alır.
 • same as organizations: North ayrımı: kurumlar kurallar, örgütler o kurallar içinde işleyenler (Böl. 8 slaytı: sözleşme hukuku kurum, mahkeme örgüt).
+• foreign aid: North'un kurumsal yaklaşımında yok.
 
 ## Q
 SRC: Kitap Box 3.3 · Uçan kazlar
@@ -424,6 +454,7 @@ TR: Uçan kazlar düzeni neyi anlatır?
 - the sequential stages of growth proposed by Rostow
 - capital flight from developing to developed countries
 - the triple alliance of state, multinationals and domestic firms in Brazil
+- the movement of rural labour into urban industry without wage increases
 HINT: Box 3.3, Kojima.
 EX: **Doğru cevap: Japonya'nın rekabet edemediği sanayileri bölgeye aktarması.**
 Ücretler ve beceri arttıkça sanayiler düzende daha geriye geçer.
@@ -431,6 +462,7 @@ EX: **Doğru cevap: Japonya'nın rekabet edemediği sanayileri bölgeye aktarmas
 • Rostow: beş aşama, tek ülkenin yolu.
 • capital flight: ilgisiz.
 • triple alliance: Evans, Brezilya (Böl. 4).
+• rural labour: Lewis'in artık emek kuramı.
 
 ## Q
 SRC: Slayt 3.28 · Washington Uzlaşısı
@@ -440,6 +472,7 @@ TR: 1990'ların başında Dünya Bankası ve IMF yardımı neye bağlandı?
 - import substitution industrialization
 - the big push
 - the Sustainable Development Goals
+- the Marshall Plan for postwar reconstruction
 HINT: Koşulluluk.
 EX: **Doğru cevap: Washington Uzlaşısı.**
 Gelişmekte olan ülke seçkinlerinin çoğu da Keynesçi kalkınma iktisadından soğumuştu ve yeni tavsiyeyi istekle benimsedi.
@@ -447,6 +480,7 @@ Gelişmekte olan ülke seçkinlerinin çoğu da Keynesçi kalkınma iktisadında
 • ISI: tam tersine, koşulluluk ISI'yi zayıflattı.
 • big push: 1940'ların sonu – 1960'lar.
 • SDGs: 2015.
+• Marshall Plan: 1948'de Avrupa'nın yeniden inşası; 1990'ların koşulluluğu değil.
 
 ## Q
 SRC: Slayt 3.32 · Rodrik
@@ -456,6 +490,7 @@ TR: Rodrik'in katkısı nedir?
 - historically generated political institutions are the only cause of growth
 - institutions should be removed so that markets can operate freely
 - developing countries must follow five stages of growth
+- copying the institutions of the United States guarantees growth everywhere
 HINT: Teşhis, reçete değil.
 EX: **Doğru cevap: tek reçete yok, yerel koşullara uygunluk.**
 Böl. 8'de de Rodrik bağlama özgü teşhis ve aktif kalkınma politikasıyla anılır.
@@ -463,4 +498,5 @@ Böl. 8'de de Rodrik bağlama özgü teşhis ve aktif kalkınma politikasıyla a
 • political institutions: Acemoglu ve Robinson (ama "tek neden" demezler).
 • remove institutions: neoliberal karikatür; NIE kurumları merkeze alır.
 • five stages: Rostow.
+• copying the US: Rodrik'in tam karşı çıktığı tek reçete fikri.
 `);

@@ -48,6 +48,7 @@ TR: Çıktı %5, nüfus %2, istihdam %1 artıyor. Hangisi doğru?
 - Output per worker and per person both grow by about 3%
 - Output per person grows faster than output per worker
 - Output per person grows by about 7%
+- Output per worker grows by about 3% and output per person by about 4%
 HINT: Çıkar.
 EX: **Doğru cevap: çalışan başı ≈ %4, kişi başı ≈ %3.**
 **Adım adım:** 5 − 1 = 4 (çalışan başı), 5 − 2 = 3 (kişi başı). Kesin: 3.96 ve 2.94. İstihdam nüfustan yavaş büyüdüğü için kişi başına düşen çalışan azalıyor.
@@ -55,6 +56,7 @@ EX: **Doğru cevap: çalışan başı ≈ %4, kişi başı ≈ %3.**
 • both 3%: istihdam ile nüfus aynı sanılmış.
 • per person faster: istihdam nüfustan yavaş büyüyor, tersi olur.
 • 7%: büyüme oranları toplanmış.
+• swapped: ikisi ters çevrilmiş: çalışan başına 5 − 1 = 4, kişi başına 5 − 2 = 3.
 
 ## Q
 SRC: Büyüme slayt 4 · Harrod–Domar
@@ -64,6 +66,7 @@ TR: Yatırım %20, aşınma %3; oran 2.5 ve 4. Kapasite büyümeleri?
 - 8% for X and 5% for Y
 - 2% for X and 5% for Y
 - 5% for both
+- 11% for X and 8% for Y
 HINT: s/v − δ.
 EX: **Doğru cevap: %5 ve %2.**
 **Adım adım:** 20/2.5 = 8, 8 − 3 = 5; 20/4 = 5, 5 − 3 = 2.
@@ -71,6 +74,7 @@ EX: **Doğru cevap: %5 ve %2.**
 • 8 and 5: aşınma düşülmemiş.
 • reversed: yüksek oran (daha çok sermaye gereksinimi) daha DÜŞÜK büyüme verir.
 • both 5%: oran farkı yok sayılmış.
+• 11 and 8: amortisman çıkarılacağına eklenmiş (8 + 3, 5 + 3).
 
 ## Q
 SRC: Büyüme slayt 3–4 · Harrod–Domar sınırı
@@ -80,6 +84,7 @@ TR: Ek yatırım finansmanı neden tek başına daha yüksek üretimi garanti et
 - Because the capital-output ratio always rises when investment rises
 - Because saving and investment are unrelated in a closed economy
 - Because depreciation is always larger than gross investment
+- Because higher investment always lowers the saving rate
 HINT: Kapasite ≠ kullanılan kapasite.
 EX: **Doğru cevap: beceri, altyapı ve talep.**
 Oran sabit varsayılan bir sermaye gereksinimidir; kapasitenin kullanılması tamamlayıcı kaynaklara bağlı.
@@ -87,6 +92,7 @@ Oran sabit varsayılan bir sermaye gereksinimidir; kapasitenin kullanılması ta
 • ratio always rises: model oranı sabit varsayar.
 • unrelated: kapalı ekonomi ölçütünde tasarruf yatırımı finanse eder.
 • depreciation larger: örneklerde yatırım payı/oran aşınmadan büyük.
+• saving rate: yatırım tasarruf oranını düşürmez; sorun yeni kapasitenin kullanılıp kullanılamayacağı.
 
 ## Q
 SRC: Büyüme slayt 4 · Sermaye-çıktı oranı
@@ -96,12 +102,14 @@ TR: Sermaye-çıktı oranı nasıl tanımlanır?
 - the share of output that is saved
 - the annual share of capital that wears out
 - the elasticity of output with respect to capital
+- the ratio of capital income to labour income
 HINT: v.
 EX: **Doğru cevap: birim çıktı başına gereken sermaye.**
 **Diğer şıklar neden yanlış?**
 • share saved: tasarruf (yatırım) payı s.
 • wears out: aşınma oranı δ.
 • elasticity: büyüme muhasebesindeki sermaye ağırlığı (örneğin 0.4).
+• capital income: gelir dağılımı ölçüsü; sermaye–hasıla oranı birim çıktı başına gereken sermaye.
 
 --- LESSON u4b | S | Solow modeli ve yakınsama
 FX: Azalan marjinal verim :: tek girdi artarken ek çıktı azalır
@@ -164,6 +172,7 @@ TR: Bu sayılar neyi gösterir?
 - Increasing returns to scale
 - Constant marginal productivity of capital
 - Diminishing returns to scale
+- Increasing marginal productivity of capital
 HINT: Tek girdi ve bütün girdiler.
 EX: **Doğru cevap: azalan marjinal verim + ölçeğe sabit getiri.**
 Eşit sermaye eklemeleri +1.66, sonra +1.27 getiriyor (azalan). İki girdi birlikte iki katına çıkınca çıktı tam iki katı (sabit getiri).
@@ -171,6 +180,7 @@ Eşit sermaye eklemeleri +1.66, sonra +1.27 getiriyor (azalan). İki girdi birli
 • increasing returns: çift girdi çıktıyı ikiden fazla katlamıyor.
 • constant marginal: ek çıktı azalıyor.
 • diminishing returns to scale: çıktı tam ikiye katlanıyor.
+• increasing: ek çıktı 1.66'dan 1.27'ye düşüyor; marjinal verim azalıyor.
 
 ## Q
 SRC: Büyüme slayt 8 · Solow
@@ -180,6 +190,7 @@ TR: k = 100, y = 40, s = %20, n = %2, δ = %5. İşçi başı sermaye yılda ne 
 - 8 units
 - 3 units
 - 6 units
+- 7 units
 HINT: 8 − 5 − 2.
 EX: **Doğru cevap: 1.**
 **Adım adım:** brüt yatırım 0.20 × 40 = 8; yenileme 0.05 × 100 = 5; yeni işçileri donatma 0.02 × 100 = 2; kalan 1.
@@ -187,6 +198,7 @@ EX: **Doğru cevap: 1.**
 • 8: brüt yatırımın tamamı artış sanılmış.
 • 3: yalnızca aşınma düşülmüş.
 • 6: yalnızca yeni işçi payı düşülmüş.
+• 7: yatırım gereksiniminin kendisi (yenileme 5 + yeni işçiler 2); artış 8 − 7 = 1.
 
 ## Q
 SRC: Büyüme slayt 9 · Tasarruf
@@ -196,6 +208,7 @@ TR: Solow'da tasarruf oranının kalıcı artışı ne yapar?
 - permanently raises the long-run growth rate of output per worker
 - has no effect on output per worker
 - lowers output per worker because consumption falls
+- raises the long-run level of output per worker but lowers its long-run growth rate
 HINT: Düzey etkisi.
 EX: **Doğru cevap: geçici hızlanma, kalıcı düzey artışı.**
 Sürekli daha hızlı büyüme ancak süregelen teknolojik ilerlemeyle olur. Daha çok tasarruf bugünkü tüketimden fedakârlık demek.
@@ -203,6 +216,7 @@ Sürekli daha hızlı büyüme ancak süregelen teknolojik ilerlemeyle olur. Dah
 • permanently raises growth: azalan verim yüzünden sermaye birikimi kalıcı büyüme sağlamaz.
 • no effect: düzey yükselir.
 • lowers output: tüketim düşer, çıktı düzeyi yükselir.
+• lowers growth: uzun dönem büyümeyi teknoloji belirler; tasarruf onu değiştirmez.
 
 ## Q
 SRC: Büyüme slayt 10 · Düzey ve büyüme
@@ -212,6 +226,7 @@ TR: Düzey avantajı ile büyüme avantajı arasındaki temel fark nedir?
 - The level advantage eventually disappears, while the growth advantage stays constant
 - Both create the same proportional gap after twenty years
 - The level advantage always ends up higher than the growth advantage
+- The growth advantage keeps income a constant 10% above the baseline, while the level advantage widens over time
 HINT: 163.5/148.6 = 1.10.
 EX: **Doğru cevap: düzey avantajı sabit oran, büyüme avantajı açılan oran.**
 Temel yol (100, %2) 148.6; 163.5/148.6 = 1.10, 180.6/148.6 ≈ 1.22 ve büyüyor.
@@ -219,6 +234,7 @@ Temel yol (100, %2) 148.6; 163.5/148.6 = 1.10, 180.6/148.6 ≈ 1.22 ve büyüyor
 • disappears: oran %10'da sabit kalır.
 • same gap: 1.10 ile 1.22 farklı.
 • always higher: 20 yılda büyüme avantajı (180.6) zaten önde.
+• swapped: düzey ve büyüme üstünlükleri yer değiştirmiş.
 
 ## Q
 SRC: Büyüme slayt 11–12 · Koşullu yakınsama
@@ -228,6 +244,7 @@ TR: A (40 → hedef 60) ve B (60 → hedef 100) açıklarının yarısını kapa
 - Both reach 70, so the gap closes
 - A reaches 60 and B reaches 100
 - The gap narrows to 10 because poorer economies grow faster
+- A reaches 45 and B reaches 70
 HINT: Her ekonomi kendi hedefine.
 EX: **Doğru cevap: 50 ve 80, fark 30'a açılır.**
 **Adım adım:** A: 40 + ½(60 − 40) = 50; B: 60 + ½(100 − 60) = 80.
@@ -235,6 +252,7 @@ EX: **Doğru cevap: 50 ve 80, fark 30'a açılır.**
 • both 70: mutlak yakınsama (ortak hedef) varsayılmış.
 • 60 and 100: hedeflere tam ulaşılmış sanılmış; yalnızca yarısı kapanıyor.
 • gap narrows: yoksulluk tek başına daha hızlı büyüme garanti etmez.
+• 45 and 70: açığın yarısı yerine dörtte biri kapatılmış.
 
 ## Q
 SRC: Büyüme slayt 11 · Mutlak ve koşullu
@@ -244,12 +262,14 @@ TR: Koşullu ve mutlak yakınsama ayrımı hangisi?
 - Conditional convergence means poor countries always catch up with rich ones
 - Absolute convergence depends on each country's saving rate, conditional convergence does not
 - They are two names for the same prediction
+- Conditional convergence applies only to rich countries and absolute convergence only to poor ones
 HINT: Kendi hedefi mi, ortak hedef mi?
 EX: **Doğru cevap: kendi hedefine yaklaşma vs. ortak hedef.**
 **Diğer şıklar neden yanlış?**
 • always catch up: koşullu yakınsama bunu iddia etmez.
 • reversed: koşullu yakınsama temellere (tasarruf vb.) bağlıdır.
 • same: farklı öngörüler.
+• country groups: ayrım ülke grubuna değil, varış noktasına göre.
 
 ## Q
 SRC: Büyüme slayt 7 · Durağan durum
@@ -259,6 +279,7 @@ TR: Solow durağan durumunda ne olur?
 - total output stops growing
 - capital per worker keeps rising because investment is positive
 - the saving rate falls to zero
+- output per worker keeps growing at the saving rate
 HINT: Yatırım = (δ + n)k.
 EX: **Doğru cevap: işçi başı değerler sabit, toplam çıktı istihdamla büyür.**
 Yatırım yalnızca yenilemeye ve yeni işçileri donatmaya yeter.
@@ -266,6 +287,7 @@ Yatırım yalnızca yenilemeye ve yeni işçileri donatmaya yeter.
 • total output stops: istihdam artıyorsa toplam çıktı büyür.
 • keeps rising: pozitif yatırımın tamamı yenileme ve genişlemeye gider.
 • saving zero: tasarruf oranı sabit kalır.
+• saving rate: teknoloji sabitken durağan durumda çalışan başına çıktı büyümez.
 
 ## Q
 SRC: Sınav tarzı · Koşullu yakınsama
@@ -347,6 +369,7 @@ TR: Maliyet 100, firma 80, öteki firmalar 50. Özel ve toplumsal net fayda?
 - Private +30, social −20
 - Private −20, social −20
 - Private +80, social +130
+- Private −20, social +50
 HINT: Özel: 80 − 100; toplumsal: 80 + 50 − 100.
 EX: **Doğru cevap: −20 ve +30.**
 Firma projeyi reddeder ama toplum kazanabilir: yayılma, Ar-Ge desteği için gerekçe (Romer 1990).
@@ -354,6 +377,7 @@ Firma projeyi reddeder ama toplum kazanabilir: yayılma, Ar-Ge desteği için ge
 • reversed: işaretler yer değiştirmiş.
 • both −20: dışsal fayda unutulmuş.
 • +80, +130: maliyet düşülmemiş.
+• +50: yalnızca öbür firmaların kazancı alınmış; sosyal net fayda 80 + 50 − 100 = 30.
 
 ## Q
 SRC: Büyüme slayt 17 · Modeller
@@ -363,6 +387,7 @@ TR: Solow–Swan'da işçi başı çıktıda sürekli büyümeyi ne sağlar?
 - A higher saving rate
 - A higher capital-output ratio
 - Faster population growth
+- Diminishing returns to capital
 HINT: Çekince: teknik ilerleme dışsal.
 EX: **Doğru cevap: dışsal teknik ilerleme.**
 Tasarruf gelir düzeyini yükseltir, kalıcı büyümeyi değil.
@@ -370,6 +395,7 @@ Tasarruf gelir düzeyini yükseltir, kalıcı büyümeyi değil.
 • saving: düzey etkisi.
 • capital-output ratio: Harrod–Domar kavramı; yüksek oran büyümeyi düşürür.
 • population growth: işçi başı sermayeyi seyreltir.
+• diminishing returns: azalan getiri birikimle büyümeyi durdurur; sürdürmez.
 
 ## Q
 SRC: Büyüme slayt 17 · AK modeli
@@ -379,12 +405,14 @@ TR: AK modeli birikimle büyümeyi nasıl sürdürür?
 - assumes a fixed capital-output ratio and a demand constraint
 - treats technical progress as externally given
 - relies on non-rival ideas produced by research
+- assumes that faster population growth raises output per worker
 HINT: Çekince: azalan getiri yok.
 EX: **Doğru cevap: geniş sermayede azalan getiri yok.**
 **Diğer şıklar neden yanlış?**
 • fixed ratio: Harrod–Domar.
 • externally given: Solow.
 • non-rival ideas: Romer.
+• population: AK modelinin dayanağı geniş sermayede azalan getirinin olmaması.
 
 ## Q
 SRC: Büyüme slayt 15 · İçsel büyüme
@@ -394,12 +422,14 @@ TR: Araştırmanın toplumsal getirisi neden özel getiriden büyük olabilir?
 - Research is always subsidized by the government
 - Firms overestimate the benefits of research
 - Diminishing returns make ideas less valuable over time
+- Ideas are rival, so only one firm can use a method at a time
 HINT: Rakip olmayan fikirler.
 EX: **Doğru cevap: fikirler rakip değildir, faydası yayılır.**
 **Diğer şıklar neden yanlış?**
 • always subsidized: destek bir sonuç önerisi, neden değil.
 • overestimate: tersine özel ödüller toplumsal faydayı eksik gösterir.
 • diminishing returns: içsel büyüme kuramları tam da süren büyümeyi açıklar.
+• rival: tam tersi; fikirler rakip değildir, bu yüzden taşar.
 
 ## Q
 SRC: Büyüme slayt 14 · Beşeri sermaye
@@ -409,6 +439,7 @@ TR: Beşeri sermaye ve bilgi hakkında hangisi doğru?
 - Human capital can be transferred between firms at zero cost like any idea
 - Training always translates into output regardless of equipment and jobs
 - In the augmented Solow model, human capital automatically raises permanent growth
+- Knowledge, unlike human capital, can never spill over between firms
 HINT: Kişide somutlaşır.
 EX: **Doğru cevap: beşeri sermaye kişide, bilgi paylaşılabilir.**
 Eğitim kalitesi, pratik, ekipman ve uygun işler öğrenmenin çıktıya dönüşüp dönüşmeyeceğini belirler.
@@ -416,6 +447,7 @@ Eğitim kalitesi, pratik, ekipman ve uygun işler öğrenmenin çıktıya dönü
 • zero cost: beşeri sermaye kişiyle birlikte hareket eder.
 • always translates: ekipman ve uygun iş gerekir.
 • automatically permanent: tablodaki çekince tam tersini söyler.
+• never spills over: tersine, bilgi paylaşılabilir; taşma bilginin ulaşmasına ve kullanılabilmesine bağlı.
 
 --- LESSON u4d | M | Büyüme muhasebesi, kalkınma muhasebesi ve yapısal dönüşüm
 FX: $g_Y = \alpha g_K + (1-\alpha)(g_L + g_h) + g_{TFP}$ :: büyüme muhasebesi (α sermaye ağırlığı)
@@ -501,6 +533,7 @@ TR: Çıktı %5; sermaye 6 (0.4), istihdam 2 (0.6), beceri 1 (0.6). TFP kalınt�
 - About 1.4 percentage points
 - About 4.2 percentage points
 - About −4.0 percentage points
+- About 2.0 percentage points
 HINT: 5 − 2.4 − 1.2 − 0.6.
 EX: **Doğru cevap: 0.8 puan.**
 **Adım adım:** sermaye 2.4, istihdam 1.2, beceri 0.6; toplam 4.2; kalıntı 5 − 4.2 = 0.8.
@@ -508,6 +541,7 @@ EX: **Doğru cevap: 0.8 puan.**
 • 1.4: beceri katkısı unutulmuş (emek kalitesi ölçülmemiş).
 • 4.2: ölçülen girdilerin toplam katkısı.
 • −4.0: ağırlıklar kullanılmadan büyüme oranları doğrudan çıkarılmış (5 − 6 − 2 − 1).
+• 2.0: istihdamın katkısı (0.6 × 2 = 1.2) unutulmuş.
 
 ## Q
 SRC: Büyüme slayt 23 · Emek kalitesi
@@ -517,6 +551,7 @@ TR: Emek kalitesi ölçülmezse TFP kalıntısı ne olur?
 - falls to zero
 - remains 0.8% because production is identical
 - rises to 5%
+- falls to about 0.2%
 HINT: Beceri katkısı 0.6 kalıntıya eklenir.
 EX: **Doğru cevap: %1.4'e çıkar (yeniden sınıflandırma).**
 Ölçülen girdi katkısı 4.2 yerine 3.6; kalıntı 5 − 3.6 = 1.4. Kalıntı karşılaştırmaları sermaye, emek ve işçi yeteneklerinin tutarlı tanımlarını gerektirir.
@@ -524,6 +559,7 @@ EX: **Doğru cevap: %1.4'e çıkar (yeniden sınıflandırma).**
 • zero: tersine artar.
 • remains 0.8: üretim aynı ama ayrıştırma değişir.
 • 5%: bütün girdiler unutulmuş gibi.
+• 0.2: beceri katkısı kalıntıya eklenecekken bir kez daha çıkarılmış (0.8 − 0.6).
 
 ## Q
 SRC: Büyüme slayt 22 · Kalıntı
@@ -533,6 +569,7 @@ TR: TFP kalıntısı hakkında hangisi doğru?
 - It measures only the effect of new inventions
 - It identifies the causal effect of industrial policy
 - It is always the largest component of growth
+- It is always zero when markets are competitive
 HINT: Ölçüm seçimleri neyin kalacağını belirler.
 EX: **Doğru cevap: icattan fazlasını yakalar.**
 Uzayan saatleri sayıp yalnız çalışan sayısını kullanmak verimliliği abartır. Büyüme muhasebesi tek başına politika etkisini kanıtlamaz.
@@ -540,6 +577,7 @@ Uzayan saatleri sayıp yalnız çalışan sayısını kullanmak verimliliği aba
 • only inventions: icat bir etken.
 • causal effect: muhasebe nedensellik belirlemez.
 • always largest: örnekte 0.8/5; Young'a göre Doğu Asya'da girdiler baskındı.
+• always zero: kalıntı rekabetten bağımsız; ölçülmeyen her şeyi içerir.
 
 ## Q
 SRC: Büyüme slayt 24 · Young ve Hsieh
@@ -549,6 +587,7 @@ TR: Young–Hsieh tartışması esas olarak ne hakkındaydı?
 - whether East Asian countries grew at all
 - whether industrial policy was illegal under WTO rules
 - whether foreign aid caused East Asian growth
+- whether population growth or migration explained East Asian growth
 HINT: Miktarlar vs. fiyatlar.
 EX: **Doğru cevap: muhasebe yöntemi ve varsayımlar.**
 Hsieh Singapur ve Tayvan için daha yüksek verimlilik buldu. Anlaşmazlık teknolojinin ya da sanayi politikasının önemsiz olduğunu göstermez.
@@ -556,6 +595,7 @@ Hsieh Singapur ve Tayvan için daha yüksek verimlilik buldu. Anlaşmazlık tekn
 • grew at all: hızlı büyüme tartışmasızdı; soru kaynağıydı.
 • WTO rules: ilgisiz.
 • foreign aid: tartışmanın konusu değil.
+• population: tartışma verimlilik tahmininin yöntemi üzerine.
 
 ## Q
 SRC: Büyüme slayt 27 · Kalkınma muhasebesi
@@ -565,6 +605,7 @@ TR: B'de girdiler iki katı, TFP %50 yüksek. İşçi başı çıktı kaç kat?
 - 2.5 times
 - 2 times
 - 4 times
+- 1.5 times
 HINT: Çarp.
 EX: **Doğru cevap: 3 kat.**
 **Adım adım:** girdilerin birlikte iki katı → çıktı 2 kat; TFP × 1.5 → 2 × 1.5 = 3.
@@ -572,6 +613,7 @@ EX: **Doğru cevap: 3 kat.**
 • 2.5: 2 + 0.5 toplanmış; faktörler çarpılır.
 • 2: TFP farkı unutulmuş.
 • 4: iki girdi ayrı ayrı ikiye katlanıp çarpılmış (2 × 2); sabit getiride birlikte iki kat.
+• 1.5: yalnızca TFP farkı alınmış; girdilerin iki katı olması unutulmuş (2 × 1.5 = 3).
 
 ## Q
 SRC: Büyüme slayt 29 · Yeniden dağılım
@@ -581,6 +623,7 @@ TR: 10 ve 30; paylar 70/30'dan 60/40'a. Ortalama yüzde kaç artar?
 - 10%
 - 2%
 - 20%
+- 33.3%
 HINT: 16'dan 18'e.
 EX: **Doğru cevap: %12.5.**
 **Adım adım:** önce 0.7 × 10 + 0.3 × 30 = 16; sonra 0.6 × 10 + 0.4 × 30 = 18; (18 − 16)/16 = %12.5.
@@ -588,6 +631,7 @@ EX: **Doğru cevap: %12.5.**
 • 10%: istihdam payındaki değişim (puan).
 • 2%: ortalamadaki artış miktarı (2 birim) yüzde sanılmış.
 • 20%: 2/10 gibi yanlış paydayla.
+• 33.3: yüksek verimli sektörün istihdam payındaki artışla (30'dan 40'a) karıştırılmış.
 
 ## Q
 SRC: Büyüme slayt 30 · Yaklaşımlar
@@ -597,6 +641,7 @@ TR: Sektörel ve faktör muhasebesi katkıları neden toplanmaz?
 - Because sectoral accounting measures levels while factor accounting measures prices
 - Because factor accounting ignores capital
 - Because sectoral accounting is only used for agriculture
+- Because sectoral accounting double-counts exports
 HINT: Örtüşme.
 EX: **Doğru cevap: aynı büyümenin örtüşen kısımlarını tarif ederler.**
 Büyüme muhasebesi zamanı, kalkınma muhasebesi ülkeleri, sektörel muhasebe faaliyetleri izler.
@@ -604,6 +649,7 @@ Büyüme muhasebesi zamanı, kalkınma muhasebesi ülkeleri, sektörel muhasebe 
 • levels vs prices: ikisi de büyüme kaynaklarını tarif eder.
 • ignores capital: faktör muhasebesi sermayeyi içerir.
 • only agriculture: her sektör.
+• exports: ihracatla ilgisi yok; iki yaklaşım aynı büyümenin örtüşen parçalarını anlatır.
 
 ## Q
 SRC: Büyüme slayt 26 · Kalkınma ve büyüme muhasebesi
@@ -613,6 +659,7 @@ TR: Kalkınma muhasebesi büyüme muhasebesinden nasıl ayrılır?
 - Development accounting uses only TFP, growth accounting only capital
 - Development accounting establishes historical causes; growth accounting does not
 - They are identical
+- Growth accounting compares economies at one point in time, while development accounting follows one economy over time
 HINT: Ülkeler arası düzey vs. zaman içi değişim.
 EX: **Doğru cevap: ülkeler arası düzey ile zaman içindeki değişim.**
 Kalkınma muhasebesi işçi başı sermaye, beceri ve üretken etkinliği karşılaştırır; tarihsel ve kurumsal nedenleri açık bırakır.
@@ -620,6 +667,7 @@ Kalkınma muhasebesi işçi başı sermaye, beceri ve üretken etkinliği karş�
 • only TFP / only capital: ikisi de girdileri ve TFP'yi içerir.
 • establishes causes: hiçbiri nedenleri belirlemez.
 • identical: farklı sorular.
+• swapped: tanımlar ters çevrilmiş.
 
 ## Q
 SRC: Büyüme slayt 32 · Otomasyon
@@ -629,6 +677,7 @@ TR: Otomasyon örneğinden çıkan sonuç nedir?
 - Automation always reduces total output
 - Displaced workers are always re-employed at higher wages
 - The public sector bears no cost from the programme
+- Credit programmes should be judged only by the increase in total output
 HINT: Kimin kazandığı.
 EX: **Doğru cevap: toplam çıktı geniş paylaşımı garanti etmez.**
 Sahipler kâr, kalan işçiler beceri ya da ücret kazanabilir; yerinden edilenler güvencesizleşebilir; kamu kredi maliyeti ve geri ödeme riski taşır.
@@ -636,6 +685,7 @@ Sahipler kâr, kalan işçiler beceri ya da ücret kazanabilir; yerinden edilenl
 • reduces output: örnekte üretim artıyor.
 • always re-employed: slayt güvencesiz iş ya da kayıp kazanç olasılığını söylüyor.
 • no cost: kamu kredi maliyeti ve risk taşır.
+• output only: slayt tam tersini söylüyor; ücret, iş güvencesi ve beceri erişimi de izlenmeli.
 ## Q
 SRC: Sınav tarzı · Ölçülmeyen beceriler ve TFP
 EN: A growth-accounting study of an economy whose workers became much better educated counts only the number of workers and omits labour quality. Compared with a study that includes labour quality, what will it report?

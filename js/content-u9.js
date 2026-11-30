@@ -2,12 +2,14 @@ CONTENT.push(String.raw`
 === UNIT u9 | Örnek sınav | Hocanın Örnek Soruları | Hocanın yüklediği 20 örnek soru, hafta hafta; cevaplar kitap ve slaytlardan doğrulandı
 
 --- LESSON u9a | 1 | Hafta 1–3: kalkınma ve SDG, kuramlar, büyüme
-FX: 20 soru, her biri 5 şıklı (A–E) :: "tek en iyi cevap"; hesap sorusu yok
-FX: Hafta 1: 2 · Hafta 2: 3 · Hafta 3: 3 :: Hafta 4: 2 · 5: 2 · 6: 3 · 7: 2 · 8: 3
+FX: Gerçek sınav 30–40 soru, 5 şıklı :: hoca: "çok matematiksel soru yok"; yanlışlar doğruları götürür
+FX: Örnek kâğıt 20 soru: Hafta 1: 2 · 2: 3 · 3: 3 :: Hafta 4: 2 · 5: 2 · 6: 3 · 7: 2 · 8: 3
+FX: Net = doğru − yanlış ÷ 4 (varsayım) :: en az bir şıkkı eleyebiliyorsan işaretle, eleyemiyorsan boş bırak
 FX: İki soru tipi :: senaryo (kavramı tanı) ve kitap ayrıntısı (tablo, Box, yazar)
 
-## CARD Sınav nasıl olacak? Örnek sorulardan çıkanlar
-Hoca 20 soruluk bir örnek kâğıt yükledi: "Choose the single best answer to each of the 20 questions." Her soruda **5 şık (A–E)** var. Bu bölümde 20 sorunun hepsi, doğru cevabı ve öbür dört şıkkın neden yanlış olduğu var. Cevaplar kitaptan ve slaytlardan tek tek doğrulandı.
+## CARD Sınav nasıl olacak? Hocanın söyledikleri ve örnek kâğıt
+**Hocanın söyledikleri:** sınav **30–40 soru** civarında, **5 şıklı**, **çok matematiksel soru yok** ve **yanlışlar doğruları götürüyor**.
+Hoca ayrıca 20 soruluk bir örnek kâğıt yükledi: "Choose the single best answer to each of the 20 questions." Bu bölümde 20 sorunun hepsi, doğru cevabı ve öbür dört şıkkın neden yanlış olduğu var. Cevaplar kitaptan ve slaytlardan tek tek doğrulandı. Gerçek sınav daha uzun olacağı için aşağıdaki haftalık oranları 30–40 soruya ölçekle (deneme 35 soru kullanıyor).
 | Hafta (soru) | Konu | Uygulamada |
 | 1 (2) | Kalkınma ve SDG | Böl. 1 ve SDG |
 | 2 (3) | Kalkınma ve azgelişmişlik kuramları | Böl. 3 ve Böl. 4 |
@@ -22,7 +24,22 @@ Hoca 20 soruluk bir örnek kâğıt yükledi: "Choose the single best answer to 
 • **Kitap ayrıntısı soruları**: Tablo 1.2, Box 3.3, Box 12.4, Box 13.3, Box 18.6, Booth ile Rowntree. Kitaptaki kutular (Box) ve yazar adları (Hirschman, Harvey, Evans, Hira, Dunning, Veltmeyer) önemli.
 • Şıklar birbirine çok benzer; fark çoğu zaman **tek bir koşulda**. Tanımın her koşulunu şıkta tek tek ara.
 :::ipucu Deneme sınavı buna göre ayarlandı
-Deneme artık 20 soru, 5 şık, bu haftalık dağılımla. Önce sınav tarzı (5 şıklı) sorulardan seçiyor; hesap sorusu koymuyor. Süre duyurulmadı; deneme 60 dakika varsayıyor.
+Deneme 35 soru, 5 şık, bu haftalık oranlarla; hesap üreticisi kullanmıyor ve sonuçta net hesaplıyor. Uygulamadaki soruların hepsi artık 5 şıklı. Süre duyurulmadı; deneme 70 dakika (soru başına 2 dakika) varsayıyor.
+:::
+
+## CARD Yanlış doğruyu götürür: ne zaman işaretlemeli?
+Hoca oranı söylemedi. 5 şıklı testlerde olağan oran **4 yanlış 1 doğruyu götürür**: her yanlış 0.25 doğru siler. Deneme bu oranla net hesaplar: **net = doğru − yanlış ÷ 4**.
+Rastgele işaretlemenin beklenen değeri, kalan şık sayısına bağlı (doğruysa +1, yanlışsa −0.25):
+| Kalan şık | Doğru olma şansı | Beklenen net | Karar |
+| 5 (hiç eleyemedin) | 1/5 | 0.2 − 0.8 × 0.25 = **0** | kazanç yok, boş bırak |
+| 4 (birini eledin) | 1/4 | 0.25 − 0.75 × 0.25 = **+0.06** | işaretle |
+| 3 (ikisini eledin) | 1/3 | 0.33 − 0.67 × 0.25 = **+0.17** | işaretle |
+| 2 (üçünü eledin) | 1/2 | 0.5 − 0.5 × 0.25 = **+0.38** | kesinlikle işaretle |
+• Kural: **en az bir şıkkı gerçekten eleyebiliyorsan işaretle; hiçbirini eleyemiyorsan boş bırak.**
+• Bu sınavın şıkları çoğu zaman bir kavramın tanımından tek bir koşulla ayrılıyor (örnek soru 2, 9, 19). Tanımı biliyorsan genelde iki üç şık hemen elenir; o zaman işaretlemek kârlı.
+• Oran farklıysa kural değişir: **3 yanlış 1 doğruyu** götürüyorsa en az **iki** şık ele; **her yanlış bir doğruyu** götürüyorsa yalnızca eminsen işaretle. Hoca oranı söylerse bana yaz, denemeyi ona göre ayarlarım.
+:::dikkat Denemede boş bırakmak
+Seçtiğin şıkka tekrar dokunursan soru boş kalır. Sonuç ekranı doğru, yanlış, boş ve neti ayrı gösterir.
 :::
 
 ## Q

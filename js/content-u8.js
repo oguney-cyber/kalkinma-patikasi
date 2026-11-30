@@ -38,12 +38,14 @@ TR: 2030 Gündemi ne zaman kabul edildi?
 - 8 September 2000
 - 12 December 2015
 - 1 January 2030
+- 1 January 2016
 HINT: Binyıl Bildirgesi 2000'de.
 EX: **Doğru cevap: 25 Eylül 2015.**
 **Diğer şıklar neden yanlış?**
 • 2000: Binyıl Bildirgesi (MDG'ler).
 • 12 December 2015: Paris Anlaşması'nın kabul edildiği COP21 (Aralık 2015).
 • 2030: gündemin ufku.
+• 1 January 2016: amaçların uygulanmaya başladığı tarih; Gündem 25 Eylül 2015'te kabul edildi.
 
 ## Q
 SRC: SDG slayt 1 · Kimseyi geride bırakma
@@ -53,6 +55,7 @@ TR: "Kimseyi geride bırakma" ilkesi ne ister?
 - leave the implementation of the SDGs to international organizations
 - ensure every country reaches the same income level by 2030
 - report legally binding targets to the UN Security Council
+- concentrate resources only on the fastest-growing regions
 HINT: Ortalama iyileşirken.
 EX: **Doğru cevap: ortalamanın gizlediği açıklara dikkat.**
 Gündem siyasal bir taahhüt; ilerleme Gönüllü Ulusal Gözden Geçirmelerle HLPF'de paylaşılır.
@@ -60,6 +63,7 @@ Gündem siyasal bir taahhüt; ilerleme Gönüllü Ulusal Gözden Geçirmelerle H
 • international organizations: hükümetler kendi koşullarına uyarlar.
 • same income level: hedef değil.
 • legally binding, Security Council: gönüllü gözden geçirme, HLPF.
+• fastest-growing: tam tersi; geride kalabilecek gruplara bakmak.
 
 ## Q
 SRC: SDG slayt 2 · Gösterge
@@ -69,6 +73,7 @@ TR: Target 6.1'i değerlendirmek için başka ne gerekir?
 - Nothing else; coverage alone shows universal and equitable access
 - Only the number of new pipes built
 - The country's GDP growth rate
+- The number of water utilities that were privatized
 HINT: Evrensel ve hakkaniyetli, karşılanabilir.
 EX: **Doğru cevap: karşılanabilirlik ve erişimin dağılımı kanıtı.**
 Kapsam göstergesi hizmetin değişimini izler; alt hedef hakkaniyet ve karşılanabilirlik de ister.
@@ -76,6 +81,7 @@ Kapsam göstergesi hizmetin değişimini izler; alt hedef hakkaniyet ve karşıl
 • coverage alone: slayt açıkça ek kanıt ister.
 • pipes built: altyapı tek adım; hizmetin sürmesi gerekir.
 • GDP: ilgisiz.
+• privatized: gösterge değil; slayt karşılanabilirlik ve erişimin dağılımını ister.
 
 ## Q
 SRC: SDG slayt 2 · Karne
@@ -85,6 +91,7 @@ TR: 169 hedefin kaçı yeterli veri olmadığı için değerlendirilemedi?
 - 139
 - 15
 - 17
+- 169
 HINT: 169 − 139.
 EX: **Doğru cevap: 30.**
 139 hedef değerlendirildi; %15'i yolunda ya da ulaşılmış.
@@ -92,6 +99,7 @@ EX: **Doğru cevap: 30.**
 • 139: değerlendirilen hedef sayısı.
 • 15: yolunda olanların yüzdesi.
 • 17: amaç sayısı (ve durgunluk yüzdesi).
+• 169: toplam alt hedef sayısı; değerlendirilemeyen 30.
 
 ## Q
 SRC: SDG slayt 2 · Gidişat kategorileri
@@ -101,6 +109,7 @@ TR: "Gerileme" ne demek?
 - progress is too slow but positive
 - the target has already been met
 - data are insufficient for assessment
+- the indicator was removed from the framework
 HINT: Beş kategori.
 EX: **Doğru cevap: koşullar başlangıca göre kötüleşti.**
 Sıra: yolunda/ulaşılmış, orta, marjinal, durgunluk (az ya da hiç iyileşme yok), gerileme.
@@ -108,6 +117,7 @@ Sıra: yolunda/ulaşılmış, orta, marjinal, durgunluk (az ya da hiç iyileşme
 • too slow but positive: orta ya da marjinal ilerleme.
 • already met: "yolunda ya da ulaşılmış" kategorisi.
 • insufficient data: değerlendirilmeyen 30 hedef.
+• removed: gerileme koşulların başlangıca göre kötüleşmesi.
 
 --- LESSON u8b | K | Amaç amaç 2026 kanıtları
 FX: SDG 1–2 :: 811 milyon kişi günlük 3 doların (2021 PPP) altında; açlık 645 milyon (2025); gıda güvencesizliği 2.1 milyar
@@ -171,6 +181,7 @@ TR: 811 milyon ve 645 milyon neden toplanmamalı?
 - Because poverty is measured in dollars and hunger in calories, so they cannot be compared at all
 - Because hunger counts are always included within poverty counts
 - Because one is a global figure and the other covers only Africa
+- Because poverty figures exclude children
 HINT: Örtüşen nüfuslar.
 EX: **Doğru cevap: farklı yıllar ve örtüşen nüfuslar: çift sayım.**
 Açlık = kronik yetersiz beslenme; gıda güvencesizliği (2.1 milyar) daha geniş ölçü.
@@ -178,6 +189,7 @@ Açlık = kronik yetersiz beslenme; gıda güvencesizliği (2.1 milyar) daha gen
 • cannot be compared: sorun karşılaştırma değil, toplama.
 • always included: aşırı yoksulluk sınırının üstünde olup aç kalan da olabilir.
 • only Africa: ikisi de küresel.
+• children: aşırı yoksulluk bütün yaşları kapsar; asıl sorun farklı yıllar ve örtüşen nüfuslar.
 
 ## Q
 SRC: SDG slayt 3 · Aşırı yoksulluk
@@ -187,12 +199,14 @@ TR: Kılavuza göre uluslararası aşırı yoksulluk sınırı nedir?
 - 1.90 dollars a day at 2011 purchasing power parity
 - 8.30 dollars a day at 2021 purchasing power parity
 - 60% of the national median income
+- 2.15 dollars a day at 2017 purchasing power parity
 HINT: 811 milyon kişi.
 EX: **Doğru cevap: 2021 PPP ile günlük 3 dolar.**
 **Diğer şıklar neden yanlış?**
 • 1.90 (2011 PPP): kitabın (4. baskı) eski sınırı.
 • 8.30: üst-orta gelirli ülkeler için ölçüt (Türkiye %2.5).
 • 60% of median: göreli sınır (TÜİK).
+• 2.15 dollars: önceki sınır; Ekim 2026 değerlendirmesindeki sınır 3 dolar (2021 PPP).
 
 ## Q
 SRC: SDG slayt 5 · Erişim
@@ -202,6 +216,7 @@ TR: 2015–2024'te en çok puan kazanan hizmet hangisi?
 - Safely managed drinking water (68% to 74%)
 - Electricity access (87% to 92%)
 - All three gained equally
+- Access to clean cooking fuels
 HINT: +10 puan.
 EX: **Doğru cevap: güvenli sanitasyon, +10 puan.**
 Su +6, elektrik +5. Üç ölçünün paydası da dünya nüfusu.
@@ -209,6 +224,7 @@ Su +6, elektrik +5. Üç ölçünün paydası da dünya nüfusu.
 • drinking water: +6.
 • electricity: +5; yine de 655 milyon kişi elektriksiz, %86'sı Sahra altı Afrika'da.
 • equally: artışlar farklı.
+• clean cooking: kılavuzda gösterilen üç ölçüden biri değil; en çok sanitasyon arttı (10 puan).
 
 ## Q
 SRC: SDG slayt 6 · İşsizlik ve kayıt dışılık
@@ -218,6 +234,7 @@ TR: Düşük işsizlik ile yaygın güvencesizlik nasıl bir arada olur?
 - The figures contradict each other, so one must be wrong
 - Informal workers are counted as unemployed
 - Unemployment is measured only in high-income countries
+- Informal workers are excluded from the labour force
 HINT: Paydalar farklı.
 EX: **Doğru cevap: farklı paydalar ve farklı sorular.**
 Kayıt dışılık işe bağlı sosyal korumadan ve iş haklarından yoksun bırakabilir.
@@ -225,6 +242,7 @@ Kayıt dışılık işe bağlı sosyal korumadan ve iş haklarından yoksun bır
 • contradict: farklı şeyleri ölçerler.
 • counted as unemployed: kayıt dışı çalışanlar çalışan sayılır.
 • only high-income: küresel ölçüler.
+• excluded: kayıt dışı çalışanlar çalışıyor sayılır, işgücüne dahildir.
 
 ## Q
 SRC: SDG slayt 7 · Gecekondu
@@ -234,6 +252,7 @@ TR: Pay %25'ten %24'e düşerken gecekondu nüfusu ne olur?
 - It falls from 250,000 to 240,000
 - It stays at 250,000
 - It falls to 24,000
+- It rises from 250,000 to 300,000
 HINT: Pay × nüfus.
 EX: **Doğru cevap: 250.000'den 288.000'e çıkar.**
 **Adım adım:** 0.25 × 1.000.000 = 250.000; 0.24 × 1.200.000 = 288.000. İyileşen pay artan sayıyla birlikte olabilir.
@@ -241,6 +260,7 @@ EX: **Doğru cevap: 250.000'den 288.000'e çıkar.**
 • 240,000: yeni pay eski nüfusa uygulanmış.
 • stays: nüfus değişti.
 • 24,000: yüzde yanlış hesaplanmış.
+• 300,000: yeni nüfus eski payla (%25) çarpılmış; 1.2 milyon × %24 = 288,000.
 
 ## Q
 SRC: SDG slayt 7 · E-atık
@@ -250,6 +270,7 @@ TR: E-atığın yüzde kaçı resmî olarak geri dönüştürüldü?
 - About 15.5%
 - About 76%
 - About 42%
+- About 4.2%
 HINT: 15.5 / 65.
 EX: **Doğru cevap: yaklaşık %24.**
 Döngüsel ekonomi önleme (dayanıklılık, onarım, yeniden kullanım) ve güvenli geri kazanım ister.
@@ -257,6 +278,7 @@ Döngüsel ekonomi önleme (dayanıklılık, onarım, yeniden kullanım) ve güv
 • 15.5%: miktar yüzde sanılmış.
 • 76%: geri dönüştürülmeyen pay.
 • 42%: hiçbir doğru adım vermez.
+• 4.2: oran ters kurulmuş (65 / 15.5 ≈ 4.2 kat); doğrusu 15.5 / 65.
 
 ## Q
 SRC: SDG slayt 8 · Koruma alanları
@@ -266,6 +288,7 @@ TR: Kunming–Montreal çerçevesinin 2030 ölçütü nedir?
 - 50% of all land and sea combined
 - 10% of marine and 17% of land areas
 - No numerical target, only voluntary pledges
+- 20% coverage for land areas only
 HINT: "30 by 30".
 EX: **Doğru cevap: her biri için %30, etkili ve hakkaniyetli yönetimle.**
 İlan etmek idari bir adım; ekolojik kanıt (balık stoku, orman alanı, tür eğilimi) ekosistemin iyileşip iyileşmediğini gösterir.
@@ -273,6 +296,7 @@ EX: **Doğru cevap: her biri için %30, etkili ve hakkaniyetli yönetimle.**
 • 50%: ölçüt değil.
 • 10 and 17: eski (Aichi) hedeflerini andırır; 2030 ölçütü %30.
 • no target: çerçeve sayısal ölçüt koyar.
+• land only: hedef kara ve deniz için ayrı ayrı %30.
 
 ## Q
 SRC: SDG slayt 8 · İklim projeksiyonu
@@ -282,6 +306,7 @@ TR: 2.6°C projeksiyonu neyi anlatır?
 - is the warming already observed in 2026
 - assumes no climate policies at all
 - is the Paris Agreement's target
+- assumes that all countries reach net zero emissions by 2030
 HINT: Koşullu senaryo.
 EX: **Doğru cevap: taahhütler tam uygulanırsa koşullu senaryo.**
 Paris hedefi 2°C'nin epey altı ve 1.5°C için çaba.
@@ -289,6 +314,7 @@ Paris hedefi 2°C'nin epey altı ve 1.5°C için çaba.
 • already observed: projeksiyon, gözlem değil.
 • no policies: taahhütlerin tam uygulanmasını varsayar.
 • Paris target: hedef çok daha düşük.
+• net zero 2030: senaryo mevcut ulusal taahhütlerin tam uygulanmasına dayanır.
 
 ## Q
 SRC: SDG slayt 9 · ODA
@@ -298,6 +324,7 @@ TR: 2025'te resmî kalkınma yardımı nasıl değişti?
 - It rose by 23.1% in real terms
 - It reached the 0.7% of GNI target for all donors
 - It stayed constant
+- It doubled because of new pledges
 HINT: Yardım azalırken borç servisi baskısı.
 EX: **Doğru cevap: reel %23.1 düştü.**
 Fiyat ve kur hareketlerine göre düzeltilmiş, OECD DAC üyeleri ve ortakları.
@@ -305,6 +332,7 @@ Fiyat ve kur hareketlerine göre düzeltilmiş, OECD DAC üyeleri ve ortakları.
 • rose: yön ters.
 • 0.7% for all: hedefe yalnızca birkaç bağışçı ulaşır; slaytta böyle bir şey yok.
 • constant: sert düşüş.
+• doubled: tersine, reel olarak %23.1 düştü.
 
 ## Q
 SRC: SDG slayt 10 · Su yatırımı
@@ -314,6 +342,7 @@ TR: Kapsam arttı ama kesintiler sürüyorsa ne yapılmalı?
 - Declare SDG 6 achieved, since coverage rose
 - Stop subsidizing connection charges
 - Replace the water indicators with GDP growth
+- Build a second network in the same neighbourhoods
 HINT: Teslimat testi.
 EX: **Doğru cevap: işletme sorunlarını incele.**
 Faturalar yoksulları dışlarsa tarife ve sübvansiyon gözden geçirilir. Kapsam, kesinti saati ve faturanın gelire oranı mahalle bazında izlenir.
@@ -321,6 +350,7 @@ Faturalar yoksulları dışlarsa tarife ve sübvansiyon gözden geçirilir. Kaps
 • declare achieved: kapsam tek başına kullanılabilir hizmet göstermez.
 • stop subsidies: sübvansiyon kazancı en çok engellenenlere ulaştırır.
 • GDP: ilgisiz.
+• second network: önce işletme sorunlarını araştırmak gerekir; çift şebeke pahalı ve nedeni çözmez.
 
 ## Q
 SRC: SDG slayt 4 · Cinsiyet
@@ -330,6 +360,7 @@ TR: BM'nin Eylül değerlendirmesi Goal 5 hakkında ne buldu?
 - All Goal 5 targets had been met
 - Goal 5 was removed from the 2030 Agenda
 - Parliamentary parity had been reached
+- All Goal 5 targets lacked data for assessment
 HINT: Kadınların payı arttı ama...
 EX: **Doğru cevap: hiçbir Goal 5 hedefi yolunda değil.**
 Ücretsiz bakım, hukuki engeller ve şiddet katılımı kısıtlar.
@@ -337,6 +368,7 @@ EX: **Doğru cevap: hiçbir Goal 5 hedefi yolunda değil.**
 • all met: tersi.
 • removed: amaç sürüyor.
 • parity: %27.4 eşitlikten uzak.
+• no data: değerlendirme yapıldı; hiçbir Amaç 5 hedefi yolunda değildi.
 ## Q
 SRC: Sınav tarzı · SDG 6 güvenli sanitasyon
 EN: Under the SDG service definitions, which household uses safely managed sanitation?

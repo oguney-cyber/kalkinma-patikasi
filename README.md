@@ -6,8 +6,8 @@ ECN 303E Kalkınma İktisadı (Development Economics) vizesi için tarayıcıda 
 - Her seferinde yeni sayılarla üretilen 31 soru tipi (kişi başı büyüme, Harrod–Domar, Solow, büyüme ve kalkınma muhasebesi, FGT, MPI, NPV, I = PAT, SDG ve düşünür eşleştirme) ve adım adım çözümler
 - Her soruda "Diğer şıklar neden yanlış?" açıklaması
 - Hocanın 20 örnek sorusu: cevaplar kitaptan ve slaytlardan doğrulandı, her şıkkın açıklamasıyla
-- Örnek kâğıda göre deneme: 20 soru, 5 şık (A–E), haftalara göre dağılım, hesap sorusu yok; 60 dakika (süre duyurulmadı, varsayım); 10 soruluk hızlı tur; tempo göstergesi
-- Her haftaya örnek soruların tarzında (senaryo, kitap kutusu) 5 şıklı sorular
+- Deneme: 35 soru (hoca: 30–40), 5 şık, örnek kâğıdın haftalık oranları, hesap üreticisi yok; net = doğru − yanlış ÷ 4 (oran varsayım); boş bırakma; 70 dakika (süre duyurulmadı, varsayım); 10 soruluk hızlı tur; tempo göstergesi
+- Bütün sorular 5 şıklı; her haftaya örnek soruların tarzında (senaryo, kitap kutusu) sorular
 - Hata tekrarı, formül kağıdı, hesaplayıcılar (büyüme, Harrod–Domar/Solow, büyüme muhasebesi, FGT, Gini, NPV/IRR) ve "Kim ne dedi?" tablosu
 
 iPad'de Safari ile açıp Paylaş → Ana Ekrana Ekle ile uygulama gibi kullanılabilir; internetsiz de çalışır.

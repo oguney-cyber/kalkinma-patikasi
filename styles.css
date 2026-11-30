@@ -273,6 +273,7 @@ code { font-family: var(--f-mono); font-size: .88em; background: var(--surface-2
 @keyframes slideup { from { transform: translateY(24px); opacity: .4; } to { transform: none; opacity: 1; } }
 
 .qmeta { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.netnote { font-size: .8rem; line-height: 1.45; color: var(--ink-3); margin: 10px 0 0; }
 .qstem { font-size: 1.16rem; line-height: 1.58; display: grid; gap: 10px; }
 .qtr { border-left: 4px solid var(--mark); padding: 4px 0 4px 12px; color: var(--ink-2); font-size: .96rem; display: grid; gap: 6px; }
 .qtr p, .qtr ul, .qtr ol { margin: 0; }

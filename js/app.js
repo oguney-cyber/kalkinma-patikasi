@@ -14,19 +14,21 @@
     else if ((m = /^H (\S+) (.+)$/.exec(line))) AID.hint[m[1]] = m[2].trim(); }); }
   // içerik dosyalarındaki FX (ders formülü) ve HINT (soru ipucu) satırları
   UNITS.forEach(u => u.lessons.forEach(l => { if (l.fx.length) AID.fx[l.id] = (AID.fx[l.id] || []).concat(l.fx); l.qs.forEach(q => { if (q.hint && !AID.hint[q.id]) AID.hint[q.id] = q.hint; }); }));
-  // Hocanın örnek sınavı: 20 soru, 5 şık, haftalara göre dağılım (Hafta 1: 2, 2: 3, 3: 3, 4: 2, 5: 2, 6: 3, 7: 2, 8: 3)
+  // Hoca: sınav 30–40 soru, 5 şık, az hesap; yanlışlar doğruları götürür. Örnek kâğıdın haftalık ağırlıkları
+  // (2, 3, 3, 2, 2, 3, 2, 3 / 20) 35 soruya ölçeklendi.
   const EXAM_PLAN = [
-    ['Hafta 1 · Böl. 1 Kalkınma nedir?', ['u1'], 1],
-    ['Hafta 1 · SDG', ['u8'], 1],
-    ['Hafta 2 · Böl. 3 Kuramlar', ['u2'], 2],
-    ['Hafta 2 · Böl. 4 Eleştirel ekonomi politik', ['u3'], 1],
-    ['Hafta 3 · Büyüme kuramları ve muhasebesi', ['u4'], 3],
-    ['Hafta 4 · Devlet ve kalkınma (Böl. 8)', ['u5a', 'u5b'], 2],
-    ['Hafta 5 · Özel sektör (Böl. 12)', ['u5c'], 2],
-    ['Hafta 6 · Sivil toplum ve katılım (Böl. 13)', ['u5d'], 3],
-    ['Hafta 7 · Yoksulluk ve eşitsizlik (Böl. 26–27)', ['u6'], 2],
-    ['Hafta 8 · Çevre ve proje (Böl. 18, 28)', ['u7'], 3]];
-  const EXAM_W = { u1: 1, u8: 1, u2: 2, u3: 1, u4: 3, u5: 7, u6: 2, u7: 3 };
+    ['Hafta 1 · Böl. 1 Kalkınma nedir?', ['u1'], 2],
+    ['Hafta 1 · SDG', ['u8'], 2],
+    ['Hafta 2 · Böl. 3 Kuramlar', ['u2'], 3],
+    ['Hafta 2 · Böl. 4 Eleştirel ekonomi politik', ['u3'], 3],
+    ['Hafta 3 · Büyüme kuramları ve muhasebesi', ['u4'], 5],
+    ['Hafta 4 · Devlet ve kalkınma (Böl. 8)', ['u5a', 'u5b'], 3],
+    ['Hafta 5 · Özel sektör (Böl. 12)', ['u5c'], 3],
+    ['Hafta 6 · Sivil toplum ve katılım (Böl. 13)', ['u5d'], 5],
+    ['Hafta 7 · Yoksulluk ve eşitsizlik (Böl. 26–27)', ['u6'], 4],
+    ['Hafta 8 · Çevre ve proje (Böl. 18, 28)', ['u7'], 5]];
+  const EXAM_W = { u1: 2, u8: 2, u2: 3, u3: 3, u4: 5, u5: 11, u6: 4, u7: 5 };
+  const PENALTY = 0.25;   // varsayım: 4 yanlış 1 doğruyu götürür (5 şıklı testte olağan oran)
   const SHORT = { u1: 'Böl. 1', u2: 'Böl. 3', u3: 'Böl. 4', u4: 'Büyüme', u5: 'Böl. 8·12·13', u6: 'Böl. 26·27', u7: 'Böl. 18·28', u8: 'SDG', u9: 'Örnek' };
 
   /* ---------- durum ---------- */
@@ -213,7 +215,7 @@
   function renderAside() {
     const mc = Object.keys(S.mist).length;
     $('#aside').innerHTML = readinessHTML() + goalHTML() +
-      `<div class="panel"><h3>Deneme sınavı</h3><p>Deneme: hocanın örnek kâğıdı gibi 20 soru, 5 şık, 60 dakika geri sayım. Hızlı tur: 10 soru, 30 dakika.</p><button class="btn block" data-act="exam">${runLabel()}</button>${S.run ? '' : '<button class="btn ghost block" data-act="quick" style="margin-top:8px">Hızlı tur (10 soru, 30 dk)</button>'}</div>` +
+      `<div class="panel"><h3>Deneme sınavı</h3><p>Deneme: 35 soru, 5 şık, 70 dakika; 4 yanlış 1 doğruyu götürür, net hesaplanır. Hızlı tur: 10 soru, 20 dakika.</p><button class="btn block" data-act="exam">${runLabel()}</button>${S.run ? '' : '<button class="btn ghost block" data-act="quick" style="margin-top:8px">Hızlı tur (10 soru, 20 dk)</button>'}</div>` +
       `<div class="panel"><h3>Hatalarım</h3><p>${mc ? mc + ' soru tekrar bekliyor.' : 'Yanlış yaptığın sorular burada birikir.'}</p><button class="btn ghost block" data-act="mist" ${mc ? '' : 'disabled'}>Hataları çalış</button></div>` +
       (TB_IDS.length ? `<div class="panel"><h3>Test bankası</h3><p>Test bankasından ${TB_IDS.length} soru. Görmediklerin ve yanlış yaptıkların önce gelir.</p><p class="num"><small>${tbSeen()} / ${TB_IDS.length} soru görüldü</small></p><button class="btn ghost block" data-act="tb">Test bankası çöz</button></div>` : '');
     bindActs($('#aside'));
@@ -264,9 +266,9 @@
   function viewExam() {
     const ex = S.exams.slice().reverse();
     const wt = EXAM_PLAN.map(([lab, , k]) => `<tr><td>${esc(lab)}</td><td class="num">${k}</td></tr>`).join('');
-    return `<div class="view"><section class="hero"><div class="eyebrow">20 soru · 5 şık · 60 dakika</div><h1>Deneme sınavı</h1>
-      <p>Hocanın yüklediği örnek kâğıttaki biçim: 20 soru, her birinde 5 şık (A–E), haftalara göre dağılım. Sorular önce sınav tarzı (5 şıklı, senaryolu) sorulardan seçilir; örnek kâğıtta hiç hesap sorusu olmadığı için hesap sorusu gelmez. Süre duyurulmadı: 60 dakika (soru başına 3 dakika) bizim varsayımımız. Cevaplar sona kadar gösterilmez.</p>
-      <div class="btnrow" style="margin-top:16px"><button class="btn" data-act="exam">${runLabel()}</button>${S.run ? '' : '<button class="btn ghost" data-act="quick">Hızlı tur: 10 soru, 30 dk</button>'}</div></section>
+    return `<div class="view"><section class="hero"><div class="eyebrow">35 soru · 5 şık · yanlış doğruyu götürür</div><h1>Deneme sınavı</h1>
+      <p>Hocanın söyledikleri: sınav 30–40 soru, 5 şıklı, çok az hesap var ve yanlışlar doğruları götürüyor. Deneme bu yüzden 35 soru, haftalara örnek kâğıttaki oranlarla dağılıyor ve hesap üreticisi kullanmıyor. Sonuçta <b>net = doğru − yanlış ÷ 4</b> hesaplanır (oranı hoca söylemedi; 4 yanlış 1 doğru, 5 şıklı testin olağan oranı). Boş bırakmak için seçtiğin şıkka tekrar dokun. Süre duyurulmadı: 70 dakika (soru başına 2 dakika) bizim varsayımımız.</p>
+      <div class="btnrow" style="margin-top:16px"><button class="btn" data-act="exam">${runLabel()}</button>${S.run ? '' : '<button class="btn ghost" data-act="quick">Hızlı tur: 10 soru, 20 dk</button>'}</div></section>
       <div class="panel"><h3>Soru dağılımı</h3><div class="tbl"><table><thead><tr><th>Konu</th><th>Soru</th></tr></thead><tbody>${wt}</tbody></table></div>
       <p>Her denemede sorular değişir ve kâğıttaki gibi hafta sırasıyla gelir. Hocanın 20 örnek sorusu denemeye girmez; onları "Hocanın Örnek Soruları" ünitesinde açıklamalarıyla çöz. Hızlı turda bütün haftalardan karışık 10 soru gelir.</p></div>
       ${TB_IDS.length ? `<div class="panel"><h3>Test bankası</h3><p>Test bankasından ${TB_IDS.length} soru. Görmediklerin ve yanlış yaptıkların önce gelir.</p><p class="num"><small>${tbSeen()} / ${TB_IDS.length} soru görüldü</small></p><button class="btn ghost block" data-act="tb">Test bankası çöz</button></div>` : ''}
@@ -360,7 +362,7 @@
       ['Gini', 'Lorenz eğrisi ile eşitlik doğrusu arası', 'Türkiye TÜİK 2025: 0.410'],
       ['Gelir dilimleri (beşte bir)', 'her %20\'nin gelir payı', 'Türkiye 2025: en üst %48.0, en alt %6.4 (7.5 kat)']];
     return `<div class="view wide"><section class="hero"><div class="eyebrow">Hesap araçları</div><h1>Tablolar</h1><p>Büyüme, büyüme muhasebesi, yoksulluk ölçüleri, Gini ve proje değerlendirme hesaplayıcıları; kim ne dedi tablosu ve sınavda zaman kazandıran kısa yollar. İnternet gerekmez.</p></section>
-      <section class="panel"><h3>Sınavda kısa yollar</h3><p>Örnek sınavda hesap sorusu yok; bu kısa yollar kavramları (büyüme, kalıntı, Gini, maliyet etkinliği) hızlıca kontrol etmek ve alıştırmadaki hesaplı sorular için.</p><div class="tbl wrap"><table>${tbl(['Durum', 'Veri', 'Kısa yol'], FAST)}</table></div></section>
+      <section class="panel"><h3>Sınavda kısa yollar</h3><p>Hoca çok az hesap sorusu olacağını söyledi; bu kısa yollar kavramları (büyüme, kalıntı, Gini, maliyet etkinliği) hızlıca kontrol etmek ve alıştırmadaki hesaplı sorular için.</p><div class="tbl wrap"><table>${tbl(['Durum', 'Veri', 'Kısa yol'], FAST)}</table></div></section>
       <section class="panel"><h3>Büyüme hesaplayıcı</h3><p>Toplam çıktı, nüfus ve istihdam büyümesi (yüzde); ayrıca bileşik büyüme için yıl sayısı.</p>
         <div class="calc">${fld('b-y', 'Çıktı büyümesi %', 5)}${fld('b-p', 'Nüfus büyümesi %', 2)}${fld('b-e', 'İstihdam büyümesi %', 1)}${fld('b-t', 'Yıl (bileşik)', 10)}</div>
         <div class="result" id="b-out" aria-live="polite"></div></section>
@@ -706,8 +708,8 @@
   }
 
   /* ---------- deneme sınavı ---------- */
-  const EXAM_N = EXAM_PLAN.reduce((s, g) => s + g[2], 0);   // deneme: 20 soru (hocanın örnek kâğıdı)
-  const SEC_PER_Q = 180;                                      // süre duyurulmadı: 60 dakika / 20 soru = 3 dk varsayımı
+  const EXAM_N = EXAM_PLAN.reduce((s, g) => s + g[2], 0);   // deneme: 35 soru (hoca: 30–40)
+  const SEC_PER_Q = 120;                                      // süre duyurulmadı: 35 soru × 2 dk = 70 dakika varsayımı
   const QUICK_N = 10;
   let timerI = 0;
   // plan kimlikleri ünite (u5) ya da ders (u5c) olabilir; hesap üreticileri denemeye girmez (örnek kâğıtta hesap yok)
@@ -750,6 +752,7 @@
     el.innerHTML = `<div class="p-top"><button class="iconbtn" id="p-x" aria-label="Sınavı duraklat ve çık">${I.x}</button>
         <div class="bar"><i style="width:${Math.max(3, answered / N * 100)}%"></i></div><span class="p-count num" id="ex-t" title="Kalan süre">${leftTxt(R)}</span><button class="iconbtn" data-calc-toggle aria-pressed="false" aria-label="Hesap makinesi" title="Hesap makinesi">${I.calc}</button><button class="iconbtn" data-ink-toggle aria-pressed="false" aria-label="Kalemle yaz" title="Kalemle yaz">${I.pen}</button></div>
       <div class="p-body"><div class="p-inner"><div class="qmeta"><span class="pill">Soru ${R.i + 1} / ${N}</span><span class="pill ${answered === N ? 'ok' : ''}">${answered} cevaplandı</span><span class="pill" id="ex-pace">tempo</span><button class="trbtn" id="fl" aria-pressed="${R.flag.includes(R.i)}">İşaretle</button></div>${qHTML(q)}
+        <p class="netnote">Seçtiğin şıkka tekrar dokunursan soru boş kalır. 4 yanlış 1 doğruyu götürür: en az bir şıkkı eleyebiliyorsan işaretle, hiçbirini eleyemiyorsan boş bırak.</p>
         <details id="map"><summary>Soru haritası</summary><div class="ex-grid" style="margin-top:12px">${R.qs.map((_, k) => `<button class="ex-cell ${R.ans[k] != null ? 'ans' : ''} ${k === R.i ? 'cur' : ''} ${R.flag.includes(k) ? 'flag' : ''}" data-j="${k}">${k + 1}</button>`).join('')}</div></details></div></div>
       <div class="p-foot"><div class="p-foot-in"><div class="btnrow" style="justify-content:space-between"><button class="btn ghost" id="e-prev" ${R.i ? '' : 'disabled'}>Önceki</button>
         ${R.i < N - 1 ? '<button class="btn" id="e-next" style="min-width:160px">Sonraki</button>' : '<button class="btn ok" id="e-fin" style="min-width:160px">Sınavı bitir</button>'}</div>
@@ -758,7 +761,7 @@
     const optEls = [...el.querySelectorAll('.opt')];
     const mark = () => optEls.forEach((b, j) => { b.classList.toggle('sel', R.ans[R.i] === j); b.setAttribute('aria-checked', R.ans[R.i] === j); });
     mark();
-    optEls.forEach(b => b.onclick = () => { R.ans[R.i] = +b.dataset.k; mark(); save(); el.querySelector(`.ex-cell[data-j="${R.i}"]`).classList.add('ans'); });
+    optEls.forEach(b => b.onclick = () => { const k = +b.dataset.k; R.ans[R.i] = R.ans[R.i] === k ? null : k; mark(); save(); el.querySelector(`.ex-cell[data-j="${R.i}"]`).classList.toggle('ans', R.ans[R.i] != null); });
     const go = (j) => { R.i = j; save(); renderExamQ(); };
     $('#e-prev').onclick = () => go(R.i - 1);
     const n = $('#e-next'); if (n) n.onclick = () => go(R.i + 1);
@@ -772,24 +775,27 @@
   }
   async function finishExam() {
     const R = S.run, empty = R.ans.filter(a => a == null).length, N = runN(R);
-    if (empty && !(await confirmBox('Sınav bitirilsin mi?', `${empty} soru boş. Boş sorular yanlış sayılır.`, 'Bitir', 'Geri dön'))) return;
+    if (empty && !(await confirmBox('Sınav bitirilsin mi?', `${empty} soru boş. Boş soru puan getirmez ama götürmez de.`, 'Bitir', 'Geri dön'))) return;
     pauseExam(); clearInterval(timerI);
     let c = 0; const byU = {};
     R.qs.forEach((q, k) => { const ok = R.ans[k] != null && q.opts[R.ans[k]].ok; if (ok) c++; byU[q.unit] = byU[q.unit] || [0, 0]; byU[q.unit][1]++; if (ok) byU[q.unit][0]++; rec(q, ok, true, 'exam'); });
-    const score = Math.round(c / N * 100), dur = R.prior;
+    const w = R.ans.filter((a, k) => a != null && !R.qs[k].opts[a].ok).length, net = c - w * PENALTY;
+    const score = Math.max(0, Math.round(net / N * 100)), dur = R.prior;
     addXP(c * 3 + 20);
-    S.exams.push({ at: Date.now(), score, c, dur, byU, n: N, limit: runLimit(R) });
+    S.exams.push({ at: Date.now(), score, c, w, net, dur, byU, n: N, limit: runLimit(R) });
     const done = R; S.run = null; save();
     Ink.unbind(); Ink.clearPrefix('x:');
     renderExamResult(done, score, c, byU, dur);
   }
+  const wrongN = (R) => R.ans.filter((a, k) => a != null && !R.qs[k].opts[a].ok).length;
+  const fmtNet = (R, c) => { const v = c - wrongN(R) * PENALTY; return (Math.round(v * 100) / 100).toString().replace('.', ','); };
   function renderExamResult(R, score, c, byU, dur) {
     const el = $('#player');
     Ink.unbind();
     const rows = Object.keys(EXAM_W).map(u => { const v = byU[u] || [0, 0]; return `<tr><td>${esc(SHORT[u])} · ${esc(UNIT[u].title)}</td><td class="num">${v[0]}/${v[1]}</td><td class="num">%${v[1] ? Math.round(v[0] / v[1] * 100) : 0}</td></tr>`; }).join('');
     el.innerHTML = `<div class="p-top"><button class="iconbtn" id="p-x" aria-label="Kapat">${I.x}</button><div class="bar"><i style="width:100%"></i></div><span class="p-count num">${fmtTime(dur)}</span></div>
       <div class="p-body"><div class="p-inner">
-        <div class="finish"><div class="eyebrow">Deneme sonucu</div><div class="big num">${score} / 100</div><p>${c} doğru, ${runN(R) - c} yanlış. Süre: ${fmtTime(dur)} / ${fmtTime(runLimit(R))}${dur > runLimit(R) ? ' (süreyi aştın: hızlanman gerek)' : ' (süre içinde)'}. ${score >= 70 ? 'Hedefin üstündesin.' : score >= 60 ? 'Hedef aralığındasın. Yanlışları çalışıp bir deneme daha çöz.' : 'Hedefe ' + (60 - score) + ' puan var. Aşağıdaki en zayıf konudan başla.'}</p></div>
+        <div class="finish"><div class="eyebrow">Deneme sonucu</div><div class="big num">${score} / 100</div><p><b>Net ${fmtNet(R, c)}</b> (doğru − yanlış ÷ 4): ${c} doğru, ${wrongN(R)} yanlış, ${R.ans.filter(a => a == null).length} boş. Süre: ${fmtTime(dur)} / ${fmtTime(runLimit(R))}${dur > runLimit(R) ? ' (süreyi aştın: hızlanman gerek)' : ' (süre içinde)'}. ${score >= 70 ? 'Hedefin üstündesin.' : score >= 60 ? 'Hedef aralığındasın. Yanlışları çalışıp bir deneme daha çöz.' : 'Hedefe ' + (60 - score) + ' puan var. Aşağıdaki en zayıf konudan başla.'}</p></div>
         <div class="tbl"><table><thead><tr><th>Konu</th><th>Doğru</th><th>Başarı</th></tr></thead><tbody>${rows}</tbody></table></div>
         <h2 style="font-size:22px">Soru soru çözümler</h2>
         <div class="review">${R.qs.map((q, k) => { const a = R.ans[k], ci = q.opts.findIndex(o => o.ok), ok = a === ci; return `<div class="rev ${ok ? 'r' : 'w'}"><div class="qmeta"><span class="pill ${ok ? 'ok' : 'bad'}">${k + 1}. ${ok ? 'doğru' : a == null ? 'boş' : 'yanlış'}</span><span class="eyebrow">${esc(SHORT[q.unit])}</span></div>

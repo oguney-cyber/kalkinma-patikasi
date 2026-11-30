@@ -56,6 +56,7 @@ TR: Truman'ın Point Four programı neden önemlidir?
 - created the World Bank's income classification based on GNI per person
 - launched the Millennium Development Goals
 - introduced the Human Development Index
+- introduced structural adjustment lending conditional on market reforms
 HINT: 1949, teknik işbirliği, Soğuk Savaş.
 EX: **Doğru cevap: "az gelişmiş bölgeler" dilini yaygınlaştırdı.**
 Point Four bilimsel ve sınai bilgiyi yaymayı amaçlayan teknik işbirliği programıydı; ilerlemeyi sanayi ekonomilerinin üretim kapasitesiyle özdeşleştirdi ve Soğuk Savaş rekabeti içinde yer aldı.
@@ -63,6 +64,7 @@ Point Four bilimsel ve sınai bilgiyi yaymayı amaçlayan teknik işbirliği pro
 • income classification: Dünya Bankası'nın Atlas yöntemli gelir gruplarıdır, Truman'la ilgisi yok.
 • MDGs: 2000 Binyıl Bildirgesi.
 • HDI: UNDP, 1990.
+• structural adjustment: 1980'lerin Dünya Bankası ve IMF koşullu kredileri; Point Four 1949'da.
 
 ## Q
 SRC: Slayt 1.3 · Sınıflandırma
@@ -72,6 +74,7 @@ TR: Dünya Bankası gelir gruplarının dayanağı nedir?
 - the Human Development Index
 - GDP per person at purchasing power parity
 - membership of the OECD
+- the share of the population living below the national poverty line
 HINT: Atlas yöntemi kur dalgalanmalarını yumuşatır.
 EX: **Doğru cevap: Atlas yöntemiyle kişi başı GNI.**
 Eşikler her mali yıl güncellenir. Türkiye 2027 mali yılında üst-orta gelir grubunda.
@@ -79,6 +82,7 @@ Eşikler her mali yıl güncellenir. Türkiye 2027 mali yılında üst-orta geli
 • HDI: UNDP'nin ölçüsü; sağlık ve eğitimi de içerir.
 • GDP at PPP: yaşam standardı karşılaştırmasında kullanılır ama gelir grupları Atlas GNI'ye dayanır.
 • OECD membership: bir örgüte katılımı anlatır, gelir düzeyini değil (Türkiye hem üst-orta gelir hem OECD üyesi).
+• poverty line: sınıflandırma kişi başı gelir düzeyine göre yapılır, yoksulluk oranına göre değil.
 
 ## Q
 SRC: Slayt 1.3 · Etiketler
@@ -88,6 +92,7 @@ TR: Hangi etiket başlangıçta iki bloğa da katılmayan ülkeleri anlatıyordu
 - Global South
 - Emerging economies
 - Newly industrialized economies
+- Fourth World
 HINT: Soğuk Savaş.
 EX: **Doğru cevap: Üçüncü Dünya.**
 Sonradan yoksul ülkeler için kısaltma oldu; tarih, ekonomik yapı ve yaşam koşullarındaki farkları gizler.
@@ -95,6 +100,7 @@ Sonradan yoksul ülkeler için kısaltma oldu; tarih, ekonomik yapı ve yaşam k
 • Global South: sömürgecilik ve eşitsiz etki gibi ortak deneyime dayanan geniş siyasal-tarihsel etiket.
 • Emerging: büyüme potansiyeli ya da küresel piyasalardaki rol.
 • NIEs: hızlı sanayileşenler (Güney Kore, Tayvan, Hong Kong, Singapur).
+• Fourth World: George Manuel'in kullanımında Yerli halkların iç sömürgeleştirilmesi; bloklarla ilgisi yok.
 
 ## Q
 SRC: Slayt 1.1 · Normatif yargı
@@ -104,6 +110,7 @@ TR: Ölçümlerde anlaşıp kalkınma olup olmadığında neden ayrışırız?
 - the data on forest cover are always unreliable
 - development can only be measured by GDP growth
 - sovereignty makes international comparison impossible
+- economists agree on a single correct way to weigh social and environmental outcomes
 HINT: Kanıt ve yargı.
 EX: **Doğru cevap: normatif seçimler.**
 Neyin değiştiğini ölçebiliriz; ilerleme sayılıp sayılmayacağı değer yargısıdır. Bu yüzden bölüm dört mercek önerir: ekonomik faaliyet, dağılım ve yapabilirlikler, sürdürülebilirlik, güç ve etik.
@@ -111,6 +118,7 @@ Neyin değiştiğini ölçebiliriz; ilerleme sayılıp sayılmayacağı değer y
 • unreliable data: soru verinin üzerinde anlaşıldığını varsayıyor.
 • only GDP: bölümün ana mesajı tam tersi; kalkınma çok boyutlu.
 • sovereignty: Brezilya'nın yardımı reddetmesi örneğin bir parçası, ayrışmanın nedeni değil.
+• single correct weighting: tam tersi; tartıların kendisi tartışmalı (normatif seçim).
 
 ## Q
 SRC: Slayt 1.4 · Agency
@@ -120,6 +128,7 @@ TR: İnsanların müdahaleye karşılık verip sonucu etkileme kapasitesine ne d
 - trusteeship
 - positionality
 - social capital
+- conditionality
 HINT: Zaman, para, bilgi ve karar kanallarına erişime bağlı.
 EX: **Doğru cevap: agency (eylemlilik).**
 Topluluk içinde bile eşit dağılmaz; kiracılar ya da su taşıyanlar daha az etkili olabilir.
@@ -127,6 +136,7 @@ Topluluk içinde bile eşit dağılmaz; kiracılar ya da su taşıyanlar daha az
 • trusteeship (vesayet): üstteki ülkelerin alttakiler adına hareket etme iddiası; agency'nin karşıtı.
 • positionality: dış ekibin fon, uzmanlık ve yetkiliye erişiminin sakinlerin söyleyebileceklerini etkilediğini kabul etmek (slayt 20).
 • social capital: işbirliğini kolaylaştıran ağlar, ilişkiler ve güven.
+• conditionality: bağışçının yardıma bağladığı koşullar; yerel halkın eylem kapasitesi değil.
 
 ## Q
 SRC: Kitap Böl. 1 · Dördüncü Dünya
@@ -136,6 +146,7 @@ TR: George Manuel'in kullanımında "Dördüncü Dünya" neyi anlatır?
 - the poorest failed states such as Somalia and Afghanistan
 - the newly industrialized economies of East Asia
 - countries aligned with neither Cold War bloc
+- the former socialist economies of Eastern Europe
 HINT: İki kullanımdan eskisi.
 EX: **Doğru cevap: yerli halkların iç sömürgeleştirilmesi.**
 Terimin iki kullanımı var: George Manuel'inki (1970'ler) ve sonradan en yoksul, çatışma yaşamış başarısız devletler. Slayt uyarısı: bu tarihsel etiketlerin birden çok anlamı var, bağlama bakılmalı.
@@ -143,6 +154,7 @@ Terimin iki kullanımı var: George Manuel'inki (1970'ler) ve sonradan en yoksul
 • failed states: terimin ikinci, sonraki kullanımı.
 • NIEs: yeni sanayileşen ekonomiler.
 • neither bloc: Üçüncü Dünya'nın ilk anlamı.
+• Eastern Europe: eski sosyalist blok "İkinci Dünya" diye anılırdı.
 
 --- LESSON u1b | Y | Büyüme, eşitsizlik ve yoksulluk ölçümü
 FX: GDP :: ekonomi içinde bir dönemde üretilen katma değer
@@ -219,6 +231,7 @@ TR: GNI GDP'den nasıl ayrılır?
 - adjusts output for differences in prices across countries
 - subtracts depreciation of the capital stock
 - measures only the output of manufacturing
+- includes only income earned by citizens living inside the country
 HINT: Sakinlerin geliri.
 EX: **Doğru cevap: yurt dışından net birincil gelir eklenir.**
 GDP ekonomi içindeki üretimi, GNI sakinlere kalan geliri ölçer.
@@ -226,6 +239,7 @@ GDP ekonomi içindeki üretimi, GNI sakinlere kalan geliri ölçer.
 • prices across countries: bu PPP düzeltmesi.
 • depreciation: net (NDP/NNI) kavramları; slaytta geçmiyor.
 • manufacturing: GDP bütün sektörleri kapsar.
+• citizens inside: GNI yurt dışından gelen net birincil geliri de içerir; yalnızca içerideki gelir değil.
 
 ## Q
 SRC: Slayt 1.5 · PPP
@@ -235,6 +249,7 @@ TR: Ülkeler arası ortalama yaşam standardı karşılaştırması için ne ön
 - total GDP converted at market exchange rates
 - GDP growth rates only
 - the number of OECD memberships
+- the Human Development Index alone, without income data
 HINT: Fiyat farkları + dağılım.
 EX: **Doğru cevap: PPP'ye göre kişi başı + dağılım kanıtı.**
 PPP aynı sepetin ülkeler arası fiyat farkını düzeltir; ortalama dağılımı gizlediği için dağılım verisi de gerekir.
@@ -242,6 +257,7 @@ PPP aynı sepetin ülkeler arası fiyat farkını düzeltir; ortalama dağılım
 • market exchange rates: dış ödemeler için kullanışlı, yaşam standardı için değil; toplam GDP nüfusu da hesaba katmaz.
 • growth rates: düzeyi değil değişimi gösterir.
 • OECD: ilgisiz.
+• HDI alone: bölüm kişi başı gelirle dağılım kanıtını birlikte öneriyor; HDI gelirin yerine geçmez.
 
 ## Q
 SRC: Slayt 1.8 · Gelir ve servet
@@ -251,6 +267,7 @@ TR: Gelir ve servet için hangisi doğru?
 - Income is a stock; wealth is a flow
 - Income and wealth are two names for the same measure
 - Wealth includes only financial assets, while income includes only wages
+- Income includes the value of a household's house, while wealth excludes property
 HINT: Akım ve stok.
 EX: **Doğru cevap: gelir akım, servet stok.**
 Değerli bir evi olan ailenin cari geliri az olabilir.
@@ -258,6 +275,7 @@ Değerli bir evi olan ailenin cari geliri az olabilir.
 • ters: tanımlar yer değiştirmiş.
 • aynı ölçü: farklı kavramlar; eşitsizlikleri de farklıdır.
 • yalnız finansal / yalnız ücret: servet bütün varlıkları (ev dahil), gelir transferleri de kapsar.
+• house value: ev bir varlıktır, servete (stok) girer; gelir dönem içindeki akış.
 
 ## Q
 SRC: Slayt 1.8 · Gini
@@ -267,6 +285,7 @@ TR: Gini katsayısı nedir?
 - the share of income received by the richest fifth
 - the ratio of the richest fifth's income to the poorest fifth's income
 - the proportion of the population below the poverty line
+- the gap between mean and median income divided by the mean
 HINT: Alan oranı.
 EX: **Doğru cevap: Lorenz eğrisi ile eşitlik doğrusu arası alan / toplam alan.**
 0 tam eşitlik; yoğunlaşma arttıkça 1'e yaklaşır. Bazı kaynaklar 0–100 ölçeği kullanır.
@@ -274,6 +293,7 @@ EX: **Doğru cevap: Lorenz eğrisi ile eşitlik doğrusu arası alan / toplam al
 • richest fifth's share: beşte bir payı (Brezilya 2016'da %58.3), Gini değil.
 • richest/poorest ratio: dilim oranı (Türkiye 2025'te 7.5 kat).
 • below the poverty line: yoksulluk sayım oranı.
+• mean–median gap: dağılımın çarpıklığına dair bir fikir; Gini Lorenz eğrisinin alanına dayanır.
 
 ## Q
 SRC: Slayt 1.10 · Türkiye yoksulluk sınırları
@@ -283,6 +303,7 @@ TR: Üç oranın farklı olmasının nedeni nedir?
 - errors in TÜİK's household survey
 - different reference years for income
 - the fact that only one of them uses household income
+- inflation between the survey years used for each rate
 HINT: Üçü de 2024 geliri.
 EX: **Doğru cevap: sınırın seçimi ve ölçüm yöntemi.**
 Mutlak sınır satın alma gücüne göre sabit; göreli sınırlar medyanın yüzdesi. %50'den %60'a çıkmak oranı 13.0'dan 20.6'ya yükseltir. TÜİK eşdeğer hane geliri, Dünya Bankası kişi başı gelir ve PPP kullanır.
@@ -290,6 +311,7 @@ Mutlak sınır satın alma gücüne göre sabit; göreli sınırlar medyanın y�
 • survey errors: slayt farkı yöntemle açıklıyor.
 • reference years: üçü de 2024 gelirine dayanıyor.
 • household income: hepsi hane gelirinden hesaplanır; düzeltme biçimleri farklı.
+• inflation: üç oran da 2024 gelirine dayanıyor; fark sınırın seçiminden.
 
 ## Q
 SRC: Kitap Böl. 1 · Mutlak yoksulluk
@@ -299,6 +321,7 @@ TR: Kitaba göre Dünya Bankası 2015'ten beri aşırı yoksulluk sınırını n
 - 3.20 dollars a day in 2011 purchasing power parity terms
 - 1 dollar a day at market exchange rates
 - 60% of national median income
+- 2.15 dollars a day in 2017 purchasing power parity terms
 HINT: 1 dolar → 1.25 → 1.90 aynı düzeyi temsil eder.
 EX: **Doğru cevap: 2011 PPP ile günlük 1.90 dolar.**
 Sınır önce 1 dolar (1993 doları), sonra 1.25 dolar (2005), sonra 1.90 dolar (2011). Güncel SDG slaytı ise 2021 PPP ile 3 dolar kullanıyor (811 milyon kişi).
@@ -306,6 +329,7 @@ Sınır önce 1 dolar (1993 doları), sonra 1.25 dolar (2005), sonra 1.90 dolar 
 • 3.20: kitabın ılımlı (moderate) yoksulluk sınırı.
 • 1 dollar at market rates: ilk sınır 1 dolardı ama PPP ile, piyasa kuruyla değil.
 • 60% of median: göreli yoksulluk sınırı (TÜİK).
+• 2.15 dollars: Dünya Bankası'nın kitaptan sonra (2022) geçtiği sınır; kitabın 4. baskısı 1.90 (2011 PPP) der.
 
 ## Q
 SRC: Sınav tarzı · GDP ve GNI
@@ -389,6 +413,7 @@ TR: Hangisi Seers'ın altı koşulundan biridir?
 - Maximizing GDP growth regardless of distribution
 - Membership in international financial institutions
 - A universal list of central capabilities
+- Rapid urbanization through large-scale industry
 HINT: Gelir, rol, dağılım, eğitim, katılım, özerklik.
 EX: **Doğru cevap: ulusal özerklik.**
 Seers'ın altı koşulu: yeterli gelir, anlamlı toplumsal rol, daha adil dağılım, eğitim, siyasal katılım, ulusal özerklik. Sorusu: yoksulluğa, işsizliğe ve eşitsizliğe ne oldu?
@@ -396,6 +421,7 @@ Seers'ın altı koşulu: yeterli gelir, anlamlı toplumsal rol, daha adil dağı
 • GDP regardless of distribution: Seers tam da buna itiraz eder.
 • IFI membership: listede yok.
 • universal list: Nussbaum'un merkezi yapabilirlikleri.
+• urbanization: Rostow'un kalkış aşamasının özelliği; Seers'in koşullarından değil.
 
 ## Q
 SRC: Slayt 1.11 · Goulet
@@ -405,6 +431,7 @@ TR: Goulet kalkınmanın neyi geliştirmesi gerektiğini hangi üç değer etraf
 - income, education and life expectancy
 - mitigation, adaptation and resilience
 - protect, respect and remedy
+- trusteeship, modernization and economic growth
 HINT: Temel ihtiyaç, onur, özgürlük.
 EX: **Doğru cevap: temel ihtiyaçlar, onur, özgürlük.**
 Özgürlük: daha geniş gerçek seçenek ve daha az bağımlılık ilişkisi.
@@ -412,6 +439,7 @@ EX: **Doğru cevap: temel ihtiyaçlar, onur, özgürlük.**
 • income, education, life expectancy: HDI'nin boyutları.
 • mitigation, adaptation, resilience: iklim yanıtları (Böl. 18).
 • protect, respect, remedy: BM İş Dünyası ve İnsan Hakları Rehber İlkeleri (Böl. 12).
+• trusteeship: kalkınmanın vesayetçi anlayışı; Goulet'nin üçlüsü değil.
 
 ## Q
 SRC: Slayt 1.12 · Yapabilirlik
@@ -421,6 +449,7 @@ TR: Randevuya gitmek ya da iyi beslenmiş olmak neyin örneğidir?
 - a resource
 - a capability that the person chose not to use
 - a duty bearer's obligation
+- an entitlement guaranteed by law
 HINT: Fiilen ulaşılan durum.
 EX: **Doğru cevap: işlev (functioning).**
 Kaynak (para, zaman, hizmet, haklar) → yapabilirlik (gerçek fırsat) → işlev (ulaşılan durum).
@@ -428,6 +457,7 @@ Kaynak (para, zaman, hizmet, haklar) → yapabilirlik (gerçek fırsat) → işl
 • resource: para ya da kamu hizmeti gibi girdi.
 • capability: fırsatın kendisi; kullanılmasa da değerli. Randevuya gitmek o fırsatın kullanılmış hâli.
 • duty bearer: haklara dayalı yaklaşımın kavramı.
+• entitlement: yasal hak; işlev fiilen ulaşılan durum.
 
 ## Q
 SRC: Slayt 1.12 · Otobüs örneği
@@ -437,6 +467,7 @@ TR: Aynı otobüs parasına sahip iki kişiden biri otobüse binemiyorsa Sen ne 
 - they have the same capabilities but different resources
 - their functionings are identical because their incomes are identical
 - income is the best measure of their well-being
+- the person who cannot board has a lower income than the other
 HINT: Kaynak aynı, fırsat farklı.
 EX: **Doğru cevap: aynı kaynak, farklı yapabilirlik.**
 Mesafe, erişilebilir araç, güvenlik ve bakım yükü kaynağın fırsata dönüşmesini etkiler.
@@ -444,6 +475,7 @@ Mesafe, erişilebilir araç, güvenlik ve bakım yükü kaynağın fırsata dön
 • same capabilities: tersine, biri kliniğe gidebiliyor, öteki gidemiyor.
 • identical functionings: biri bakım alıyor, öteki randevuyu kaçırıyor.
 • income best measure: örneğin dersi tam tersi.
+• lower income: ikisinin de otobüs parası var; kaynak aynı.
 
 ## Q
 SRC: Slayt 1.13 · HDI
@@ -453,6 +485,7 @@ TR: UNDP üç boyutu nasıl birleştirir?
 - With an arithmetic mean that lets high income fully compensate for low life expectancy
 - By adding the scores and dividing by GDP per person
 - By weighting income twice as heavily as health and education
+- By using only the lowest of the three dimension scores
 HINT: Bir boyuttaki düşüklük endeksi sert çeker.
 EX: **Doğru cevap: geometrik ortalama.**
 Gelir bileşeninde artan gelire giderek daha az ağırlık verilir. HDI 0 ile 1 arasındadır.
@@ -460,6 +493,7 @@ Gelir bileşeninde artan gelire giderek daha az ağırlık verilir. HDI 0 ile 1 
 • arithmetic mean: boyutların birbirini tam telafi etmesine izin verir; geometrik ortalama bunu sınırlar.
 • divide by GDP: böyle bir adım yok.
 • income twice: ağırlıklar eşit.
+• lowest score only: geometrik ortalama düşük başarıya duyarlıdır ama üç boyutu da kullanır.
 
 ## Q
 SRC: Slayt 1.14 · Türkiye IHDI
@@ -469,6 +503,7 @@ TR: Türkiye'nin HDI'den IHDI'ye 14 basamak düşmesi neyi gösterir?
 - Türkiye's life expectancy fell between 2023 and 2024
 - The IHDI uses a different set of dimensions from the HDI
 - Türkiye's GNI per person is below that of Romania
+- Türkiye's HDI is overstated because of errors in its population census
 HINT: Kayıp %17; gelir en büyük düzeltme.
 EX: **Doğru cevap: eşitsiz dağılım, özellikle gelirde.**
 Kayıp (0.853 − 0.708)/0.853 = %17.0; Romanya %10.3, Sırbistan %7.3. Düzeltmeyle ikisi de Türkiye'nin önüne geçiyor.
@@ -476,6 +511,7 @@ Kayıp (0.853 − 0.708)/0.853 = %17.0; Romanya %10.3, Sırbistan %7.3. Düzeltm
 • life expectancy fell: iki endeks aynı yıla ait; düşüş eşitsizlik düzeltmesinden.
 • different dimensions: IHDI aynı üç boyutu eşitsizliğe göre düşürür.
 • below Romania: soru gelir düzeyini değil, eşitsizlik kaybını gösteriyor.
+• census errors: fark eşitsizlik düzeltmesinden geliyor; veri hatasından değil.
 
 ## Q
 SRC: Slayt 1.15 · Haklar
@@ -485,6 +521,7 @@ TR: İnsan hakları çerçevesinde kamu otoriteleri nedir?
 - rights holders, entitled to claim development
 - civil society organizations
 - donors with no domestic obligations
+- private firms with primary legal responsibility for development
 HINT: Hak sahibi ve yükümlü.
 EX: **Doğru cevap: birincil yükümlüler.**
 1986 Kalkınma Hakkı Bildirgesi insanları ve katılımlarını kalkınmanın merkezine koyar. Hak sahibi hakkı talep edebilen kişidir; yükümlü ona saygı, koruma ve gerçekleştirme sorumluluğu taşır.
@@ -492,6 +529,7 @@ EX: **Doğru cevap: birincil yükümlüler.**
 • rights holders: haklara sahip olanlar insanlardır.
 • civil society: devlet dışı alan.
 • donors: soru yerel kamu otoritesini soruyor; bağışçıların da sorumlulukları tartışılır (kozmopolit etik).
+• firms: birincil yükümlü devlet; firmaların sorumluluğu ikincil.
 
 ## Q
 SRC: Slayt 1.14 · Tamamlayıcı ölçüler
@@ -501,12 +539,14 @@ TR: Üreme sağlığı, güçlenme ve işgücü piyasasındaki dezavantajı hang
 - The Gender Development Index (GDI)
 - The Multidimensional Poverty Index (MPI)
 - The inequality-adjusted HDI (IHDI)
+- The Human Development Index (HDI)
 HINT: Eşitsizlik endeksi, gelişme değil.
 EX: **Doğru cevap: GII.**
 **Diğer şıklar neden yanlış?**
 • GDI: kadın ve erkek HDI puanlarını karşılaştırır.
 • MPI: sağlık, eğitim ve yaşam standardında örtüşen yoksunluklar.
 • IHDI: HDI'yi boyutlardaki eşitsizliğe göre düşürür.
+• HDI: sağlık, eğitim ve gelir; cinsiyet eşitsizliğini ölçmez.
 
 ## CARD Tablo 1.2: HDI ile gelir aynı sırayı vermez
 Kitabın Tablo 1.2'si (2018) ülkeleri HDI'ye ve kişi başı GNI'ye (PPP, ABD doları) göre sıralar. Son sütun HDI sırasının GNI sırasından kaç basamak yukarıda (↑) ya da aşağıda (↓) olduğunu gösterir. Hocanın örnek sorusu 1 tam bu tablodan.
@@ -631,6 +671,7 @@ TR: SDG'ler MDG'lerden nasıl ayrılır?
 - apply only to low-income countries and focus solely on extreme poverty
 - consist of eight goals with 2015 as the deadline
 - were drafted almost entirely by donor countries
+- replace national statistics with a single global poverty indicator
 HINT: 17 amaç, 169 alt hedef, evrensel.
 EX: **Doğru cevap: evrensel ve daha geniş kapsamlı.**
 SDG müzakerelerine gelişmekte olan ülkeler daha esaslı katıldı; kapsam eşitsizlik, sürdürülebilir üretim, okyanuslar ve hesap verebilir kurumları kapsayacak biçimde genişledi.
@@ -638,6 +679,7 @@ SDG müzakerelerine gelişmekte olan ülkeler daha esaslı katıldı; kapsam eş
 • only low-income: MDG'ler gelişmekte olan ülkelere odaklıydı; SDG'ler evrensel.
 • eight goals, 2015: MDG'lerin tanımı.
 • donors: bu MDG'ler için söylenir.
+• single indicator: SDG'lerde 17 amaç, 169 alt hedef ve çok sayıda gösterge var.
 
 ## Q
 SRC: Slayt 1.17 · Amaç, alt hedef, gösterge
@@ -647,6 +689,7 @@ TR: SDG çerçevesinde göstergenin rolü nedir?
 - It states the broad ambition of a goal
 - It specifies the outcome to be achieved by 2030
 - It assigns legal obligations to governments
+- It names the countries responsible for financing a goal
 HINT: Goal → target → indicator.
 EX: **Doğru cevap: hedefe doğru ilerlemeyi ölçen istatistik.**
 Örnek: Goal 10 (eşitsizlik) → Target 10.1 (alt %40 ortalamadan hızlı büyüsün) → Indicator 10.1.1 (alt %40 ve toplam nüfusun kişi başı gelir büyümesi).
@@ -654,6 +697,7 @@ EX: **Doğru cevap: hedefe doğru ilerlemeyi ölçen istatistik.**
 • broad ambition: amacın (goal) rolü.
 • outcome to be achieved: alt hedefin (target) rolü.
 • legal obligations: SDG'ler gönüllü gözden geçirmeli siyasal taahhüttür.
+• financing: gösterge ilerlemeyi ölçer; finansman yükümlülüğü belirlemez.
 
 ## Q
 SRC: Slayt 1.17 · İlerleme
@@ -663,6 +707,7 @@ TR: 2026 değerlendirmesinde 139 hedefin yüzde kaçı yolunda?
 - 32%
 - 21%
 - 50%
+- 85%
 HINT: Kabaca yedide biri.
 EX: **Doğru cevap: %15.**
 Dağılım: yolunda %15, orta ilerleme %21, marjinal %32, durgunluk %17, gerileme %15. 169 hedefin 30'u yeterli veri olmadığı için değerlendirilemedi.
@@ -670,6 +715,7 @@ Dağılım: yolunda %15, orta ilerleme %21, marjinal %32, durgunluk %17, gerilem
 • 32%: marjinal ilerleme.
 • 21%: orta ilerleme.
 • 50%: hiçbir kategoriye karşılık gelmez.
+• 85%: yolunda olmayan ya da ulaşılmamış hedeflerin payıyla (100 − 15) karıştırılmış.
 
 ## Q
 SRC: Slayt 1.18 · Kozmopolit argümanlar
@@ -679,6 +725,7 @@ TR: Pogge'un kozmopolit argümanı neyi vurgular?
 - the duty to prevent suffering whenever it can be done at modest cost, regardless of institutions
 - special obligations to fellow citizens within a political community
 - legitimate property holdings and voluntary giving
+- the claim that aid always harms recipients by creating dependency
 HINT: Adil kurumlar (Beitz ile birlikte).
 EX: **Doğru cevap: zarar veren uluslararası kuralları sürdürmenin sorumluluğu.**
 Pogge ve Beitz adil işbirliği koşullarına ve kurumlara bakar.
@@ -686,6 +733,7 @@ Pogge ve Beitz adil işbirliği koşullarına ve kurumlara bakar.
 • modest cost: Singer'in sonuççu argümanı.
 • fellow citizens: topluluğa dayalı (communitarian) görüş.
 • property and voluntary giving: Nozick'in liberteryen görüşü.
+• aid harms: yardım eleştirisi; Pogge uluslararası kuralların sorumluluğunu vurgular.
 
 ## Q
 SRC: Slayt 1.19 · Liberteryen görüş
@@ -695,6 +743,7 @@ TR: Nozick'le özdeşleşen liberteryen görüş ne der?
 - argue that duties of justice extend across borders to all humans equally
 - give moral weight mainly to relationships within a political community
 - require all donors to give 0.7% of GNI as aid
+- argue that wealthy states owe compensation for maintaining harmful global institutions
 HINT: Gönüllülük ve meşru mülk.
 EX: **Doğru cevap: bireysel özgürlük, meşru mülkiyet, gönüllü bağış.**
 Mülkün ilk başta nasıl edinildiğine de ağırlık verir.
@@ -702,6 +751,7 @@ Mülkün ilk başta nasıl edinildiğine de ağırlık verir.
 • across borders: kozmopolit görüş.
 • political community: topluluğa dayalı görüş.
 • 0.7% requirement: liberteryenler zorunlu transferi sorgular; %0.7 bir politika taahhüdü.
+• compensation: Pogge'nin kozmopolit argümanı; liberteryen görüş zorunlu yeniden dağıtımı sorgular.
 
 ## Q
 SRC: Slayt 1.20 · Konumsallık
@@ -711,6 +761,7 @@ TR: Konumsallık (positionality) ne demektir?
 - placing the project in the location with the best market access
 - ranking countries on a single scale of development
 - the legal position of rights holders
+- the team's neutrality, which guarantees that residents speak freely
 HINT: Dış ekibin gücü.
 EX: **Doğru cevap: ekibin gücünün sakinlerin söyleyebileceklerini etkilediğini kabul etmek.**
 Etik pratik: kararı durdur, gelmeyenlere danış, görüşmeyi reddetmek hizmete erişimi etkilemesin (do no harm).
@@ -718,6 +769,7 @@ Etik pratik: kararı durdur, gelmeyenlere danış, görüşmeyi reddetmek hizmet
 • market access: yer seçimi; etik kavram değil.
 • single scale: vesayet fikrinin dayanağı (slayt 2).
 • rights holders: haklara dayalı yaklaşım.
+• neutrality: konumsallık tarafsızlığın kendiliğinden olmadığını kabul eder; ekibin gücü konuşulanı etkiler.
 
 ## Q
 SRC: Kitap Box 1.4 · Ahlak felsefesi
@@ -727,10 +779,12 @@ TR: Ahlakı karşılıklı anlaşma fikriyle temellendiren yaklaşım hangisi?
 - Consequentialist
 - Rights-based
 - Communitarian
+- Virtue-based
 HINT: Box 1.4.
 EX: **Doğru cevap: sözleşmeci (contractarian).**
 **Diğer şıklar neden yanlış?**
 • consequentialist: eylemin sonuçlarının iyiliği (Singer).
 • rights-based: temel haklara dayanır (Shue, Jones).
 • communitarian: Box 1.4'teki üç yaklaşımdan biri değil; politik topluluğun özel yükümlülükleri (slayt 19).
+• virtue-based: erdem etiği karakter ve erdemlere dayanır; sözleşme fikrine değil.
 `);

@@ -46,12 +46,14 @@ TR: Devlet ile hükümet nasıl ayrılır?
 - The state and the government are the same thing
 - The government is permanent; the state changes with each election
 - The state refers only to the military and police
+- The state is the ruling party, so it ends when that party loses an election
 HINT: Süreklilik.
 EX: **Doğru cevap: devlet süregelen sistem, hükümet onu geçici yönetir.**
 **Diğer şıklar neden yanlış?**
 • same thing: slayt açıkça ayırır.
 • reversed: hükümet değişir, devlet sürer.
 • only military: Weberci tanım meşru güç tekelini vurgular ama devlet kurallar, hizmetler ve yeniden dağıtım da üretir.
+• ruling party: devlet süreklidir; partiler ve hükümetler değişir.
 
 ## Q
 SRC: Kurumlar slayt 3 · Kurum ve örgüt
@@ -61,6 +63,7 @@ TR: North'a göre hangi eşleştirme doğru?
 - A court is an institution; contract law is an organization
 - A firm is an institution; a customary land claim is an organization
 - Both contract law and courts are organizations
+- Contract law and courts are both informal rules
 HINT: Kurumlar kurallardır.
 EX: **Doğru cevap: sözleşme hukuku kurum, mahkeme örgüt.**
 Örgütler (mahkeme, firma, kooperatif) kurallar içinde işler ya da onları uygular.
@@ -68,6 +71,7 @@ EX: **Doğru cevap: sözleşme hukuku kurum, mahkeme örgüt.**
 • reversed: tanımlar yer değiştirmiş.
 • firm institution: firma bir örgüt; geleneksel toprak hakkı gayriresmî bir kural (kurum).
 • both organizations: sözleşme hukuku bir kural.
+• informal rules: sözleşme hukuku resmî bir kural (kurum), mahkeme bir örgüt.
 
 ## Q
 SRC: Kurumlar slayt 2 · Meşruiyet
@@ -77,6 +81,7 @@ TR: Meşruiyet nedir?
 - The use of coercion to obtain compliance
 - The number of years a government has been in power
 - The share of tax revenue in GDP
+- The size of a state's territory and population
 HINT: Kabul etme gerekçesi.
 EX: **Doğru cevap: otoriteyi kabul etmenin gerekçeleri.**
 Zor geniş rıza olmadan itaat sağlayabilir; meşruiyet rızaya dayanır.
@@ -84,6 +89,7 @@ Zor geniş rıza olmadan itaat sağlayabilir; meşruiyet rızaya dayanır.
 • coercion: meşruiyetin tersi.
 • years in power: geleneksel meşruiyetle ilişkili olabilir ama tanım değil.
 • tax share: devlet kapasitesiyle ilgili.
+• territory: meşruiyetle ilgisi yok; meşruiyet otoriteyi kabul etmenin gerekçesi.
 
 ## Q
 SRC: Kurumlar slayt 3 · Toprak hakları
@@ -93,6 +99,7 @@ TR: Toprak haklarını resmîleştirmek ne yapabilir?
 - always benefits all land users equally
 - eliminates transaction costs entirely
 - has no distributional consequences
+- should always replace customary claims because informal rules have no economic role
 HINT: Kurallar fırsatları dağıtır.
 EX: **Doğru cevap: güvence artarken tanınmayan kullanıcılar dışlanabilir.**
 Kurumsal analiz yazılı kural, fiilî uygulama ve dağılım sonuçlarını birlikte inceler.
@@ -100,6 +107,7 @@ Kurumsal analiz yazılı kural, fiilî uygulama ve dağılım sonuçlarını bir
 • all equally: örnek tam tersini gösterir.
 • eliminates entirely: azaltabilir, sıfırlamaz.
 • no distributional: kurallar pazarlık gücünü dağıtır.
+• informal rules: slayta göre resmî ve gayriresmî düzenlemeler birlikte etkiler; geleneksel haklar yerel olarak tanınan erişim sağlar.
 
 ## Q
 SRC: Kitap Böl. 8 · Weberci devlet
@@ -109,6 +117,7 @@ TR: Weberci devlet tanımı gelişmekte olan ülkeler bağlamında neden eleşti
 - it ignores the monopoly of legitimate force
 - it was invented by the World Bank in the 1990s
 - it defines the state as a temporary government
+- it gives too much weight to participatory democracy
 HINT: Avrupa merkezcilik.
 EX: **Doğru cevap: Avrupa merkezcilik.**
 Sömürge sonrası devletlerin kökenleri, kısıtları ve olanakları Batılı devletlerden farklı; basit politika reçeteleri Güney'de kolay tutmaz.
@@ -116,6 +125,7 @@ Sömürge sonrası devletlerin kökenleri, kısıtları ve olanakları Batılı 
 • ignores monopoly: tanımın özü meşru güç tekeli.
 • World Bank: Weber 20. yüzyıl başı sosyoloğu.
 • temporary government: devlet-hükümet ayrımı tersi.
+• participatory: eleştiri Avrupa merkezcilik; tanım uzun tarihsel kimliği olan Avrupa devletlerine dayanır.
 
 ## CARD Hira: compradorial devlet mi, Weberci devlet mi?
 Hira'ya göre (Böl. 8) devletin kalkınmada **aktif öncü** mü yoksa **duyarlı takipçi** mi olması gerektiği sorusunun cevabı kısmen devletin doğasını nasıl gördüğüne bağlı:
@@ -220,6 +230,7 @@ TR: Sokak aydınlatması neden bedavacılık davet eder?
 - a private good sold at market prices
 - subject to asymmetric information between buyers and sellers
 - a natural monopoly with falling average costs
+- an externality that harms nearby residents
 HINT: Ortak kullanım faydayı azaltmaz, dışlamak zor.
 EX: **Doğru cevap: rakip olmayan ve dışlanamayan kamusal mal.**
 Bedavacılık: katkı vermeden fayda sağlamak. Araç: güvenilir gelirle kamu finansmanı.
@@ -227,6 +238,7 @@ Bedavacılık: katkı vermeden fayda sağlamak. Araç: güvenilir gelirle kamu f
 • private good: rakip ve dışlanabilir olurdu.
 • asymmetric information: kredi örneği.
 • natural monopoly: su şebekesi örneği.
+• externality: kirlilik örneği; sokak lambası kamusal mal.
 
 ## Q
 SRC: Kurumlar slayt 6 · Devlet başarısızlığı
@@ -236,12 +248,14 @@ TR: Düzenlenen sektörün kuralları biçimlendirmesine ne denir?
 - clientelism
 - a coordination failure
 - an externality
+- corruption
 HINT: Ele geçirme yasal kanallardan da olabilir.
 EX: **Doğru cevap: düzenleyicinin ele geçirilmesi.**
 **Diğer şıklar neden yanlış?**
 • clientelism: siyasal destek karşılığı seçici fayda.
 • coordination failure: piyasa başarısızlığı; tamamlayıcı yatırımlar birbirini bekler.
 • externality: tazmin edilmeyen etki.
+• corruption: emanet yetkinin özel kazanç için kötüye kullanılması; kuralları ele geçirmek düzenleyici ele geçirilme ve yasal kanallardan da olabilir.
 
 ## Q
 SRC: Kurumlar slayt 6 · Ekonomik rant
@@ -251,6 +265,7 @@ TR: Sanayi politikasının yarattığı rantlar nasıl değerlendirilir?
 - All rents are illegal and must be eliminated
 - Rents are always the same as corruption
 - Rents are irrelevant to development
+- Rents should be granted permanently to shield domestic firms from competition
 HINT: Disiplinli rant.
 EX: **Doğru cevap: geçici rant öğrenmeyi ödüllendirebilir; sorun disiplinsiz koruma.**
 Rant: bir faaliyeti sürdürmek için gereken asgari getirinin üstü. Şeffaf dağıtım, bağımsız denetim ve yaptırım kalıcı ayrıcalığı önler.
@@ -258,6 +273,7 @@ Rant: bir faaliyeti sürdürmek için gereken asgari getirinin üstü. Şeffaf d
 • illegal: rant ekonomik bir kavram; yasal olabilir.
 • same as corruption: yolsuzluk yetkinin özel çıkar için kötüye kullanılması.
 • irrelevant: kalkınmacı devlet tartışmasının merkezinde.
+• permanent protection: slayt sorunun tam bu olduğunu söyler: disiplinsiz, kamu yararı olmayan koruma.
 
 ## Q
 SRC: Kurumlar slayt 8 · Gömülü özerklik
@@ -267,6 +283,7 @@ TR: Güçlü bağ ama zayıf özerklik hangi riski doğurur?
 - a risk of isolation
 - embedded autonomy
 - vulnerability to pressure with good information
+- a market failure caused by asymmetric information
 HINT: Matrisin sağ üst hücresi.
 EX: **Doğru cevap: ele geçirilme riski.**
 Güçlü özerklik + zayıf bağ = yalıtılmışlık; güçlü özerklik + güçlü bağ = gömülü özerklik; ikisi de zayıf = baskıya açık ve bilgisiz.
@@ -274,6 +291,7 @@ Güçlü özerklik + zayıf bağ = yalıtılmışlık; güçlü özerklik + gü�
 • isolation: güçlü özerklik, zayıf bağ.
 • embedded autonomy: ikisi de güçlü.
 • good information: zayıf bağ kötü bilgi demek; ayrıca bu hücre zayıf özerklik + zayıf bağ.
+• market failure: matris bürokrasinin konumunu anlatır; piyasa başarısızlığı değil.
 
 ## Q
 SRC: Kurumlar slayt 9 · Doğu Asya tartışması
@@ -283,6 +301,7 @@ TR: Dünya Bankası 1993 raporu Johnson ve Wade'den nasıl ayrılır?
 - It emphasized delinking from world markets, while Johnson and Wade emphasized free trade
 - It argued that authoritarian rule alone explains success
 - It denied that East Asian economies grew rapidly
+- It argued that selective industrial policy was the main cause of success
 HINT: İki yorum.
 EX: **Doğru cevap: istikrar, piyasa, kurumlar vs. stratejik koordinasyon.**
 İkisi örtüşür ama sanayi politikasına farklı önem verir.
@@ -290,6 +309,7 @@ EX: **Doğru cevap: istikrar, piyasa, kurumlar vs. stratejik koordinasyon.**
 • delinking: ilgisiz; Doğu Asya ihracata yönelikti.
 • authoritarian rule alone: slayt bunu açıkça reddeder.
 • denied growth: rapor "mucize"yi açıklamaya çalışır.
+• industrial policy: bu Johnson ve Wade'in vurgusu; Dünya Bankası raporu istikrarı, piyasaları ve kurumları öne çıkardı.
 
 ## Q
 SRC: Kurumlar slayt 10 · Şili
@@ -299,6 +319,7 @@ TR: 1973 sonrası Şili neyin örneği olarak sunulur?
 - a pure laissez faire model with no state ownership
 - import substitution industrialization
 - a successful delinking from the world economy
+- a socialist economy with collective ownership of land
 HINT: Codelco devlet şirketi olarak kaldı.
 EX: **Doğru cevap: karma kurumsal yapılanma.**
 Liberalleşme ve özelleştirme, sendikalara kısıtlar; ama Codelco kamuda, ihracat çeşitlenmesine kamu desteği, demokratik dönemde sosyal harcama. Sonuçlar (eşitsizlik, emtia bağımlılığı) tartışmalı.
@@ -306,6 +327,7 @@ Liberalleşme ve özelleştirme, sendikalara kısıtlar; ama Codelco kamuda, ihr
 • pure laissez faire: stratejik kamu mülkiyeti ve düzenleme sürdü.
 • ISI: Şili ISI'den uzaklaştı.
 • delinking: tam tersine dünya pazarına açıldı.
+• socialist: 1973 sonrası Şili piyasa reformları yaptı; karma yapı Codelco gibi stratejik kamu mülkiyetinden geliyor.
 
 ## Q
 SRC: Kurumlar slayt 11 · Doğal tekel
@@ -315,6 +337,7 @@ TR: Su şebekesi neden her iki mülkiyette de doğal tekel kalabilir?
 - Because privatization always creates competition
 - Because water has no externalities
 - Because public enterprises cannot charge prices
+- Because water networks must be publicly owned by law
 HINT: Tek şebeke daha ucuz.
 EX: **Doğru cevap: tek şebeke daha ucuz hizmet verir.**
 Özelleştirme rekabet yaratmadan yönetimi ya da finansmanı değiştirebilir. Düzenleme fiyat, kalite, yatırım ve kapsamı ele alır; sübvansiyon ödeme gücü olmayanları korur.
@@ -322,6 +345,7 @@ EX: **Doğru cevap: tek şebeke daha ucuz hizmet verir.**
 • always creates competition: slayt tam tersini söyler.
 • no externalities: tekel olmanın nedeni değil.
 • cannot charge: kamu işletmeleri de ücret alır.
+• publicly owned: mülkiyet değişebilir; doğal tekel maliyet yapısından gelir.
 
 ## Q
 SRC: Kurumlar slayt 17 · Yönetişim
@@ -331,10 +355,11 @@ TR: Yönetişimin iki anlamı hangisi?
 - Privatization and nationalization
 - Regulation and taxation
 - Monetary policy and fiscal policy
+- Centralization and decentralization of the civil service
 HINT: İdari etkinlik ve demokratik ses.
 EX: **Doğru cevap: etkili idare ve kapsayıcı karar alma.**
 Etkili onay süreci idari performansı gösterir ama toplulukların etkisini kanıtlamaz.
-**Diğer şıklar neden yanlış?** Diğer çiftler politika araçları ya da mülkiyet biçimleri; yönetişimin iki anlamı değil.
+**Diğer şıklar neden yanlış?** Diğer çiftler politika araçları, mülkiyet biçimleri ya da örgütlenme seçenekleri (merkeziyetçilik ve yerinden yönetim); yönetişimin iki anlamı değil.
 
 ## Q
 SRC: Sınav tarzı · Düzenleyici ele geçirilme
@@ -515,6 +540,7 @@ TR: Kayıt dışılık nedir?
 - any illegal activity such as smuggling
 - working for a multinational corporation
 - receiving a microfinance loan
+- membership in a trade union
 HINT: Suçla eş anlamlı değil.
 EX: **Doğru cevap: bazı kayıt ya da koruma düzenlemelerinin dışında çalışmak.**
 Gelişmekte olan ülkelerde girişimciliğin ve istihdamın çoğu kayıt dışı.
@@ -522,6 +548,7 @@ Gelişmekte olan ülkelerde girişimciliğin ve istihdamın çoğu kayıt dış�
 • illegal: slayt doğası gereği suç olmadığını vurgular.
 • multinational: genelde kayıtlı büyük firmalar.
 • microfinance: kayıt dışı girişimcilere ulaşma aracı, tanım değil.
+• trade union: sendika üyeliği tersine bir koruma biçimi; kayıt dışılık kayıt ve korumanın dışında çalışmak.
 
 ## Q
 SRC: Kurumlar slayt 12 · Mikrofinans
@@ -531,6 +558,7 @@ TR: Grameen modelinde teminatın yerini ne tutar?
 - Government guarantees on every loan
 - Land titles registered by the borrower
 - High interest rates paid in advance
+- Collateral provided by a multinational corporation
 HINT: Kolektif sorumluluk.
 EX: **Doğru cevap: grup geri ödeme teşviki.**
 Çekinceler: akran baskısı, canlı talep gereği, kadın borçlu olup kontrolün akrabada kalması, en yoksulların dışlanması.
@@ -538,6 +566,7 @@ EX: **Doğru cevap: grup geri ödeme teşviki.**
 • government guarantees: kredi garantisi başka bir araç (slayt 5).
 • land titles: teminat tam da yoksulların sahip olmadığı şey.
 • advance interest: modelin özelliği değil.
+• multinational: Grameen'de teminatın yerini grubun geri ödeme teşviki alır.
 
 ## Q
 SRC: Kurumlar slayt 13 · OLI
@@ -547,6 +576,7 @@ TR: OLI'deki "L" nedir?
 - licensing agreements with independent firms
 - labour costs in the home country
 - the lender of last resort
+- the lowest-cost supplier in world markets
 HINT: Ev sahibi ülke.
 EX: **Doğru cevap: ev sahibi ülkenin konum üstünlükleri.**
 O: firmaya özgü üstünlük; I: içeride koordinasyonun faydası. OLI ihracat ya da lisans yerine yurt dışında kontrol altında üretimi açıklar.
@@ -554,6 +584,7 @@ O: firmaya özgü üstünlük; I: içeride koordinasyonun faydası. OLI ihracat 
 • licensing: OLI'nin açıkladığı şey tam da lisans yerine yatırım tercihi.
 • home labour costs: konum ev sahibine aittir.
 • lender of last resort: merkez bankası kavramı.
+• lowest-cost supplier: L ev sahibi ülkenin yer üstünlükleri.
 
 ## Q
 SRC: Kitap Böl. 12 · Stratejiler
@@ -563,12 +594,14 @@ TR: Düşük ücretli ülkelerde montaj tesisi kurmak hangi strateji?
 - a resource-seeking strategy
 - a market-seeking strategy
 - a strategic asset-seeking strategy
+- an internalisation strategy
 HINT: Maliyet düşürme.
 EX: **Doğru cevap: etkinlik arayışı.**
 **Diğer şıklar neden yanlış?**
 • resource-seeking: yalnızca yurt dışında bulunan kaynaklar (doğal kaynak, beceri).
 • market-seeking: müşterilere hizmet.
 • strategic asset: yetenek, teknoloji, marka edinmek.
+• internalisation: OLI'deki bir üstünlük; dört yatırım stratejisinden biri değil.
 
 ## Q
 SRC: Kurumlar slayt 14 · Kosta Rika
@@ -578,6 +611,7 @@ TR: Kosta Rika örneği neyi gösterir?
 - Foreign investment always creates strong local linkages
 - Small states cannot attract any high-technology investment
 - Costa Rica succeeded by delinking from multinationals
+- Training programmes become unnecessary once investment arrives
 HINT: Intel çip fabrikası.
 EX: **Doğru cevap: yatırımı çekmek ile yeteneği yaymak farklı.**
 Bağlantı politikaları yatırımı beceri ve yerel tedarikçilere bağlar.
@@ -585,6 +619,7 @@ Bağlantı politikaları yatırımı beceri ve yerel tedarikçilere bağlar.
 • always strong linkages: örnek tersini gösterir.
 • cannot attract: Intel gibi yatırımları çekti.
 • delinking: çok uluslularla birlikte çalıştı.
+• training: tam tersi; eğitim kısıtları yerel faydayı sınırladı.
 
 ## Q
 SRC: Kurumlar slayt 15 · BM Rehber İlkeleri
@@ -594,12 +629,14 @@ TR: "Saygı" sütunu neyi anlatır?
 - the duty of states to safeguard human rights
 - access to redress through investigation, correction or compensation
 - voluntary philanthropy by firms
+- the obligation of NGOs to monitor firms
 HINT: Koru, saygı göster, çare.
 EX: **Doğru cevap: firmaların hak ihlallerinden kaçınma ve giderme sorumluluğu.**
 **Diğer şıklar neden yanlış?**
 • states safeguard: koru (protect) sütunu.
 • redress: çare (remedy) sütunu.
 • philanthropy: slayt hayırseverliğin uygulanabilir yükümlülüğün yerini tutmadığını söyler.
+• NGOs: üç sütunda STK'lara ayrı bir görev yok; saygı göstermek firmaların sorumluluğu.
 
 ## Q
 SRC: Kurumlar slayt 16 · PPP
@@ -609,6 +646,7 @@ TR: Kamu-özel ortaklıkları hakkında hangisi doğru?
 - Private finance means projects are free for the public sector
 - Demand risk always stays with the private operator regardless of the contract
 - PPPs reduce the need for public contracting capacity
+- PPPs remove the need to protect affordability
 HINT: Risk dağılımı sözleşmeye bağlı.
 EX: **Doğru cevap: sonunda kullanıcı ya da vergi mükellefi öder; risk hükümete dönebilir.**
 PPP güçlü kamu sözleşme kapasitesi ve uygulanabilir hizmet yükümlülükleri ister.
@@ -616,6 +654,7 @@ PPP güçlü kamu sözleşme kapasitesi ve uygulanabilir hizmet yükümlülükle
 • free: finansman sonunda ödenir.
 • always private: talep riski garanti yoksa işletmecide; sözleşmeye bağlı.
 • reduce capacity: tersine artırılması gerekir.
+• affordability: slayt kamunun karşılanabilirliği koruması gerektiğini söyler.
 
 ## Q
 SRC: Kurumlar slayt 14 · Batık maliyet ve pazarlık
@@ -625,6 +664,7 @@ TR: Batık maliyetler pazarlığı nasıl etkiler?
 - They always strengthen the firm's leverage
 - They have no effect on bargaining power
 - They allow the firm to relocate costlessly
+- They oblige the government to grant tax holidays indefinitely
 HINT: Çıkışta geri alınamayan yatırım.
 EX: **Doğru cevap: hükümetin elini güçlendirebilir.**
 Hareketli varlıklar ve uluslararası kurallar (yatırım anlaşmaları, ISDS) ise hükümetin gücünü sınırlar.
@@ -632,6 +672,7 @@ Hareketli varlıklar ve uluslararası kurallar (yatırım anlaşmaları, ISDS) i
 • always firm: tersine, batık yatırım firmayı bağlar.
 • no effect: pazarlığın merkezinde.
 • costless relocation: batık maliyet tam tersini anlatır.
+• tax holidays: batık maliyet hükümetin elini güçlendirir, ona yükümlülük getirmez.
 
 ## CARD Box 12.4: ISDS, düzenleyici çekingenlik ve pazarlık
 • **Yatırımcı–devlet uyuşmazlık çözümü (ISDS)**: ikili yatırım anlaşmaları (BIT) gibi uluslararası yatırım anlaşmalarındaki (IIA) hükümler, **yabancı** şirkete (yerli firmaya değil) ev sahibi hükümeti bağlayıcı uluslararası tahkime götürme hakkı verir. Şirketler genelde "adil ve hakkaniyete uygun muamele" görmediklerini ya da bir önlemin kârlarını "kamulaştırmaya eşdeğer" ölçüde etkilediğini iddia eder.
@@ -786,12 +827,14 @@ TR: STK'lar için başlıca hesap verebilirlik kaygısı nedir?
 - exclusion of outsiders from local associations
 - representation within a mass movement
 - shareholder returns
+- regulatory capture by the state
 HINT: Fonlama.
 EX: **Doğru cevap: bağışçı öncelikleri ile topluluk ihtiyaçları.**
 **Diğer şıklar neden yanlış?**
 • exclusion of outsiders: topluluk dernekleri.
 • representation within movement: toplumsal hareketler.
 • shareholder returns: şirketler; sivil toplum kâr amaçsız.
+• regulatory capture: bir devlet başarısızlığı türü; STK'ların kaygısı bağışçı öncelikleri.
 
 ## Q
 SRC: Kurumlar slayt 18 · Sosyal sermaye
@@ -801,12 +844,14 @@ TR: Sosyal sermaye hakkında hangisi doğru?
 - It is a form of physical capital owned by firms
 - It always benefits everyone in a community equally
 - It is measured by the stock of public infrastructure
+- It can only be created by government programmes
 HINT: İki yüzlü.
 EX: **Doğru cevap: işbirliğini destekler ama dışlamayı da pekiştirebilir.**
 **Diğer şıklar neden yanlış?**
 • physical capital: sosyal bir kavram.
 • always equally: slayt tam tersini vurgular.
 • infrastructure: fiziki sermaye.
+• government only: sosyal sermaye topluluk içindeki ilişkiler ve normlardır.
 
 ## Q
 SRC: Kurumlar slayt 18 · MST
@@ -816,6 +861,7 @@ TR: MST neyi birleştirir?
 - export-oriented manufacturing with foreign investment
 - microfinance lending with group liability
 - corporate social responsibility with mining
+- lobbying for agricultural subsidies for large estates
 HINT: Mücadele ve işbirliği.
 EX: **Doğru cevap: toprak reformu seferberliği + kooperatif, eğitim, sağlık.**
 Toplu talepleri üretim ve hizmetlerle birleştirir; devletle hem çatışır hem işbirliği yapar.
@@ -823,6 +869,7 @@ Toplu talepleri üretim ve hizmetlerle birleştirir; devletle hem çatışır he
 • manufacturing and FDI: ilgisiz.
 • microfinance: Grameen modeli.
 • CSR and mining: Box 12.5.
+• large estates: MST büyük toprak sahiplerinin karşısındaki topraksız işçilerin hareketi.
 
 ## Q
 SRC: Kurumlar slayt 19 · Katılımcı bütçe
@@ -832,6 +879,7 @@ TR: Katılımcı bütçe katılımı ne zaman anlamlı kılar?
 - Whenever many citizens attend meetings, regardless of outcomes
 - When public authorities transfer all responsibility to citizens
 - When only technical experts propose projects
+- When meetings are held only once every five years
 HINT: Gerçek bütçe, gerçek uygulama.
 EX: **Doğru cevap: öneriler gerçek bütçeyi etkileyip projeler uygulandığında.**
 Katılım eşit etki demek değil; cinsiyet, etnik köken ve teknik bilgi etkiler. Kamu otoritesi adil prosedür ve teslimattan sorumlu kalır.
@@ -839,6 +887,7 @@ Katılım eşit etki demek değil; cinsiyet, etnik köken ve teknik bilgi etkile
 • attendance alone: slayt katılımın tek başına eşit etki olmadığını söyler.
 • transfer all responsibility: sorumluluk kamuda kalır.
 • experts only: katılımın amacı tam tersi.
+• frequency: belirleyici olan sıklık değil, önerilerin bütçeye yansıması ve projelerin uygulanması.
 
 ## Q
 SRC: Kitap Böl. 13 · Sivil toplum tanımı
@@ -848,6 +897,7 @@ TR: Sivil toplum nasıl tanımlanır?
 - all private firms operating in the market
 - the family and personal networks
 - the bureaucracy of the state
+- international organizations such as the World Bank
 HINT: Ara alan.
 EX: **Doğru cevap: devlet ile aile arasındaki gönüllü örgütler alanı.**
 Kâr amaçlı şirketleri genelde dışarıda bırakır; aile ve kişisel ağlar özel alanda kalır.
@@ -855,6 +905,7 @@ Kâr amaçlı şirketleri genelde dışarıda bırakır; aile ve kişisel ağlar
 • private firms: genelde tanım dışı.
 • family: özel alan, tanım dışı.
 • bureaucracy: devletin kendisi.
+• international organizations: sivil toplum devlet ile aile arasındaki gönüllü örgütler; uluslararası kuruluşlar değil.
 ## CARD Hesap verebilirlik kime? STK'lar ve toplumsal hareketler
 • **STK'lar "üçüncü sektör"**: kâr amaçlı özel sektör ve devletin kurduğu kamu sektöründen ayrı gönüllü özel örgütler. 1980'lerde gerileyen devletin bıraktığı boşluğu doldurdular: Latin Amerika'da 1970'te yaklaşık 250 kalkınma STK'sı, 1990'ların sonunda on binlerce.
 • **İki görüş** (Veltmeyer): (1) STK'lar katılımcı, güçlendirici, eşitlikçi ve sürdürülebilir alternatif bir kalkınmanın **katalizörü**; (2) neoliberal küreselleşmenin **"Truva atı"** (Wallace 2003): yoksulları çatışmacı siyasetten uzaklaştırıp sistemi değil kendilerini değiştirmeye yönelten, onları **siyasetsizleştiren** dış çıkarların aracı.
