@@ -307,6 +307,24 @@ Sınır önce 1 dolar (1993 doları), sonra 1.25 dolar (2005), sonra 1.90 dolar 
 • 1 dollar at market rates: ilk sınır 1 dolardı ama PPP ile, piyasa kuruyla değil.
 • 60% of median: göreli yoksulluk sınırı (TÜİK).
 
+## Q
+SRC: Sınav tarzı · GDP ve GNI
+EN: A country hosts large foreign-owned mines whose profits are sent abroad, while few of its residents earn wages or investment income overseas. How does its gross national income (GNI) compare with its gross domestic product (GDP)?
+TR: Yabancı sahipli büyük madenlerin kârı yurt dışına gidiyor; yurttaşların dışarıdan geliri az. GNI ile GDP nasıl karşılaştırılır?
++ GNI is lower than GDP because net primary income paid abroad is negative
+- GNI is higher than GDP because mineral exports are added to production
+- GNI equals GDP because profits are counted where production takes place
+- GNI is higher than GDP because purchasing-power parity raises the value of output
+- GNI is lower than GDP because the depreciation of mining equipment is subtracted
+HINT: GNI = GDP + yurt dışından net birincil gelir.
+EX: **Doğru cevap: GNI daha düşük; yurt dışına ödenen net birincil gelir eksi.**
+Böl. 1 slaytı: GDP ekonomi **içinde** üretilen katma değeri ölçer; GNI, GDP'ye yerleşiklerin yurt dışından aldığı **net birincil geliri** (ücret, yatırım geliri) ekler. Kâr dışarı gidiyor, içeri az gelir geliyor: net birincil gelir eksi, GNI < GDP.
+**Diğer şıklar neden yanlış?**
+• exports added: ihracat zaten GDP'nin içinde; GDP–GNI farkı ihracattan değil, gelir akışından.
+• equals GDP: kâr üretimin yapıldığı yerde GDP'ye girer ama yabancı sahibe aittir; GNI'den düşer.
+• PPP: satın alma gücü düzeltmesi fiyat farkı içindir; GDP ile GNI arasındaki farkı açıklamaz.
+• depreciation: amortismanı düşmek net ulusal geliri verir; GNI "gross" (brüt).
+
 --- LESSON u1c | H | İnsani kalkınma ve haklar
 FX: Seers :: yoksulluk, işsizlik ve eşitsizliğe ne oldu? 6 koşul
 FX: Goulet :: temel ihtiyaçlar, onur (dignity), özgürlük
@@ -489,6 +507,63 @@ EX: **Doğru cevap: GII.**
 • GDI: kadın ve erkek HDI puanlarını karşılaştırır.
 • MPI: sağlık, eğitim ve yaşam standardında örtüşen yoksunluklar.
 • IHDI: HDI'yi boyutlardaki eşitsizliğe göre düşürür.
+
+## CARD Tablo 1.2: HDI ile gelir aynı sırayı vermez
+Kitabın Tablo 1.2'si (2018) ülkeleri HDI'ye ve kişi başı GNI'ye (PPP, ABD doları) göre sıralar. Son sütun HDI sırasının GNI sırasından kaç basamak yukarıda (↑) ya da aşağıda (↓) olduğunu gösterir. Hocanın örnek sorusu 1 tam bu tablodan.
+| Ülke | HDI | Kişi başı GNI | HDI sırası GNI'ye göre |
+| Norway | 0.954 | 68,059 | 5 ↑ |
+| Australia | 0.938 | 44,097 | 15 ↑ |
+| United Kingdom | 0.920 | 39,507 | 13 ↑ |
+| United States | 0.920 | 56,140 | 4 ↓ |
+| Saudi Arabia | 0.857 | 49,338 | 22 ↓ |
+| Chile | 0.847 | 21,972 | 17 ↑ |
+| Costa Rica | 0.794 | 14,790 | 12 ↑ |
+| Sri Lanka | 0.780 | 11,611 | 24 ↑ |
+| China | 0.758 | 16,127 | 13 ↓ |
+| Turkmenistan | 0.710 | 16,407 | 38 ↓ |
+| India | 0.647 | 6,829 | 5 ↓ |
+| Equatorial Guinea | 0.588 | 17,796 | 80 ↓ |
+• **↑ (yukarı)**: gelirine göre insani kalkınmada iyi: Sri Lanka, Chile, Costa Rica. **↓ (aşağı)**: gelir sağlık ve eğitime dönüşmemiş: Equatorial Guinea (80 basamak), Turkmenistan, Saudi Arabia; çoğu kaynak zengini ülke.
+• Kitapta Sen'in örneği: 1993 verisiyle Afrikalı Amerikalıların yaşlılığa ulaşma olasılığı, çok daha yüksek gelirlerine rağmen Çin, Sri Lanka ya da Costa Rica yurttaşlarından düşüktü. Gelir düzeyi kalkınmayla doğrudan örtüşmez.
+:::ipucu Sınavda
+"Daha düşük gelirle daha yüksek HDI" sorusunda her çiftte iki koşulu birden kontrol et: HDI büyük **ve** GNI küçük. Çeldiriciler genelde tek koşulu sağlar.
+:::
+
+## Q
+SRC: Sınav tarzı · Tablo 1.2
+EN: According to the textbook's 2018 comparison of HDI and GNI per capita rankings, which country's HDI rank lies furthest below its GNI per capita rank, suggesting that its income has been least translated into human development?
+TR: Tablo 1.2'de HDI sırası GNI sırasının en çok altında kalan, yani gelirini insani kalkınmaya en az dönüştüren ülke hangisi?
++ Equatorial Guinea
+- Sri Lanka
+- Costa Rica
+- Norway
+- India
+HINT: Son sütunda en büyük aşağı ok.
+EX: **Doğru cevap: Equatorial Guinea.**
+HDI sırası GNI sırasından **80 basamak aşağıda**: kişi başı GNI 17,796 iken HDI yalnızca 0.588. Petrol geliri sağlık ve eğitime dönüşmemiş.
+**Diğer şıklar neden yanlış?**
+• Sri Lanka: tersi, 24 basamak **yukarıda**: düşük gelirle yüksek HDI.
+• Costa Rica: 12 basamak yukarıda.
+• Norway: HDI'de birinci, GNI'ye göre 5 basamak yukarıda.
+• India: 5 basamak aşağıda; aşağıda ama çok az.
+
+## Q
+SRC: Sınav tarzı · Sen ve gelir
+EN: Two people have the same income. One uses a wheelchair and lives where buses and clinics are not accessible, so she often misses medical appointments. Why does Sen's capability approach treat her as more deprived than the other person?
+TR: Geliri aynı iki kişiden biri tekerlekli sandalye kullanıyor ve otobüsler ile klinikler erişilebilir değil; randevularını kaçırıyor. Sen'in yaklaşımı onu neden daha yoksun sayar?
++ Her real freedom to achieve valued functionings is smaller even though her resources are the same
+- Her utility is lower because she spends a larger share of her income on transport
+- Her income is lower once it is adjusted for purchasing-power parity
+- Her basic needs for food, clothing and shelter are not met
+- She is deprived only if the law explicitly excludes people with disabilities from public transport
+HINT: Kaynak aynı, yapabilirlik farklı.
+EX: **Doğru cevap: kaynakları aynı olsa da değer verdiği işlevlere ulaşma özgürlüğü daha küçük.**
+Sen kalkınmayı özsel özgürlüklerin genişlemesi olarak görür. Gelir bir kaynak; ondan doğan **yapabilirlik** (gerçekten yapabildikleri) kişinin koşullarına ve çevresine bağlı. Erişilemeyen otobüs yüzünden aynı gelir daha az yapabilirlik veriyor.
+**Diğer şıklar neden yanlış?**
+• utility: Sen fayda (mutluluk) ölçüsünü de yetersiz bulur; ölçüt yapabilirlik.
+• PPP: iki kişi aynı ülkede, aynı gelirde; PPP farkı yaratmaz.
+• basic needs: senaryoda gıda, giyim, barınma eksikliği yok.
+• only if the law excludes: yoksunluk yasal dışlamaya bağlı değil; fiilî fırsat önemli.
 
 --- LESSON u1d | E | MDG'den SDG'ye ve kalkınma etiği
 FX: MDG 2000–2015 :: 8 hedef, ölçülebilir alt hedefler

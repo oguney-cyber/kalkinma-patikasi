@@ -14,8 +14,20 @@
     else if ((m = /^H (\S+) (.+)$/.exec(line))) AID.hint[m[1]] = m[2].trim(); }); }
   // içerik dosyalarındaki FX (ders formülü) ve HINT (soru ipucu) satırları
   UNITS.forEach(u => u.lessons.forEach(l => { if (l.fx.length) AID.fx[l.id] = (AID.fx[l.id] || []).concat(l.fx); l.qs.forEach(q => { if (q.hint && !AID.hint[q.id]) AID.hint[q.id] = q.hint; }); }));
-  const EXAM_W = { u1: 5, u2: 4, u3: 3, u4: 5, u5: 4, u6: 4, u7: 3, u8: 2 };
-  const SHORT = { u1: 'Böl. 1', u2: 'Böl. 3', u3: 'Böl. 4', u4: 'Büyüme', u5: 'Böl. 8·12·13', u6: 'Böl. 26·27', u7: 'Böl. 18·28', u8: 'SDG' };
+  // Hocanın örnek sınavı: 20 soru, 5 şık, haftalara göre dağılım (Hafta 1: 2, 2: 3, 3: 3, 4: 2, 5: 2, 6: 3, 7: 2, 8: 3)
+  const EXAM_PLAN = [
+    ['Hafta 1 · Böl. 1 Kalkınma nedir?', ['u1'], 1],
+    ['Hafta 1 · SDG', ['u8'], 1],
+    ['Hafta 2 · Böl. 3 Kuramlar', ['u2'], 2],
+    ['Hafta 2 · Böl. 4 Eleştirel ekonomi politik', ['u3'], 1],
+    ['Hafta 3 · Büyüme kuramları ve muhasebesi', ['u4'], 3],
+    ['Hafta 4 · Devlet ve kalkınma (Böl. 8)', ['u5a', 'u5b'], 2],
+    ['Hafta 5 · Özel sektör (Böl. 12)', ['u5c'], 2],
+    ['Hafta 6 · Sivil toplum ve katılım (Böl. 13)', ['u5d'], 3],
+    ['Hafta 7 · Yoksulluk ve eşitsizlik (Böl. 26–27)', ['u6'], 2],
+    ['Hafta 8 · Çevre ve proje (Böl. 18, 28)', ['u7'], 3]];
+  const EXAM_W = { u1: 1, u8: 1, u2: 2, u3: 1, u4: 3, u5: 7, u6: 2, u7: 3 };
+  const SHORT = { u1: 'Böl. 1', u2: 'Böl. 3', u3: 'Böl. 4', u4: 'Büyüme', u5: 'Böl. 8·12·13', u6: 'Böl. 26·27', u7: 'Böl. 18·28', u8: 'SDG', u9: 'Örnek' };
 
   /* ---------- durum ---------- */
   const KEY = 'kalkinma-patikasi-v1';
@@ -201,7 +213,7 @@
   function renderAside() {
     const mc = Object.keys(S.mist).length;
     $('#aside').innerHTML = readinessHTML() + goalHTML() +
-      `<div class="panel"><h3>Deneme sınavı</h3><p>Deneme: 30 soru, 60 dakika geri sayım. Hızlı tur: 10 soru, 20 dakika.</p><button class="btn block" data-act="exam">${runLabel()}</button>${S.run ? '' : '<button class="btn ghost block" data-act="quick" style="margin-top:8px">Hızlı tur (10 soru, 20 dk)</button>'}</div>` +
+      `<div class="panel"><h3>Deneme sınavı</h3><p>Deneme: hocanın örnek kâğıdı gibi 20 soru, 5 şık, 60 dakika geri sayım. Hızlı tur: 10 soru, 30 dakika.</p><button class="btn block" data-act="exam">${runLabel()}</button>${S.run ? '' : '<button class="btn ghost block" data-act="quick" style="margin-top:8px">Hızlı tur (10 soru, 30 dk)</button>'}</div>` +
       `<div class="panel"><h3>Hatalarım</h3><p>${mc ? mc + ' soru tekrar bekliyor.' : 'Yanlış yaptığın sorular burada birikir.'}</p><button class="btn ghost block" data-act="mist" ${mc ? '' : 'disabled'}>Hataları çalış</button></div>` +
       (TB_IDS.length ? `<div class="panel"><h3>Test bankası</h3><p>Test bankasından ${TB_IDS.length} soru. Görmediklerin ve yanlış yaptıkların önce gelir.</p><p class="num"><small>${tbSeen()} / ${TB_IDS.length} soru görüldü</small></p><button class="btn ghost block" data-act="tb">Test bankası çöz</button></div>` : '');
     bindActs($('#aside'));
@@ -251,12 +263,12 @@
 
   function viewExam() {
     const ex = S.exams.slice().reverse();
-    const wt = Object.entries(EXAM_W).map(([u, k]) => `<tr><td>${esc(UNIT[u].week)} · ${esc(UNIT[u].title)}</td><td class="num">${k}</td></tr>`).join('');
-    return `<div class="view"><section class="hero"><div class="eyebrow">30 soru · 60 dakika · test</div><h1>Deneme sınavı</h1>
-      <p>Bütün konulardan 30 çoktan seçmeli soru, 60 dakika geri sayım. Hocanın duyurusunda soru sayısı ve süre yok; 30 soru / 60 dakika bizim varsayımımız. Tempo göstergesi soru başına 2 dakikaya göre. Cevaplar sona kadar gösterilmez.</p>
-      <div class="btnrow" style="margin-top:16px"><button class="btn" data-act="exam">${runLabel()}</button>${S.run ? '' : '<button class="btn ghost" data-act="quick">Hızlı tur: 10 soru, 20 dk</button>'}</div></section>
+    const wt = EXAM_PLAN.map(([lab, , k]) => `<tr><td>${esc(lab)}</td><td class="num">${k}</td></tr>`).join('');
+    return `<div class="view"><section class="hero"><div class="eyebrow">20 soru · 5 şık · 60 dakika</div><h1>Deneme sınavı</h1>
+      <p>Hocanın yüklediği örnek kâğıttaki biçim: 20 soru, her birinde 5 şık (A–E), haftalara göre dağılım. Sorular önce sınav tarzı (5 şıklı, senaryolu) sorulardan seçilir; örnek kâğıtta hiç hesap sorusu olmadığı için hesap sorusu gelmez. Süre duyurulmadı: 60 dakika (soru başına 3 dakika) bizim varsayımımız. Cevaplar sona kadar gösterilmez.</p>
+      <div class="btnrow" style="margin-top:16px"><button class="btn" data-act="exam">${runLabel()}</button>${S.run ? '' : '<button class="btn ghost" data-act="quick">Hızlı tur: 10 soru, 30 dk</button>'}</div></section>
       <div class="panel"><h3>Soru dağılımı</h3><div class="tbl"><table><thead><tr><th>Konu</th><th>Soru</th></tr></thead><tbody>${wt}</tbody></table></div>
-      <p>Her denemede sorular değişir. Sayısal soruların yarısı her seferinde yeni sayılarla üretilir. Hızlı turda bütün bölümlerden karışık 10 soru gelir.</p></div>
+      <p>Her denemede sorular değişir ve kâğıttaki gibi hafta sırasıyla gelir. Hocanın 20 örnek sorusu denemeye girmez; onları "Hocanın Örnek Soruları" ünitesinde açıklamalarıyla çöz. Hızlı turda bütün haftalardan karışık 10 soru gelir.</p></div>
       ${TB_IDS.length ? `<div class="panel"><h3>Test bankası</h3><p>Test bankasından ${TB_IDS.length} soru. Görmediklerin ve yanlış yaptıkların önce gelir.</p><p class="num"><small>${tbSeen()} / ${TB_IDS.length} soru görüldü</small></p><button class="btn ghost block" data-act="tb">Test bankası çöz</button></div>` : ''}
       <div class="panel"><h3>Geçmiş denemeler</h3>${ex.length ? '<div class="rows">' + ex.map(e => `<div class="row"><div><b class="num">${e.score} puan</b> <small>· ${e.c}/${e.n || 40} doğru${e.n && e.n !== EXAM_N ? ' · hızlı tur' : ''}${e.limit && e.dur > e.limit ? ' · süre aşıldı' : ''} · ${fmtTime(e.dur)}</small><br><small>${new Date(e.at).toLocaleString('tr-TR', { dateStyle: 'medium', timeStyle: 'short' })}</small></div><span class="pill ${e.score >= 60 ? 'ok' : 'bad'}">${e.score >= 60 ? 'hedefte' : 'hedef altı'}</span></div>`).join('') + '</div>' : '<p>Henüz deneme çözmedin. Ünitelerin yarısını bitirince bir deneme çözmek iyi fikir.</p>'}</div></div>`;
   }
@@ -348,7 +360,7 @@
       ['Gini', 'Lorenz eğrisi ile eşitlik doğrusu arası', 'Türkiye TÜİK 2025: 0.410'],
       ['Gelir dilimleri (beşte bir)', 'her %20\'nin gelir payı', 'Türkiye 2025: en üst %48.0, en alt %6.4 (7.5 kat)']];
     return `<div class="view wide"><section class="hero"><div class="eyebrow">Hesap araçları</div><h1>Tablolar</h1><p>Büyüme, büyüme muhasebesi, yoksulluk ölçüleri, Gini ve proje değerlendirme hesaplayıcıları; kim ne dedi tablosu ve sınavda zaman kazandıran kısa yollar. İnternet gerekmez.</p></section>
-      <section class="panel"><h3>Sınavda kısa yollar</h3><p>30 soru, 60 dakika varsayımıyla soru başına 2 dakika. Bu kısa yollar hesaplı soruları 30 saniyeye indirir.</p><div class="tbl wrap"><table>${tbl(['Durum', 'Veri', 'Kısa yol'], FAST)}</table></div></section>
+      <section class="panel"><h3>Sınavda kısa yollar</h3><p>Örnek sınavda hesap sorusu yok; bu kısa yollar kavramları (büyüme, kalıntı, Gini, maliyet etkinliği) hızlıca kontrol etmek ve alıştırmadaki hesaplı sorular için.</p><div class="tbl wrap"><table>${tbl(['Durum', 'Veri', 'Kısa yol'], FAST)}</table></div></section>
       <section class="panel"><h3>Büyüme hesaplayıcı</h3><p>Toplam çıktı, nüfus ve istihdam büyümesi (yüzde); ayrıca bileşik büyüme için yıl sayısı.</p>
         <div class="calc">${fld('b-y', 'Çıktı büyümesi %', 5)}${fld('b-p', 'Nüfus büyümesi %', 2)}${fld('b-e', 'İstihdam büyümesi %', 1)}${fld('b-t', 'Yıl (bileşik)', 10)}</div>
         <div class="result" id="b-out" aria-live="polite"></div></section>
@@ -658,7 +670,7 @@
     $('#b-check').onclick = check;
     P.key = (e) => {
       if (e.target.closest && e.target.closest('input,textarea,select')) return;
-      const k = e.key.toLowerCase(); const m = { '1': 0, '2': 1, '3': 2, '4': 3, a: 0, b: 1, c: 2, d: 3 };
+      const k = e.key.toLowerCase(); const m = { '1': 0, '2': 1, '3': 2, '4': 3, '5': 4, a: 0, b: 1, c: 2, d: 3, e: 4 };
       if (m[k] != null && m[k] < optEls.length) choose(m[k]);
       else if (k === 'enter') { e.preventDefault(); if (!checked) check(); else { const b = $('#b-cont'); b && b.click(); } }
     };
@@ -694,33 +706,26 @@
   }
 
   /* ---------- deneme sınavı ---------- */
-  const EXAM_N = Object.values(EXAM_W).reduce((s, k) => s + k, 0);   // deneme: 30 soru
-  const SEC_PER_Q = 120;                                               // 60 dakika / 30 soru = 2 dk
+  const EXAM_N = EXAM_PLAN.reduce((s, g) => s + g[2], 0);   // deneme: 20 soru (hocanın örnek kâğıdı)
+  const SEC_PER_Q = 180;                                      // süre duyurulmadı: 60 dakika / 20 soru = 3 dk varsayımı
   const QUICK_N = 10;
   let timerI = 0;
+  // plan kimlikleri ünite (u5) ya da ders (u5c) olabilir; hesap üreticileri denemeye girmez (örnek kâğıtta hesap yok)
+  const planLessons = (ids) => UNITS.flatMap(u => u.lessons).filter(l => ids.some(x => l.id === x || l.unit === x));
+  const qPools = (ls) => { const all = ls.flatMap(l => l.qs); return [shuffle(all.filter(q => q.opts.length >= 5).map(q => q.id)), shuffle(all.filter(q => q.opts.length < 5).map(q => q.id))]; };
   function buildExam(n) {
     if (n === EXAM_N) {
       const out = [];
-      for (const [u, k] of Object.entries(EXAM_W)) {
-        const unit = UNIT[u];
-        const st = shuffle(unit.lessons.flatMap(l => l.qs.map(q => q.id)));
-        const gens = shuffle([...new Set(unit.lessons.flatMap(l => l.gens))]);
-        const nG = Math.min(gens.length, Math.round(k * 0.5));
-        const ids = [...gens.slice(0, nG).map(g => 'g:' + g), ...st.slice(0, k - nG)];
-        shuffle(ids).forEach(id => out.push(inst(id)));
-      }
-      return out;
+      for (const [, ids, k] of EXAM_PLAN) { const [p5, p4] = qPools(planLessons(ids)); p5.concat(p4).slice(0, k).forEach(id => out.push(inst(id))); }
+      return out;   // kâğıttaki gibi hafta sırasıyla
     }
-    // hızlı tur: bütün ünitelerden karışık, yarısı sayısal
-    const units = Object.keys(EXAM_W).filter(u => EXAM_W[u] > 0);
-    const st = shuffle(units.flatMap(u => UNIT[u].lessons.flatMap(l => l.qs.map(q => q.id))));
-    const gens = shuffle([...new Set(units.flatMap(u => UNIT[u].lessons.flatMap(l => l.gens)))]).map(g => 'g:' + g);
-    const nG = Math.min(gens.length, Math.ceil(n / 2));
-    return shuffle([...gens.slice(0, nG), ...st.slice(0, n - nG)]).map(id => inst(id));
+    // hızlı tur: bütün haftalardan karışık, önce 5 şıklı sınav tarzı sorular
+    const [p5, p4] = qPools(planLessons(EXAM_PLAN.flatMap(g => g[1])));
+    return shuffle(p5.concat(p4).slice(0, n)).map(id => inst(id));
   }
   const runN = (R) => R.n || R.qs.length;
   const runLimit = (R) => R.limit || runN(R) * SEC_PER_Q * 1000;
-  const runLabel = () => S.run ? (runN(S.run) === EXAM_N ? 'Yarım kalan sınava dön' : 'Yarım kalan hızlı tura dön') : 'Sınavı başlat (30 soru, 60 dk)';
+  const runLabel = () => S.run ? (runN(S.run) === EXAM_N ? 'Yarım kalan sınava dön' : 'Yarım kalan hızlı tura dön') : `Sınavı başlat (${EXAM_N} soru, ${Math.round(EXAM_N * SEC_PER_Q / 60)} dk)`;
   function startExam(n) {
     n = n || EXAM_N;
     if (!S.run) { Ink.clearPrefix('x:'); S.run = { qs: buildExam(n), ans: Array(n).fill(null), flag: [], i: 0, prior: 0, n, limit: n * SEC_PER_Q * 1000 }; save(); }
@@ -761,7 +766,7 @@
     $('#fl').onclick = () => { const k = R.flag.indexOf(R.i); k < 0 ? R.flag.push(R.i) : R.flag.splice(k, 1); save(); renderExamQ(); };
     el.querySelectorAll('.ex-cell').forEach(c => c.onclick = () => go(+c.dataset.j));
     $('#p-x').onclick = () => { pauseExam(); toast('Sınav duraklatıldı, kaldığın yerden devam edebilirsin'); closePlayer(); };
-    P.key = (e) => { const k = e.key.toLowerCase(), m = { '1': 0, '2': 1, '3': 2, '4': 3, a: 0, b: 1, c: 2, d: 3 }; if (m[k] != null && optEls[m[k]]) optEls[m[k]].click(); else if (k === 'arrowright' && R.i < N - 1) go(R.i + 1); else if (k === 'arrowleft' && R.i > 0) go(R.i - 1); };
+    P.key = (e) => { const k = e.key.toLowerCase(), m = { '1': 0, '2': 1, '3': 2, '4': 3, '5': 4, a: 0, b: 1, c: 2, d: 3, e: 4 }; if (m[k] != null && optEls[m[k]]) optEls[m[k]].click(); else if (k === 'arrowright' && R.i < N - 1) go(R.i + 1); else if (k === 'arrowleft' && R.i > 0) go(R.i - 1); };
     $('.p-body', el).scrollTop = 0;
     Ink.bind({ key: 'x:' + R.i, mode: 'player', scroller: $('.p-body', el), anchor: $('.p-inner', el) });
   }

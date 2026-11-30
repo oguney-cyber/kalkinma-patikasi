@@ -134,6 +134,24 @@ EX: **Doğru cevap: yeniden inşa, Soğuk Savaş, ulusal kurtuluş.**
 • Washington Consensus: 1980'ler–90'lar.
 • MDGs etc.: 2000 sonrası.
 
+## Q
+SRC: Sınav tarzı · İlk birikim ve çitleme
+EN: In 17th-century England, common land used by villagers for grazing and firewood is fenced and placed under exclusive private control. Many former users must now sell their labour for wages to survive. In Marxist terms, what does this process illustrate?
+TR: İngiltere'de 17. yüzyılda köylülerin otlatma ve odun için kullandığı ortak arazi çitlenip özel denetime geçiyor; eski kullanıcılar geçinmek için emeklerini ücret karşılığı satmak zorunda kalıyor. Marksist açıdan bu nedir?
++ Primitive accumulation, which separated producers from the means of production
+- Accumulation by dispossession through the neoliberal privatisation of public services
+- Exploitation through the appropriation of surplus value within the factory
+- Social reproduction, the unpaid work that sustains workers daily
+- Associated dependent development through alliances with foreign capital
+HINT: Marx: kapitalizmin "ilk" ya da "ilkel" aşaması.
+EX: **Doğru cevap: üreticileri üretim araçlarından ayıran ilk (ilkel) birikim.**
+Böl. 4: **çitleme (enclosure)** ortak araziye geleneksel erişimi kısıtladı ve araziyi çitler ve yasal düzenlemelerle özel denetime geçirdi. İnsanlar geçim araçlarını kaybedip ücretli emeğe muhtaç oldu: Marx'ın **ilkel (ilk) birikimi**.
+**Diğer şıklar neden yanlış?**
+• accumulation by dispossession: Harvey'nin kavramı; aynı mantığın **bugün** sürdüğünü, özellikle neoliberal özelleştirmeyle, anlatır. Soru 17. yüzyılı soruyor.
+• surplus value: üretim **içindeki** ilişki (işçinin ücretinden fazla ürettiği değere el konması); çitleme bundan önceki ayrışma.
+• social reproduction: bakım, yemek, temizlik gibi insanları ayakta tutan ve çoğu ücretsiz yapılan iş.
+• dependent development: 20. yüzyıl çevre ülkelerinde dış sermayeyle sanayileşme.
+
 --- LESSON u3b | D | Sömürgecilik, emperyalizm ve bağımlılık
 FX: Rodney :: Avrupa Afrika'yı nasıl az geliştirdi; altyapı çıkarım noktalarını ihraç yollarına bağladı
 FX: Yeni sömürgecilik :: biçimsel bağımsızlık ekonomik bağımlılığı bitirmez (Wood, Harvey)
@@ -287,6 +305,24 @@ Sovyetler çökünce 1991–2000 "Özel Dönem" yaşandı.
 • Washington Consensus: neoliberal reform paketi.
 • triple alliance: Brezilya (Evans).
 
+## Q
+SRC: Sınav tarzı · Bağımlı kalkınma, üçlü ittifak
+EN: In Brazil, the state creates state-owned firms and promotes joint ventures with multinational corporations and local firms. Industry grows quickly, but the process is elitist and neglects the employment and consumption needs of the poor. Which argument does this illustrate?
+TR: Brezilya'da devlet, çok uluslu şirketler ve yerli firmalar ortak girişimlerle sanayileşmeyi hızlandırıyor ama süreç seçkinci ve yoksulların iş ve tüketim ihtiyaçlarını ihmal ediyor. Hangi argüman?
++ Evans's triple alliance, a form of associated dependent development
+- Frank's development of underdevelopment, in which no industrialisation can occur in the periphery
+- Modernisation theory, in which foreign investment spreads Western values and mass consumption
+- Harvey's accumulation by dispossession through the privatisation of public assets
+- The flying geese pattern led by Japanese firms
+HINT: Cardoso ve Faletto: bağımlılıkla birlikte kalkınma mümkün.
+EX: **Doğru cevap: Evans'ın üçlü ittifakı (bağımlı kalkınma).**
+Böl. 12 ve 4: daha incelikli bağımlılık analizleri, büyük Üçüncü Dünya ekonomilerinde çok uluslu şirketler eliyle belli bir sanayileşmenin olabildiğini gösterdi (Cardoso ve Faletto: **bağımlı kalkınma**). **Peter Evans (1979)** Brezilya devleti, çok uluslu şirketler ve yerli firmalar arasındaki **üçlü ittifakı** anlattı: devlet yabancıların teknolojisi, yönetimi ve sermayesinden yararlanarak sanayileşmeyi ileri itebilir. Ama Evans bu bağımlı sanayileşmenin **kaçınılmaz olarak seçkinci** olduğunu ve yoksulların ihtiyaçlarını ihmal ettiğini kabul etti.
+**Diğer şıklar neden yanlış?**
+• Frank: çevrede sanayileşmenin olamayacağını savunan katı bağımlılık; burada sanayi büyüyor.
+• modernisation: yabancı yatırımı olumlu ve yayılan bir süreç görür; seçkinci sonucu vurgulamaz.
+• Harvey: kamu varlıklarının ucuza özel sermayeye geçmesi.
+• flying geese: Japonya öncülüğünde sanayilerin ülkeden ülkeye geçişi.
+
 --- LESSON u3c | H | Mülksüzleştirme, toplumsal yeniden üretim ve kesişimsellik
 FX: Mülksüzleştirerek birikim (Harvey) :: mevcut varlık ve haklar üzerindeki kontrolün aktarılmasıyla zenginleşme
 FX: Toplumsal yeniden üretim :: insanları günlük ve kuşaklar arası sürdüren (çoğu ücretsiz) bakım işi
@@ -410,4 +446,22 @@ Marksist feminist konum sınıf ilişkilerinin bu bağlantıları nasıl örgüt
 • supply and demand: piyasa dengesi.
 • poverty measures overlap: Böl. 26'nın konusu.
 • states and firms: Evans'ın üçlü ittifakı.
+## Q
+SRC: Sınav tarzı · Toplumsal yeniden üretim
+EN: A government programme extends a mother's paid working hours at a garment factory but provides no affordable childcare, so her older daughter leaves school to look after younger siblings. Which concept from critical feminist analysis best explains this outcome?
+TR: Program annenin fabrikadaki ücretli çalışma saatini uzatıyor ama uygun çocuk bakımı sağlamıyor; büyük kız okulu bırakıp kardeşlerine bakıyor. Eleştirel feminist analizin hangi kavramı bunu açıklar?
++ Social reproduction: unpaid care work sustaining paid production is shifted to another household member
+- Surplus value: the factory appropriates more of the mother's labour time
+- Primitive accumulation: the family is separated from its land
+- Embedded autonomy: the programme lacks ties with employers
+- Forward linkage: the factory's output is processed by local firms
+HINT: Ücretli iş artınca ücretsiz bakım işi nereye gider?
+EX: **Doğru cevap: toplumsal yeniden üretim.**
+Böl. 4 slaytı: toplumsal yeniden üretim insanları günlük ve kuşaklar boyu ayakta tutan iştir (çocuk bakımı, yemek, temizlik, yaşlı bakımı). Çoğu ücretsizdir ve orantısız biçimde kadınlar yapar; ücretli üretimi destekler ama geleneksel istihdam ölçülerinde görünmez. Slayttaki örnek: uygun çocuk bakımı olmadan bir ebeveynin ücretli çalışma saatini uzatmak bakım yükünü **hanedeki başka birine aktarabilir**.
+**Diğer şıklar neden yanlış?**
+• surplus value: üretimdeki sömürü ilişkisini anlatır; kızın okulu bırakmasını açıklamaz.
+• primitive accumulation: topraktan kopma yok.
+• embedded autonomy: devletin firmalarla ilişkisi; hane içi iş bölümüyle ilgisi yok.
+• forward linkage: sanayiler arası bağlantı.
+
 `);

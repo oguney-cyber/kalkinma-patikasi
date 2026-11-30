@@ -256,6 +256,60 @@ EX: **Doğru cevap: ihracatçıları ve zenginleri vergile.**
 • surplus labour: Lewis.
 • FDI: önerisi değil.
 
+## Q
+SRC: Sınav tarzı · Hirschman, geri bağlantı
+EN: A government supports a new steel mill. Local iron-ore mines and coal suppliers expand to supply it, and a rule requires the mill to buy locally made inputs where possible. In Hirschman's terms, what is the expansion of the mines and coal suppliers, and what condition did he think it required?
+TR: Yeni çelik fabrikasına girdi sağlamak için yerel demir cevheri ve kömür üreticileri büyüyor; kural fabrikayı yerel girdi almaya zorluyor. Hirschman'a göre bu nedir ve hangi koşulu gerektirir?
++ A backward linkage, which would develop only if state policies obliged the use of locally made inputs
+- A forward linkage, which would develop only if output were exported without local processing
+- A backward linkage, which would develop automatically through market forces without state policy
+- A big push, which requires simultaneous investment in all sectors of the economy
+- Declining terms of trade, which require import substitution to correct
+HINT: Girdi sağlayan = geri. Hirschman'ın şartı?
+EX: **Doğru cevap: geri bağlantı; ancak devlet yerel girdi kullanımını zorunlu kılarsa gelişir.**
+Böl. 3 slaytı: stratejik bir sanayi, girdi sağlayan yerel sanayileri (**geri bağlantı**) ve çıktısını işleyenleri (**ileri bağlantı**) canlandırabilir. Ama bu bağlantılar ancak **devlet politikaları yerel girdi kullanımını ve çıktının ihracattan önce yerelde işlenmesini zorunlu kılarsa** gelişir.
+**Diğer şıklar neden yanlış?**
+• forward linkage: madenler fabrikanın çıktısını kullanmıyor, girdisini sağlıyor.
+• automatically through market forces: Hirschman devlet politikasını şart koşar.
+• big push: Rosenstein-Rodan'ın kavramı: dalga etkisi güçlü sanayileşme projelerine ve büyük altyapıya yoğunlaşmak.
+• declining terms of trade: Prebisch–Singer'in ticaret argümanı; bağlantılarla ilgisi yok.
+
+## Q
+SRC: Sınav tarzı · Prebisch–Singer
+EN: A country that exports coffee finds that every decade it must export more coffee to buy the same imported tractor, and its export earnings swing sharply from year to year. Which structuralist argument does this illustrate, and which strategy followed from it?
+TR: Kahve ihracatçısı ülke her on yılda aynı traktörü almak için daha çok kahve satmak zorunda; ihracat geliri de yıldan yıla çok dalgalanıyor. Hangi yapısalcı argüman ve hangi strateji?
++ Declining terms of trade and income volatility of commodity exports, leading to import substitution industrialisation
+- Comparative advantage, leading to deeper specialisation in coffee exports
+- Rostow's take-off, leading to mass consumption once savings rise
+- Accumulation by dispossession, leading to the privatisation of coffee plantations
+- Flying geese, leading to the transfer of coffee production to lower-wage followers
+HINT: Prebisch ve Singer.
+EX: **Doğru cevap: ticaret hadlerinin bozulması ve hammadde gelirinin oynaklığı; ithal ikameci sanayileşme.**
+Böl. 3 slaytı (Singer ve Prebisch): gelir arttıkça tarım ve maden ürünlerine harcanan pay düşer (**gelir esnekliği**); hammadde ihracatçıları değeri daha hızlı artan mamul mal ve teknolojiyi ithal etmek zorunda (**ticaret hadlerinin bozulması**); hammadde fiyatları yıldan yıla çok oynar (**gelir oynaklığı**). Çözüm önerisi: **ithal ikameci sanayileşme (ISI)**.
+**Diğer şıklar neden yanlış?**
+• comparative advantage: yapısalcıların eleştirdiği klasik görüş; kahvede daha çok uzmanlaşmak sorunu büyütür.
+• Rostow's take-off: modernleşme kuramının aşamaları; ticaret hadlerini anlatmaz.
+• accumulation by dispossession: Harvey'nin kavramı (Böl. 4).
+• flying geese: Doğu Asya'da imalatın ülkeler arası el değiştirmesi.
+
+## Q
+SRC: Sınav tarzı · Rosenstein-Rodan, büyük itme
+EN: A planner argues that a poor region will not industrialise through isolated projects. Instead, development efforts should concentrate on selected industrial projects with strong ripple effects, backed by large investments in ports, bridges and power plants. Whose approach is this?
+TR: Planlamacı, tek tek projelerle sanayileşilmeyeceğini, dalga etkisi güçlü projelere ve liman, köprü, santral gibi büyük altyapıya yoğunlaşmak gerektiğini söylüyor. Bu kimin yaklaşımı?
++ Rosenstein-Rodan's big push
+- Hirschman's forward linkages
+- Rostow's stages of growth
+- Prebisch's declining terms of trade
+- Harvey's accumulation by dispossession
+HINT: Kalkınma iktisadının öncüleri (1940'ların sonu–1960'ların başı).
+EX: **Doğru cevap: Rosenstein-Rodan'ın büyük itmesi.**
+Böl. 3 slaytı: büyük itme, kalkınma çabalarını **dalga etkileri** gücüne göre seçilmiş belirli sanayileşme projelerinde yoğunlaştırmayı savundu; liman, köprü, enerji santrali gibi **büyük altyapı yatırımlarını** zorunlu gördü. Bunlar genelde dış yardımla finanse edilmeliydi.
+**Diğer şıklar neden yanlış?**
+• Hirschman: stratejik bir sanayinin bağlantılarına odaklandı; büyük altyapı itmesi Rosenstein-Rodan'ın.
+• Rostow: toplumların geçtiği beş aşama (geleneksel → kitlesel tüketim).
+• Prebisch: ticaret hadleri ve ISI.
+• Harvey: özelleştirmeyle mülksüzleştirme.
+
 --- LESSON u2c | N | Neoliberalizm, kalkınmacı devlet, kurumlar
 FX: Neoliberalizm :: laissez faire'e dönüş (Hayek, Friedman); devlet müdahalesi piyasayı bozar
 FX: Krueger :: müdahale rant kollamaya yol açar

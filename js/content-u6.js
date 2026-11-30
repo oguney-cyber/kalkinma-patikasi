@@ -138,6 +138,42 @@ Günlük 1.90 dolar aslında gelir değil, asgari yaşam düzeyini temsil eden b
 • illegal: ilgisiz.
 • within households: hane ölçüsü tam da hane içi eşitsizliği göstermez.
 
+## Q
+SRC: Sınav tarzı · Mutlak ve göreli yoksulluk sınırı
+EN: Every household's income rises by 20% and the distribution is unchanged. How do poverty rates measured with an absolute line and with a relative line set at 60% of median income change?
+TR: Her hanenin geliri %20 artıyor, dağılım değişmiyor. Mutlak sınırla ve medyan gelirin %60'ı olan göreli sınırla ölçülen yoksulluk oranı nasıl değişir?
++ Absolute poverty falls, while relative poverty is unchanged because the line rises with the median
+- Both fall by the same amount because everyone is richer
+- Absolute poverty is unchanged, while relative poverty falls
+- Both are unchanged because the Gini coefficient is unchanged
+- Relative poverty rises because the median increases faster than low incomes
+HINT: Göreli sınır medyanla birlikte hareket eder.
+EX: **Doğru cevap: mutlak yoksulluk düşer; göreli yoksulluk değişmez.**
+Böl. 26: mutlak sınır asgari bir yaşam standardını temsil eder (Rowntree'nin yöntemi); göreli sınır toplumun genel yaşam koşullarına bağlıdır (Townsend). Herkesin geliri aynı oranda artınca bazı haneler sabit mutlak sınırın üstüne çıkar; medyan da %20 arttığı için göreli sınır da %20 yükselir ve sınırın altındakilerin payı aynı kalır.
+**Diğer şıklar neden yanlış?**
+• both fall: göreli sınır gelirle birlikte yükseliyor.
+• absolute unchanged: sabit sınırın üstüne çıkan haneler var.
+• both unchanged because Gini: Gini göreli ölçüleri açıklar ama mutlak yoksulluk gelir düzeyine bağlı.
+• relative rises: dağılım değişmedi; düşük gelirler de %20 arttı.
+
+## Q
+SRC: Sınav tarzı · Townsend'in göreli yoksunluğu
+EN: In a rich country, a family can afford enough food and shelter to survive, but its children cannot join school trips, have friends over or take part in activities that most classmates take for granted. Which approach to poverty best captures this situation?
+TR: Zengin bir ülkede aile hayatta kalacak kadar yiyecek ve barınağa sahip ama çocuklar okul gezilerine katılamıyor, arkadaş çağıramıyor, sınıf arkadaşlarının olağan saydığı etkinliklere katılamıyor. Hangi yaklaşım?
++ Townsend's relative poverty: lacking the resources to take part in the customary activities of one's society
+- Rowntree's absolute poverty: lacking a minimum weekly budget for necessities
+- Extreme poverty measured with the international line in purchasing-power parity
+- The poverty gap: the average distance of the poor below the line
+- Booth's poverty mapping of urban districts
+HINT: Toplumda olağan olan yaşam biçiminden dışlanma.
+EX: **Doğru cevap: Townsend'in göreli yoksulluğu.**
+Townsend (1979): insanlar, toplumlarında olağan ya da en azından yaygın olarak teşvik edilen diyet, olanak ve etkinliklere katılmaya yetecek kaynaktan yoksunsa yoksuldur. Herkes hayatta kalma ihtiyaçlarını karşılasa bile bazıları toplumun olağan yaşamından dışlanabilir; göreli sınır bu yüzden Avrupa'da yaygınlaştı.
+**Diğer şıklar neden yanlış?**
+• Rowntree: aile asgari gereksinimleri karşılıyor; mutlak ölçüyle yoksul değil.
+• extreme poverty: uluslararası sınırın çok üstünde.
+• poverty gap: yoksulluğun derinliği; kimin yoksul olduğunu tanımlamaz.
+• Booth: yaşam koşullarını haritalayan erken çalışma; bir yoksulluk tanımı değil.
+
 --- LESSON u6b | Ç | Çok boyutlu yoksulluk ve insani gelişme
 FX: MPI = H × A :: yoksul payı × ortalama yoksunluk yoğunluğu; ağırlıklı yoksunlukların ≥ 1/3'ü → yoksul
 FX: Türkiye MPI 2014 → 2022 :: H %43.2 → %29.1; A %50.4 → %45.4
@@ -264,6 +300,24 @@ EX: **Doğru cevap: Bhutan.**
 **Diğer şıklar neden yanlış?**
 • Finland, Denmark: Dünya Mutluluk Raporu 2019'da en üst sıralarda, ama GNH endeksini geliştiren ülke değil.
 • Rwanda: katılımcı değerlendirme örneği (Box 26.7).
+
+## Q
+SRC: Sınav tarzı · Çok boyutlu yoksulluk
+EN: A rural household's income is above the national poverty line, but its children do not attend school, the family cooks with dung and it has no safe drinking water. What does this case show about poverty measurement?
+TR: Kırsal hanenin geliri ulusal yoksulluk sınırının üstünde ama çocuklar okula gitmiyor, aile tezekle pişiriyor, güvenli içme suyu yok. Bu yoksulluk ölçümü hakkında ne gösterir?
++ A multidimensional measure can identify deprivations in education and living standards that an income line misses
+- The household is not poor, because income is the only valid poverty measure
+- The income line must be wrong because it should be relative to the median
+- The Gini coefficient will show the household's deprivations
+- The household is poor only if its consumption falls below the absolute line
+HINT: MPI: sağlık, eğitim, yaşam standardı.
+EX: **Doğru cevap: çok boyutlu ölçü gelir sınırının kaçırdığı eğitim ve yaşam standardı yoksunluklarını yakalar.**
+Böl. 27: çok boyutlu yoksulluk endeksi (MPI) yoksunlukları sağlık, eğitim ve yaşam standardı boyutlarında ölçer (okula devam, pişirme yakıtı, içme suyu gibi). Gelir yeterli görünse de hane birçok alanda yoksun olabilir; parasal ve çok boyutlu ölçüler farklı insanları yoksul sayabilir.
+**Diğer şıklar neden yanlış?**
+• income only: Böl. 26–27'nin ana mesajı tersini söylüyor.
+• should be relative: sorun mutlak ya da göreli olması değil; gelirin bu yoksunlukları göstermemesi.
+• Gini: eşitsizlik ölçüsü; bir hanenin yoksunluklarını göstermez.
+• consumption below the line: tüketim de parasal ölçü; aynı eksiklik.
 
 --- LESSON u6c | G | Eşitsizlik: Lorenz, Gini ve Türkiye
 FX: Gelir akım, servet stok :: eşitsizlik eğitim, sağlık, istihdam, etki ve hane içinde de
@@ -418,6 +472,42 @@ EX: **Doğru cevap: araçsal nedenler.**
 • intrinsic: kendi başına adaletsizlik.
 • opportunity: eşitsizliğin bir biçimi, gerekçe türü değil.
 • absolute poverty: yoksulluk kavramı.
+
+## Q
+SRC: Sınav tarzı · Kesişen Lorenz eğrileri
+EN: The Lorenz curves of two countries cross: country A gives a larger share of income to the poorest fifth, while country B gives a smaller share to the richest fifth. What can be concluded?
+TR: İki ülkenin Lorenz eğrileri kesişiyor: A en yoksul beşte bire daha çok pay veriyor, B en zengin beşte bire daha az pay veriyor. Ne sonuç çıkar?
++ Neither distribution is unambiguously more equal; a single index such as the Gini may rank them differently from another measure
+- Country A is unambiguously more equal because its poorest fifth receives more
+- Country B is unambiguously more equal because its richest fifth receives less
+- Both must have the same Gini coefficient because their curves cross
+- The country with the higher average income is more equal
+HINT: Bir eğri öbürünün hep üstündeyse kesin sıralama vardır.
+EX: **Doğru cevap: hiçbiri kesin olarak daha eşit değil.**
+Lorenz eğrisi eşitlik çizgisinden ne kadar uzaksa gelir o kadar yoğunlaşmıştır. Bir ülkenin eğrisi öbürününkinin **her yerde** üstündeyse o ülke açıkça daha eşittir. Eğriler kesişince dağılımın bir ucunda biri, öbür ucunda öbürü daha eşittir; Gini gibi tek bir özet ölçü bu farkları tek sayıya indirir ve farklı ölçüler farklı sıralama verebilir. O yüzden gelir paylarına (beşte birlere) ayrı ayrı bakmak gerekir (örnek soru 16).
+**Diğer şıklar neden yanlış?**
+• A more equal: üst uçta B daha eşit.
+• B more equal: alt uçta A daha eşit.
+• same Gini: kesişmek Gini'lerin eşit olduğunu göstermez; eşit de olabilir, farklı da.
+• higher average income: ortalama gelir dağılım hakkında bilgi vermez.
+
+## Q
+SRC: Sınav tarzı · Türkiye gelir dilimleri
+EN: According to the poverty and inequality slides, what share of disposable income did Türkiye's highest-income fifth receive in the 2023 survey, and how many times the bottom fifth's income did it receive in 2025?
+TR: Slayta göre Türkiye'de en yüksek gelirli beşte bir 2023 anketinde harcanabilir gelirin yüzde kaçını aldı ve 2025'te en alt beşte birin kaç katını aldı?
++ 48.7%, and 7.5 times
+- 45.9%, and 7.5 times
+- 48.7%, and 4.5 times
+- 20%, and 1 time
+- 60%, and 10 times
+HINT: En düşük 2014'te (45.9).
+EX: **Doğru cevap: %48.7 ve 7.5 kat.**
+Yoksulluk slaytı: Türkiye'de en yüksek gelirli beşte bir harcanabilir gelirin **yaklaşık yarısını** alır. Payı 2014 anketinde **%45.9**'a düştü, 2023'te **%48.7**'ye yükseldi. 2025'te en alt beşte birin **7.5 katını** aldı. Her beşte bir, hane büyüklüğü ve bileşimine göre düzeltilmiş harcanabilir gelire göre sıralanan nüfusun %20'si.
+**Diğer şıklar neden yanlış?**
+• 45.9%: 2014'teki en düşük değer.
+• 4.5 times: oran yanlış.
+• 20%, 1 time: tam eşitlikte her beşte bir %20 alırdı.
+• 60%, 10 times: uydurma büyüklükler.
 
 --- LESSON u6d | P | Sosyal politika ve büyüme–yoksulluk–eşitsizlik
 FX: Büyüme yoksulluğu en çok kazanç dezavantajlılara ulaştığında azaltır :: yoksulluk düşerken eşitsizlik artabilir

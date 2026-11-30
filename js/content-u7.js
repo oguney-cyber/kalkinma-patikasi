@@ -139,6 +139,23 @@ Ekonomik refahı, toplumsal adaleti ve çevreyi birleştirir; bugünkü adalet d
 • stop all use: sürdürülebilir kullanım hedeflenir.
 • regardless of livelihoods: slayt geçim kaynaklarının gözetilmesini ister.
 
+## Q
+SRC: Sınav tarzı · Birden çok amaca hizmet eden önlem
+EN: A coastal town restores mangrove wetlands. The mangroves reduce storm-surge damage to homes, store carbon and support fisheries. How do the slides treat such a measure?
+TR: Kıyı kasabası mangrov sulak alanlarını yeniliyor: fırtına kabarmasının zararını azaltıyor, karbon tutuyor, balıkçılığı destekliyor. Slaytlar böyle bir önlemi nasıl ele alır?
++ Some measures serve several purposes at once, such as adaptation, mitigation and ecosystem support
+- It must be classified as mitigation only, because it stores carbon
+- It must be classified as adaptation only, because it reduces storm damage
+- It is resilience only, because it supports savings and emergency support
+- It cannot count as a climate response because it is an environmental project
+HINT: Slayt 7: "Restoring wetlands…"
+EX: **Doğru cevap: bazı önlemler aynı anda birden çok amaca hizmet eder.**
+Çevre slaytı 7: azaltım emisyonu azaltır ya da tutulmasını artırır; uyum iklim etkilerinin zararını azaltır; dayanıklılık başa çıkma ve toparlanma yeteneğini güçlendirir. **Bazı önlemler birden çok amaca hizmet eder: sulak alanları yenilemek toplulukları selden korur ve ekosistemleri destekler.** Mangrovlar burada uyum (fırtına zararı) ve azaltıma (karbon tutma) birlikte katkı yapıyor. Örnek soru 18'de ise iki ayrı önlem vardı; her birini **kendi amacına** göre sınıflamak gerekiyordu.
+**Diğer şıklar neden yanlış?**
+• mitigation only / adaptation only: önlemin birden çok amacı var; tek etikete zorlamak gerekmez.
+• resilience only: dayanıklılık örnekleri güvenilir hizmetler, birikim ve acil destek.
+• not a climate response: iklim yanıtları çevresel önlemleri de kapsar.
+
 --- LESSON u7b | İ | İklim değişikliği, adalet ve işbirliği
 FX: Azaltım / uyum / dayanıklılık :: emisyonu azalt / iklim etkisinin zararını azalt / başa çıkma ve toparlanma kapasitesi
 FX: İklim adaleti :: sorumluluk, maliyet ve faydaların paylaşımı; adil geçiş
@@ -285,6 +302,53 @@ EX: **Doğru cevap: gelişmekte olanlar "farklılaştırılmış", gelişmişler
 • both common: yorumlar ayrışır.
 • reversed: yönler ters.
 • fully resolved: kitap tam tersini söyler.
+
+## CARD Box 18.6: COP25'te "hırs" kavgası
+COP25 (Madrid, 2019): yaklaşık 27,000 kişi Paris Anlaşması'nın kural kitabını tamamlamaya çalıştı. Konferans **hırs düzeyi, Madde 6 (karbon piyasaları), şeffaflık ve iklim taahhütlerinin takvimi** konularında uzlaşamadı.
+| Taraf | "Hırs" (ambition) ne demek? |
+| Bazı ülkeler | mevcut taahhütler (NDC) ile küresel sıcaklık hedefi arasındaki açığı kapatmak: herkesten daha fazla emisyon azaltımı; bugünkü NDC'ler 1.5°C'ye hiç yetmiyor |
+| Hindistan ve LMDC'ler | daha geniş yorum: söz verilen **iklim finansmanı**, yoksul ülkelerde **uyumu artırma** ve **kapasite geliştirme** de hırsın parçası |
+• WRI NDC Tracker: yalnızca 80 ülke (çoğu gelişmekte olan) NDC'sini 2020'ye kadar güçlendireceğini açıkladı; listede en büyük emitörlerin hiçbiri yok, küresel emisyonun yalnızca %10.5'i.
+• Bağlantı: CBDR+C. Gelişmekte olan ülkeler "farklılaştırılmış", gelişmiş ülkeler "ortak" sorumluluğu vurgular.
+:::ipucu Sınavda
+LMDC'nin hırs tanımında **finans, uyum ve kapasite** üçlüsünü ara; bunları "dışarıda" ya da "ayrı" tutan şık yanlış (örnek soru 20).
+:::
+
+## Q
+SRC: Sınav tarzı · İklim adaleti ve CBDR
+EN: At climate negotiations, a group of low-income countries argues that rich countries should cut emissions faster and pay for adaptation because a small number of countries account for most historical emissions. Which principle are they invoking?
+TR: İklim müzakerelerinde düşük gelirli ülkeler, tarihsel emisyonların çoğu az sayıda ülkeden geldiği için zengin ülkelerin daha hızlı azaltması ve uyumu finanse etmesi gerektiğini savunuyor. Hangi ilke?
++ Common but differentiated responsibilities and respective capabilities, stressing the differentiated part
+- The polluter-pays principle applied only to firms, not countries
+- A common responsibility under which all countries cut emissions at the same rate
+- Mitigation only, with adaptation left to each country's own budget
+- Carbon-market rules as the sole measure of fairness
+HINT: CBDR+C; kim hangi kelimeyi vurgular?
+EX: **Doğru cevap: ortak ama farklılaştırılmış sorumluluk ve kapasite (farklılaştırılmış kısmı vurgulanıyor).**
+Böl. 18: iklim adaleti çevresel sorumluluk, maliyet ve faydaların nasıl paylaşıldığıdır. Kitap: **25 ülke tarihsel küresel emisyonların %75'ini** oluşturur. **CBDR+C** gelişmiş ve gelişmekte olan ülkeler arasındaki adalet çatışmasını yumuşatmak için var; gelişmekte olan ülkeler **"farklılaştırılmış"**, gelişmiş ülkeler **"ortak"** tarafı vurgular.
+**Diğer şıklar neden yanlış?**
+• polluter pays for firms only: argüman ülkeler arası tarihsel sorumluluk üzerine.
+• same rate: bu "ortak" tarafı vurgulayan görüş; düşük gelirli ülkelerin savunduğu değil.
+• mitigation only: talepleri uyum finansmanını da içeriyor.
+• carbon-market rules: Madde 6 tartışması; adalet ölçütü olarak savunulmuyor.
+
+## Q
+SRC: Sınav tarzı · COP31 Antalya
+EN: According to the course slides on COP31 in Antalya (November 2026), what was the central obstacle that prevented the proposed Antalya Pact from securing consensus?
+TR: Slaytlara göre COP31 Antalya'da (Kasım 2026) önerilen Antalya Paktı'nın uzlaşma sağlayamamasının başlıca engeli neydi?
++ Language on fossil fuels, alongside unresolved disputes over finance
+- A refusal by all developing countries to discuss adaptation
+- The withdrawal of the host country from the negotiations
+- Disagreement over the location of the next conference only
+- A universal commitment to supply 35% of final energy with electricity by 2035
+HINT: Fosil yakıt ifadesi.
+EX: **Doğru cevap: fosil yakıt ifadesi ve çözülmemiş finans anlaşmazlıkları.**
+Çevre slaytı 11: Türkiye ev sahipliği yaptı, Avustralya müzakereleri yönetti (9–22 Kasım 2026). Antalya Paktı **fosil yakıt ifadesi** yüzünden (yanında finans anlaşmazlıkları) uzlaşma sağlayamadı; AB ve iklime kırılgan birçok ülke metni zayıf buldu. Yine de adil geçiş işbirliği, uyum ölçümü ve bir sonraki küresel gözden geçirme konusunda ilerleme oldu.
+**Diğer şıklar neden yanlış?**
+• refusal to discuss adaptation: tersine, uyum ölçümünde ilerleme sağlandı.
+• host withdrew: böyle bir şey yok.
+• next location only: engel fosil yakıt ve finans.
+• 35% electricity by 2035: bazı ülkelerin desteklediği **gönüllü** bir hedef; evrensel COP taahhüdü değil, engel de değil.
 
 --- LESSON u7c | P | Proje planlama ve değerlendirme
 FX: Proje :: kıt kaynağın gelecekteki fayda beklentisiyle yatırımı; coğrafi/örgütsel sınırı ve başı-sonu var
@@ -437,4 +501,66 @@ Yerel bilgi tıkalı drenleri, güvensiz yolları, kırılgan sakinlerin engelle
 • only authorities: paydaşlar sakinler, işletmeler, çiftçiler ve aşağı havzayı da kapsar.
 • identical priorities: öncelikler farklıdır.
 • replace local knowledge: yerel bilgi teknik değerlendirmenin kaçırdığını gösterir.
+## CARD Proje değerlendirmesinde belirsizlik: senaryoyla sınamak
+Hocanın örnek sorusu 19 bu kartın konusundan.
+• **Maliyet etkinliği**: açıkça tanımlı **tek bir sonuca** ulaşmanın maliyetini karşılaştırır (ör. önlenen okul kapanma günü başına maliyet). Sonuç parayla ölçülemiyorsa kullanışlı.
+• **Aynı amaç, aynı koşullar**: seçenekler aynı hedefe göre karşılaştırılır. Belirsizlik varsa (yağış artarsa, inşaat pahalanırsa) **bütün seçenekleri aynı senaryolarla** sına: sıralama koşullar değişince de geçerli mi? Bu **duyarlılık analizinin** mantığı.
+• **Ucuz her zaman iyi değil**: daha ucuz seçenek daha zayıf koruma verebilir ya da başka sorunlar (aşağı havzaya taşan sel, eşitsiz koruma) yaratabilir; kalite, hakkaniyet ve çevresel sonuçlar da hesaba girer.
+• **Üç bakış açısı**: finansal (inşa, işletme, bakım parası), sosyal ve ekonomik (geçim, sağlık, zaman, hizmetler), çevresel (su, toprak, ekosistem, öbür topluluklar). Sel koruma projesi az gelir getirir ama evleri, okulları ve işleri korur.
+• **Çıktı ve sonuç**: tamamlanan drenaj bir **çıktı (output)**; evlerde, okullarda ve işyerlerinde azalan kesinti bir **sonuç (outcome)**. İzleme faaliyetleri ve hizmetin sürüp sürmediğini, değerlendirme insanların yaşamının iyileşip iyileşmediğini sorar.
+
+## Q
+SRC: Sınav tarzı · Çıktı ve sonuç
+EN: A flood-protection project's final report lists 12 kilometres of new drainage channels completed on schedule. The evaluator asks for records of service interruptions to homes, schools and workplaces before and after the project. Why?
+TR: Sel koruma projesinin raporu zamanında tamamlanan 12 km yeni drenaj kanalını listeliyor. Değerlendirici proje öncesi ve sonrası evler, okullar ve işyerlerindeki kesinti kayıtlarını istiyor. Neden?
++ Completed drainage is an output, while reduced disruption is the outcome that shows whether lives improved
+- Kilometres of drainage are an outcome, so the interruption records are unnecessary
+- Interruption records measure the project's financial return
+- Monitoring and evaluation are the same activity, so either record would do
+- The evaluator is checking construction costs against the budget
+HINT: Slayt 17: "Completed drainage is an output…"
+EX: **Doğru cevap: drenaj çıktı; azalan kesinti, hayatların iyileşip iyileşmediğini gösteren sonuç.**
+Çevre slaytı 17: izleme faaliyetlerin tamamlanıp tamamlanmadığını ve hizmetlerin çalışıp çalışmadığını; değerlendirme projenin insanların hayatını iyileştirip iyileştirmediğini sorar. **Tamamlanan drenaj bir çıktı; evlerde, okullarda ve işyerlerinde azalan kesinti bir sonuç.** Yararlı kanıt: çalışan altyapı, bakım kayıtları, hizmet kesintileri ve etkilenen toplulukların deneyimi.
+**Diğer şıklar neden yanlış?**
+• kilometres are an outcome: kilometre çıktı; kimsenin hayatının değişip değişmediğini söylemez.
+• financial return: kesinti kaydı sosyal sonucu ölçer, finansal getiriyi değil.
+• same activity: izleme ve değerlendirme farklı sorular sorar.
+• construction costs: bütçe kontrolü finansal bir soru; kesinti kayıtlarıyla yapılmaz.
+
+## Q
+SRC: Sınav tarzı · Finansal ve sosyal değerlendirme
+EN: A flood-protection embankment earns almost no revenue, so a purely financial appraisal shows a loss. Yet it protects homes, schools and jobs in a low-income district. How should the project be assessed according to the slides?
+TR: Sel seddi neredeyse hiç gelir getirmiyor; salt finansal değerlendirme zarar gösteriyor. Ama düşük gelirli bir mahallede evleri, okulları ve işleri koruyor. Slaytlara göre nasıl değerlendirilmeli?
++ From several viewpoints, adding social, economic and environmental effects to the financial analysis
+- Only financially, because projects that lose money should be rejected
+- Only by construction cost, because benefits are hard to express in money
+- Only environmentally, because flood protection is adaptation
+- By counting the number of embankments built, which is the project's outcome
+HINT: Slayt 15: "A project should be assessed from more than one viewpoint."
+EX: **Doğru cevap: birden çok bakış açısıyla: finansal analize sosyal, ekonomik ve çevresel etkileri eklemek.**
+Çevre slaytı 15: finansal bakış inşa, işletme ve bakım parasına; sosyal ve ekonomik bakış geçim, sağlık, zaman ve hizmetlere; çevresel bakış su, toprak, ekosistem ve öbür topluluklara bakar. Sel koruma projesi az gelir getirse de evleri, okulları ve istihdamı korur. Maliyet–fayda analizi maliyet ve faydaları proje ömrü boyunca karşılaştırır; bazı önemli etkiler parayla zor ifade edilir.
+**Diğer şıklar neden yanlış?**
+• only financially: slayt tam bu yanılgıya karşı.
+• only construction cost: faydalar hiç sayılmıyor.
+• only environmentally: sosyal ve ekonomik faydalar dışarıda kalır.
+• number of embankments: çıktı, sonuç değil.
+
+## Q
+SRC: Sınav tarzı · Ucuz seçenek ve hakkaniyet
+EN: Design A for a flood wall costs less per flooded day avoided than Design B, but it diverts floodwater onto a poorer downstream village. What do the slides advise?
+TR: A tasarımı önlenen sel günü başına B'den ucuz ama sel suyunu daha yoksul bir aşağı köye yönlendiriyor. Slaytlar ne öneriyor?
++ Compare the designs against the same objective while also weighing fairness and environmental consequences; the cheaper option is not necessarily preferable
+- Choose Design A because cost-effectiveness always decides
+- Choose Design B because it is more expensive and therefore safer
+- Ignore the downstream village because it lies outside the project area
+- Postpone the decision until a full cost–benefit analysis expresses all effects in money
+HINT: Slayt 16'nın son maddesi.
+EX: **Doğru cevap: aynı amaca göre kıyasla, hakkaniyeti ve çevresel sonuçları da tart; ucuz olan her zaman tercih edilmez.**
+Çevre slaytı 16: seçenekler aynı amaca göre karşılaştırılmalı, **kalite, hakkaniyet ve çevresel sonuç farkları da** dikkate alınmalı. **Daha ucuz seçenek, daha zayıf koruma veriyor ya da ek sorunlar yaratıyorsa tercih edilmeyebilir.** Çevresel bakış öbür toplulukları da kapsar.
+**Diğer şıklar neden yanlış?**
+• cost-effectiveness always decides: slayt tek ölçüt olmadığını söylüyor.
+• more expensive is safer: pahalı olmak tek başına bir ölçüt değil.
+• ignore the village: çevresel değerlendirme öbür toplulukları da kapsar.
+• express all effects in money: bazı etkiler parayla zor ifade edilir; karar bunu beklemez.
+
 `);

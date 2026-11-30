@@ -267,6 +267,42 @@ Yatırım yalnızca yenilemeye ve yeni işçileri donatmaya yeter.
 • keeps rising: pozitif yatırımın tamamı yenileme ve genişlemeye gider.
 • saving zero: tasarruf oranı sabit kalır.
 
+## Q
+SRC: Sınav tarzı · Koşullu yakınsama
+EN: Two poor economies start with the same output per worker. One has a higher saving rate and better schooling. Neither receives any change in technology. What does conditional convergence predict?
+TR: Çalışan başına çıktısı aynı iki yoksul ekonomiden birinin tasarrufu ve eğitimi daha iyi. Koşullu yakınsama ne öngörür?
++ Each economy approaches its own steady state, so they can converge towards different income levels
+- Both economies must reach the same income level because they start equally poor
+- The economy with lower saving grows faster because poorer economies always catch up
+- Neither economy grows, because growth requires technological progress
+- The economy with better schooling converges only if its population grows faster
+HINT: Koşullu = her ekonominin kendi varış noktası.
+EX: **Doğru cevap: her ekonomi kendi durağan durumuna yaklaşır; farklı gelir düzeylerine yakınsayabilirler.**
+Büyüme slaytı 11: koşullu yakınsama ekonominin **kendi** uzun dönem konumuna yaklaşmasıdır; tasarruf, istihdam büyümesi, beceriler ve verimlilik bu konumu etkiler. Temelleri farklı ekonomiler farklı gelir düzeylerine yakınsar. Mutlak yakınsama benzer koşullarda ortak bir varış noktası varsayar. **Yoksulluk tek başına hızlı büyümeyi ya da zenginleri yakalamayı garanti etmez.**
+**Diğer şıklar neden yanlış?**
+• same income level: bu mutlak yakınsama; temeller farklı.
+• lower saving grows faster: "yoksul hep yakalar" yanlış; düşük tasarruf daha düşük bir varış noktası demek.
+• neither grows: teknoloji sabitken de ekonomi durağan duruma tırmanırken büyür.
+• population grows faster: daha hızlı nüfus artışı çalışan başına durağan durum düzeyini düşürür, yükseltmez.
+
+## Q
+SRC: Sınav tarzı · Solow durağan durum
+EN: In the Solow model with unchanged technology, what happens once an economy reaches its steady state?
+TR: Teknoloji sabitken Solow modelinde ekonomi durağan duruma ulaşınca ne olur?
++ Capital and output per worker stop rising, while total output can still grow with employment
+- Total output stops growing because investment no longer exceeds depreciation
+- Output per worker keeps rising as long as the saving rate is positive
+- Capital per worker falls because all investment is used for replacement
+- Growth continues at the rate of saving divided by the capital–output ratio
+HINT: "Per worker" ile "total" farkı.
+EX: **Doğru cevap: çalışan başına sermaye ve çıktı artmayı bırakır; toplam çıktı istihdamla büyüyebilir.**
+Büyüme slaytı 7: yatırım, aşınan sermayeyi yenilemeyi ve yeni işçilere sermaye sağlamayı aştığı sürece çalışan başına sermaye artar. Durağan durumda yatırım tam bu gereksinime eşit: **çalışan başına** sermaye ve çıktı sabitlenir, **toplam** çıktı istihdamla birlikte büyümeye devam edebilir.
+**Diğer şıklar neden yanlış?**
+• total output stops: istihdam büyüyorsa toplam çıktı da büyür.
+• keeps rising with positive saving: azalan getiri yüzünden tasarruf bir noktada ancak gereksinimi karşılar.
+• capital per worker falls: düşmez; sabit kalır.
+• s/v: Harrod–Domar formülü; sabit sermaye–hasıla oranı varsayar.
+
 --- LESSON u4c | İ | Beşeri sermaye, fikirler ve içsel büyüme
 FX: Beşeri sermaye :: eğitim, öğrenme, sağlık ve deneyimle kurulan üretken yetenek (kişide somutlaşır)
 FX: Yayılma (spillover) :: fayda asıl işçi ve işveren dışına taşar
@@ -600,4 +636,40 @@ Sahipler kâr, kalan işçiler beceri ya da ücret kazanabilir; yerinden edilenl
 • reduces output: örnekte üretim artıyor.
 • always re-employed: slayt güvencesiz iş ya da kayıp kazanç olasılığını söylüyor.
 • no cost: kamu kredi maliyeti ve risk taşır.
+## Q
+SRC: Sınav tarzı · Ölçülmeyen beceriler ve TFP
+EN: A growth-accounting study of an economy whose workers became much better educated counts only the number of workers and omits labour quality. Compared with a study that includes labour quality, what will it report?
+TR: İşçileri çok daha eğitimli hâle gelen bir ekonomide çalışma yalnızca işçi sayısını sayıyor, emek kalitesini dışarıda bırakıyor. Kaliteyi dahil eden çalışmaya göre ne bulur?
++ A larger TFP residual, because the unmeasured skills contribution is reclassified as productivity
+- A smaller TFP residual, because education reduces measured output
+- The same TFP residual, because labour quality affects only output levels
+- A larger capital contribution, because skills are counted as capital
+- A smaller output growth rate, because educated workers are not counted
+HINT: Slayt 23: "Leaving labour-quality improvements unmeasured inflates…"
+EX: **Doğru cevap: daha büyük TFP kalıntısı; ölçülmeyen beceri katkısı verimliliğe yazılır.**
+Büyüme slaytı 23: emek kalitesindeki iyileşmeyi ölçmemek tahmini verimlilik kalıntısını **şişirir**. Slayttaki örnekte kalite dahilken girdi katkısı 4.2 puan ve TFP yaklaşık %0.8; dışarıda bırakılınca girdi katkısı 3.6 puan ve TFP yaklaşık %1.4. Aradaki 0.6 puan **ek icat değil**, ölçülmeyen becerilerin yeniden sınıflandırılması. Üretim aynı, ayrıştırma değişiyor.
+**Diğer şıklar neden yanlış?**
+• smaller residual: tersine; ölçülmeyen girdi kalıntıyı büyütür.
+• same residual: ölçüm tercihi ayrıştırmayı değiştirir.
+• capital contribution: beceriler sermayeye yazılmaz; ölçülmezse kalıntıya düşer.
+• smaller output growth: çıktı ölçümü aynı; değişen girdi tarafı.
+
+## Q
+SRC: Sınav tarzı · Young ve Hsieh tartışması
+EN: Young (1995) and Hsieh (2002) reached different conclusions about productivity growth in East Asian economies such as Singapore and Taiwan. According to the slides, what explains the disagreement?
+TR: Young ve Hsieh Doğu Asya'da (Singapur, Tayvan) verimlilik artışı konusunda farklı sonuçlara vardı. Slaytlara göre farkın nedeni ne?
++ They used different evidence: Young used output and input quantities, while Hsieh used real wages and the costs of using capital
+- Young studied manufacturing only, while Hsieh studied agriculture only
+- Hsieh showed that industrial policy caused all productivity growth in East Asia
+- Young included human capital, while Hsieh ignored education entirely
+- They agreed on productivity but disagreed about population growth rates
+HINT: Miktarlar mı, fiyatlar mı?
+EX: **Doğru cevap: farklı kanıt: Young çıktı ve girdi miktarları, Hsieh reel ücretler ve sermaye kullanım maliyeti.**
+Büyüme slaytı 24: Young ölçülen **girdi birikimini** öne çıkardı (büyümenin çoğu sermaye ve emek birikiminden). Hsieh verimliliği **reel ücretlerden ve sermaye kullanma maliyetinden** çıkardı; Singapur ve Tayvan için daha yüksek tahminler buldu. Anlaşmazlık **muhasebe yöntemleri ve varsayımlarla** ilgili; teknolojinin ya da sanayi politikasının önemsiz olduğunu göstermez.
+**Diğer şıklar neden yanlış?**
+• manufacturing vs agriculture: sektör farkı yok; yöntem farkı var.
+• industrial policy caused all growth: slayt tersine, tartışmanın politikanın etkisini kanıtlamadığını söylüyor.
+• human capital: farkın kaynağı miktar ile fiyat verisi.
+• population growth: tartışma verimlilik (TFP) tahminleri üzerine.
+
 `);

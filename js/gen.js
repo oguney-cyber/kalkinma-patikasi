@@ -14,9 +14,9 @@
     opt = opt || {};
     const lo = opt.min != null ? opt.min : -Infinity, hi = opt.max != null ? opt.max : Infinity, fmt = opt.fmt || ((x) => g0(x, d));
     const c = fmt(correct), out = [c];
-    for (const w of wrongs) { if (w == null || !isFinite(w) || w < lo || w > hi) continue; const s = fmt(w); if ((isZero(s) && !opt.zero) || out.includes(s)) continue; out.push(s); if (out.length === 4) break; }
+    for (const w of wrongs) { if (w == null || !isFinite(w) || w < lo || w > hi) continue; const s = fmt(w); if ((isZero(s) && !opt.zero) || out.includes(s)) continue; out.push(s); if (out.length === 5) break; }
     const st = [0.2, -0.2, 0.4, -0.4, 0.6, 0.12, -0.12, 0.8, -0.6, 1];
-    for (let k = 0; out.length < 4 && k < 40; k++) {
+    for (let k = 0; out.length < 5 && k < 50; k++) {
       const base = Math.abs(correct) < 1e-9 ? 1 : Math.abs(correct), v = correct + st[k % st.length] * (1 + Math.floor(k / st.length)) * base * (opt.spread || 0.5);
       if (v < lo || v > hi) continue; const s = fmt(v); if (isZero(s) || out.includes(s)) continue; out.push(s);
     }
@@ -31,7 +31,7 @@
   const fast = (t) => `\n\n:::ipucu Hızlı yol (sınavda)\n${t}\n:::`;
   // eşleştirme sorusu: items = [[anahtar, doğru cevap, açıklama]], tüm cevaplar havuzu
   function match(items, mk) {
-    const it = pick(items), others = shuffle(items.filter(x => x[1] !== it[1])).slice(0, 3);
+    const it = pick(items), others = shuffle(items.filter(x => x[1] !== it[1])).slice(0, 4);
     const opts = [it[1]].concat(others.map(x => x[1])), M = {};
     others.forEach(x => { M[x[1]] = x[3] ? x[3] : x[2]; });
     return mk(it, opts, M);
@@ -61,8 +61,8 @@
     const inc = [lo, lo, hi, hi];
     const after = sc === 0 ? inc.map(x => x + d) : sc === 1 ? [lo, lo, hi, hi + 4 * d] : [lo + d, lo, hi, hi + 3 * d];
     const nb = after.filter(x => x < z).length, rate = nb * 25;
-    const opts = [rate].concat([0, 25, 50, 75].filter(v => v !== rate).slice(0, 3)).map(v => v + '%');
-    const M = { '0%': 'herkes sınıra ulaşmış sanılmış; sınırın altında kalan hane var.', '25%': 'yalnızca bir hane sınırın altında kalmış sanılmış.', '50%': 'başlangıçtaki oran; büyümenin dağılımı bunu değiştirdi.', '75%': 'yoksul sayısı artmış sanılmış; kimsenin geliri düşmedi.' };
+    const opts = [rate].concat([0, 25, 50, 75, 100].filter(v => v !== rate).slice(0, 4)).map(v => v + '%');
+    const M = { '0%': 'herkes sınıra ulaşmış sanılmış; sınırın altında kalan hane var.', '25%': 'yalnızca bir hane sınırın altında kalmış sanılmış.', '50%': 'başlangıçtaki oran; büyümenin dağılımı bunu değiştirdi.', '75%': 'yoksul sayısı artmış sanılmış; kimsenin geliri düşmedi.', '100%': 'bütün haneler sınırın altında sanılmış; oysa sınırın üstünde haneler var.' };
     if (rate === 50) M['0%'] = 'kazanç yoksul hanelere gitmedi; ikisi de hâlâ sınırın altında.';
     const mean0 = inc.reduce((a, b) => a + b, 0) / 4, mean1 = after.reduce((a, b) => a + b, 0) / 4;
     return { en: `Four equally sized households have incomes ${inc.join(', ')} and the poverty line is ${z}. After a period of growth, their incomes are ${after.join(', ')}. Average income rose from ${g0(mean0)} to ${g0(mean1)}. What is the new poverty headcount rate?`, tr: `Gelirler ${inc.join(', ')} → ${after.join(', ')}; sınır ${z}. Yeni yoksulluk oranı?`, opts,
@@ -95,7 +95,8 @@
     const gb = R(0, 6), gt = R(0, 6); if (gb === gt) return G.bottom40();
     const ok = gb > gt;
     const opts = ok ? ['Yes: the bottom 40% grew faster than the average, so they gained proportionally', 'No: the bottom 40% must grow by at least 7%', 'No: Target 10.1 requires the Gini to fall below 0.3', 'It cannot be judged, since growth rates are not indicators'] : ['No: the bottom 40% grew more slowly than the average', 'Yes: any positive income growth for the bottom 40% meets the target', 'Yes: the target only requires average income to rise', 'It cannot be judged, since growth rates are not indicators'];
-    const M = {}; M[opts[1]] = ok ? 'hedefte sabit bir eşik yok; karşılaştırma ortalamayla.' : 'hedef, alt %40\'ın ortalamadan HIZLI büyümesini ister.'; M[opts[2]] = ok ? 'hedef Gini eşiği koymaz.' : 'hedef ortalamayı değil alt %40\'ı ortalamayla karşılaştırır.'; M[opts[3]] = 'gösterge 10.1.1 tam da bu iki büyüme oranını karşılaştırır.';
+    opts.push('It depends only on whether the national poverty rate fell in the same period');
+    const M = {}; M[opts[4]] = 'hedef yoksulluk oranına değil, alt %40\'ın gelir büyümesini ortalamayla karşılaştırmaya bakar.'; M[opts[1]] = ok ? 'hedefte sabit bir eşik yok; karşılaştırma ortalamayla.' : 'hedef, alt %40\'ın ortalamadan HIZLI büyümesini ister.'; M[opts[2]] = ok ? 'hedef Gini eşiği koymaz.' : 'hedef ortalamayı değil alt %40\'ı ortalamayla karşılaştırır.'; M[opts[3]] = 'gösterge 10.1.1 tam da bu iki büyüme oranını karşılaştırır.';
     return { en: `SDG Target 10.1 calls for income growth of the bottom 40% at a rate higher than the national average. Over a period, per-person household income grew by ${gb}% for the bottom 40% and by ${gt}% for the total population. Was the target met in that period?`, tr: `Alt %40 %${gb}, toplam %${gt} büyüdü. Hedef 10.1 sağlandı mı?`, opts,
       ex: steps(['Gösterge 10.1.1', 'Alt %40\'ın kişi başı hane geliri (ya da harcaması) büyümesi ile toplam nüfusunkini karşılaştırır.'], ['Karşılaştır', `%${gb} ${ok ? '>' : '<'} %${gt}: alt %40 ${ok ? 'oransal olarak daha hızlı kazandı' : 'geride kaldı'}.`]) + `\n\nUyarı (slayt): tek bir karşılaştırma kazancın sürdüğünü göstermez; başlangıç düzeyi ve yoksulluğun derinliğiyle birlikte okunmalı. 2026'da 112 ülkenin yaklaşık %60'ında alt %40 ortalamadan hızlı büyüdü.` + whyT(opts, M) + fast('Alt %40 büyümesi > ortalama büyüme ise hedef o dönem için sağlanmış.') };
   };
@@ -205,7 +206,8 @@
     if (inc === line) return G.relLine();
     const opts = below ? [`Yes: the line is ${line} and her income is below it`, 'No: relative poverty is measured against mean income, not the median', 'No: she is poor only if she is below the World Bank absolute line', `No: her income is close to the median of ${med}`]
       : [`No: the line is ${line} and her income is above it`, `Yes: her income is below the median of ${med}`, 'Yes: relative poverty is measured against mean income, not the median', `Yes: compare her income with the ${share === 50 ? 60 : 50}% line of ${other}`];
-    const M = {}; M[opts[1]] = below ? 'göreli sınır medyanın yüzdesidir (TÜİK %50 ve %60).' : 'medyanın altında olmak yoksulluk değildir; sınır medyanın bir yüzdesi.';
+    opts.push('It cannot be judged without pricing a basket of basic necessities');
+    const M = {}; M[opts[4]] = 'temel gereksinim sepeti mutlak yaklaşımın aracı; göreli sınır medyan gelirin bir yüzdesidir.'; M[opts[1]] = below ? 'göreli sınır medyanın yüzdesidir (TÜİK %50 ve %60).' : 'medyanın altında olmak yoksulluk değildir; sınır medyanın bir yüzdesi.';
     M[opts[2]] = below ? 'mutlak sınır başka bir soru; göreli yoksulluk toplumdaki olağan yaşamdan geri kalmayı ölçer (Townsend).' : 'göreli sınır medyanın yüzdesidir.';
     M[opts[3]] = below ? 'ölçüt medyana yakınlık değil, medyanın %' + share + '\'si.' : 'soru %' + share + ' sınırını tanımlıyor; başka sınırla karşılaştırmak soruyu değiştirir.';
     return { en: `Median equivalised income is ${med} per year. The relative poverty line is set at ${share}% of the median. An adult has an equivalised income of ${inc}. Is she relatively poor?`, tr: `Medyan ${med}, sınır medyanın yüzde ${share} kadarı, gelir ${inc}. Göreli yoksul mu?`, opts,
@@ -263,8 +265,8 @@
     const u1 = c1 / o1, u2 = c2 / o2; if (Math.abs(u1 - u2) < 0.2) return G.cea();
     const best = u1 < u2 ? 'A' : 'B', oth = best === 'A' ? 'B' : 'A', cb = best === 'A' ? c1 : c2, co = best === 'A' ? c2 : c1, ob = best === 'A' ? o1 : o2, oo = best === 'A' ? o2 : o1;
     const reason = co < cb ? 'its total cost is lower' : oo > ob ? 'it protects more households in total' : 'it is more expensive, so it must offer better protection';
-    const opts = [`${best}: its cost per household protected is lower (${g0(Math.min(u1, u2))} vs ${g0(Math.max(u1, u2))})`, `${oth}: ${reason}`, 'Neither: cost-effectiveness analysis requires money values for the benefits', 'Both equally: cost-effectiveness compares only total budgets'];
-    const M = {}; M[opts[1]] = 'maliyet etkinliği birim sonuç başına maliyettir; toplam maliyet ya da toplam sonuç tek başına karar vermez.'; M[opts[2]] = 'CEA tam da faydanın parayla ölçülmesi zor olduğunda (sağlık, eğitim) kullanılır; para değeri isteyen CBA.'; M[opts[3]] = 'CEA aynı hedefe ulaşmanın maliyetini karşılaştırır, bütçeleri değil.';
+    const opts = [`${best}: its cost per household protected is lower (${g0(Math.min(u1, u2))} vs ${g0(Math.max(u1, u2))})`, `${oth}: ${reason}`, 'Neither: cost-effectiveness analysis requires money values for the benefits', 'Both equally: cost-effectiveness compares only total budgets', 'Neither: options with different total costs cannot be compared'];
+    const M = {}; M[opts[1]] = 'maliyet etkinliği birim sonuç başına maliyettir; toplam maliyet ya da toplam sonuç tek başına karar vermez.'; M[opts[2]] = 'CEA tam da faydanın parayla ölçülmesi zor olduğunda (sağlık, eğitim) kullanılır; para değeri isteyen CBA.'; M[opts[4]] = 'CEA farklı maliyetli seçenekleri tam da birim sonuç başına maliyetle karşılaştırır.'; M[opts[3]] = 'CEA aynı hedefe ulaşmanın maliyetini karşılaştırır, bütçeleri değil.';
     return { en: `Two options aim at the same clearly defined result (households protected from flooding). Option A costs ${c1} and protects ${o1} households; option B costs ${c2} and protects ${o2} households. Using cost-effectiveness analysis, which is preferable?`, tr: `A: ${c1} maliyet, ${o1} hane; B: ${c2}, ${o2} hane. Maliyet etkinliğine göre hangisi?`, opts,
       ex: steps(['Birim maliyet', `A: $${c1}/${o1} = ${g0(u1)}$; B: $${c2}/${o2} = ${g0(u2)}$ (hane başına).`], ['Seçim', `Daha düşük birim maliyet: ${best}.`]) + `\n\nCEA (Böl. 28) faydaların parayla ölçülmesi zor olduğunda kullanılır; aynı hedefe ulaşmanın en ucuz yolunu arar. Slayt uyarısı: ucuz seçenek koruması zayıfsa ya da yeni sorun yaratıyorsa tercih edilmeyebilir; kalite, adalet ve çevre etkisi de karşılaştırılır.` + whyT(opts, M) + fast('Maliyet ÷ sonuç; küçük olan maliyet etkin.') };
   };
@@ -402,7 +404,7 @@
     for (let k = 0; k < 10; k++) {
       q = root.GENS[name]();
       const o = q.opts.filter((x, i, a) => a.indexOf(x) === i);
-      if (o.length >= 3) { q.opts = o.slice(0, 4); return enrich(name, q); }
+      if (o.length >= 3) { q.opts = o.slice(0, 5); return enrich(name, q); }
     }
     return enrich(name, q);
   };

@@ -337,4 +337,58 @@ EX: **Doğru cevap: hiçbir Goal 5 hedefi yolunda değil.**
 • all met: tersi.
 • removed: amaç sürüyor.
 • parity: %27.4 eşitlikten uzak.
+## Q
+SRC: Sınav tarzı · SDG 6 güvenli sanitasyon
+EN: Under the SDG service definitions, which household uses safely managed sanitation?
+TR: SDG tanımına göre hangi hane güvenli yönetilen sanitasyon kullanıyor?
++ A private flush toilet connected to a sewer whose waste is treated at a functioning plant
+- A clean, improved latrine shared by three households and emptied safely
+- A private improved toilet whose sewage is discharged untreated into a river
+- A private pit latrine that overflows into the street during heavy rain
+- An improved public toilet block near the home that is cleaned daily
+HINT: İki koşul: paylaşılmayan iyileştirilmiş tesis + atığın güvenli bertarafı ya da arıtılması.
+EX: **Doğru cevap: atığı çalışan bir tesiste arıtılan kanalizasyona bağlı özel tuvalet.**
+SDG sunumu: güvenli yönetilen sanitasyon **başka hanelerle paylaşılmayan** iyileştirilmiş bir tesis ve insan atığının **güvenli bertarafı ya da arıtılmasını** gerektirir. İçme suyu tanımı gibi, altyapı tek başına yetmez.
+**Diğer şıklar neden yanlış?**
+• shared by three households: paylaşılan tesis, ne kadar temiz olursa olsun, güvenli yönetilen sayılmaz.
+• discharged untreated: tesis özel ama atık güvenli bertaraf edilmiyor.
+• overflows into the street: atık güvenli tutulmuyor.
+• public toilet block: paylaşılan tesis.
+
+## Q
+SRC: Sınav tarzı · SDG 7 erişim ve güvenilirlik
+EN: A country's SDG 7 indicator shows the share of people with electricity access rising from 80% to 95%. Field reports show frequent outages and many households unable to pay their bills. What does this imply?
+TR: Elektriğe erişim %80'den %95'e çıkmış ama sık kesinti var ve haneler faturayı ödeyemiyor. Bu ne gösterir?
++ Coverage can rise while reliability and affordability, which the access indicator does not capture, remain poor
+- The access indicator must be wrong because connected households are counted as unconnected
+- Goal 7 has been achieved because electricity access is its only target
+- The indicator should use households rather than the population as its denominator
+- Affordability problems belong only to SDG 10 and are irrelevant to SDG 7
+HINT: Bağlantı var, kullanılabilir hizmet yok.
+EX: **Doğru cevap: kapsama artarken erişim göstergesinin yakalamadığı güvenilirlik ve karşılanabilirlik kötü kalabilir.**
+SDG sunumu: elektrik bağlantısı olan bir hane de sık kesinti ya da ödeyemediği faturalarla karşılaşabilir. Sağlayıcılar **güvenilirliği, karşılanabilirliği ve kapsamayı birlikte** ölçünce yeni altyapının kullanılabilir hizmet verip vermediğini görür. Ayrıca SDG 7 temiz pişirme, yenilenebilir enerji ve enerji verimliliğini de kapsar.
+**Diğer şıklar neden yanlış?**
+• indicator must be wrong: göstergenin ölçtüğü şey (bağlantı) doğru; ölçmediği şey sorun.
+• only target: SDG 7 temiz pişirme, yenilenebilir ve verimliliği de içerir.
+• denominator: payda değişikliği kesinti ve fatura sorununu ortadan kaldırmaz.
+• only SDG 10: karşılanabilirlik SDG 7'nin ("affordable and clean energy") adında.
+
+## Q
+SRC: Sınav tarzı · SDG 8 işsizlik ve kayıt dışılık
+EN: A country reports an unemployment rate of 4% and an informal employment share of 60%. How can both figures be correct at the same time?
+TR: İşsizlik %4, kayıt dışı istihdam payı %60. İkisi nasıl aynı anda doğru olabilir?
++ Unemployment is a share of the labour force without work and seeking it, while informality is a share of those employed
+- Informal workers are counted as unemployed, so the true unemployment rate is 64%
+- Both indicators use the same population, so one of them must be misreported
+- Informality measures people outside the labour force who have stopped searching for work
+- Low unemployment shows that most informal jobs provide employment-based social protection
+HINT: İki göstergenin paydası farklı.
+EX: **Doğru cevap: işsizlik işgücüne, kayıt dışılık çalışanlara oranlanır.**
+SDG sunumu: işsizlik oranı işi olmayan, çalışmaya hazır ve iş arayanları işgücüne oranlar (2025'te dünyada %4.9). Kayıt dışı istihdam ise **çalışanların** payı (%57.9). İki gösterge farklı nüfuslar kullandığı için düşük işsizlik yaygın iş güvencesizliğiyle bir arada olabilir.
+**Diğer şıklar neden yanlış?**
+• counted as unemployed: kayıt dışı çalışan çalışıyordur; işsiz sayılmaz.
+• same population: paydalar farklı (işgücü ve çalışanlar).
+• outside the labour force: iş aramayı bırakanlar işgücü dışında; kayıt dışılık çalışanları ölçer.
+• social protection: tersine, kayıt dışılık işçileri istihdama bağlı sosyal korumadan yoksun bırakabilir.
+
 `);
